@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Donations and charitable initiatives of the Abu Rai Youth of Idariya, West Kordofan, Sudan." />
+  <meta name="description" content="Donations and charitable initiatives of the Abu Rai Youth of the Administrative Unit, West Kordofan, Sudan." />
   <meta property="og:title" content="Donations &amp; Initiatives | Abu Rai Youth" />
-  <meta property="og:description" content="Abu Rai .. Together. Charitable initiatives led by the youth of Idariya." />
+  <meta property="og:description" content="Abu Rai .. Together. Charitable initiatives led by the youth of the Administrative Unit." />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:locale:alternate" content="ar_AR" />
@@ -158,7 +158,7 @@
   <div class="page-shell" id="top">
     <header class="site-header">
       <div class="brand-bar">
-        <a class="brand" href="index.html" aria-label="Back to the main site"><img src="brand-logo.jpg" alt="Abu Rai logo" /><span><strong>Abu Rai Youth · Idariya</strong><small>Abu Rai .. Together</small></span></a>
+        <a class="brand" href="index.html" aria-label="Back to the main site"><img src="brand-logo.jpg" alt="Abu Rai logo" /><span><strong>Abu Rai Youth · Administrative Unit</strong><small>Abu Rai .. Together</small></span></a>
         <a class="header-join" href="https://wa.me/249912469556" target="_blank" rel="noopener">Contact on WhatsApp <span>↗</span></a>
       </div>
       <nav class="main-nav" aria-label="Main navigation">
@@ -166,13 +166,13 @@
       </nav>
     </header>
 
-    <div class="beta-notice" role="status" aria-label="Transparency notice"><strong>Transparency</strong><span>This page presents initiatives led by the youth of Idariya. Coordination and giving are handled directly with each initiative's organisers via WhatsApp, and each organiser is responsible for collecting and spending their funds.</span></div>
+    <div class="beta-notice" role="status" aria-label="Transparency notice"><strong>Transparency</strong><span>This page presents initiatives led by the youth of the Administrative Unit. Coordination and giving are handled directly with each initiative's organisers via WhatsApp, and each organiser is responsible for collecting and spending their funds.</span></div>
 
     <main>
       <section class="give-hero">
         <p class="section-kicker">Abu Rai's memory · Shared giving</p>
         <h1>We give to our people, <span>and leave a mark.</span></h1>
-        <p>Charitable initiatives led by the sons and daughters of Idariya, Abu Rai, to serve the villages and their people. Some benefit the whole Idariya, and others support a specific humanitarian case. Choose an initiative and contact its organisers directly.</p>
+        <p>Charitable initiatives led by the sons and daughters of the Administrative Unit, Abu Rai, to serve the villages and their people. Some benefit the whole Administrative Unit, and others support a specific humanitarian case. Choose an initiative and contact its organisers directly.</p>
         <div class="give-steps">
           <article><span>01</span><h3>Choose an initiative</h3><p>Browse the listed initiatives and read each one's goal and who it serves.</p></article>
           <article><span>02</span><h3>Contact the organisers</h3><p>Through the initiative's WhatsApp or its dedicated group, to agree how to give.</p></article>
@@ -185,7 +185,7 @@
         <div class="init-grid" id="initGrid"></div>
         <p class="give-empty" id="initEmpty" hidden>
           <strong>No initiatives are listed right now</strong>
-          New initiatives are added here as they launch. If you have an initiative to serve Idariya, <a href="https://wa.me/249912469556" target="_blank" rel="noopener">contact us on WhatsApp</a> to list it.
+          New initiatives are added here as they launch. If you have an initiative to serve the Administrative Unit, <a href="https://wa.me/249912469556" target="_blank" rel="noopener">contact us on WhatsApp</a> to list it.
         </p>
       </section>
 
@@ -203,7 +203,7 @@
       <section class="trust">
         <div class="trust-note">
           <h2>How we work</h2>
-          <p>Abu Rai Youth of Idariya is a space that introduces and connects those in need with those who give. It does not collect or hold money. Each initiative is run by its own organisers, who are responsible for collecting its donations, spending them, and documenting them for its beneficiaries. Always verify the organisers of any initiative before giving.</p>
+          <p>Abu Rai Youth of the Administrative Unit is a space that introduces and connects those in need with those who give. It does not collect or hold money. Each initiative is run by its own organisers, who are responsible for collecting its donations, spending them, and documenting them for its beneficiaries. Always verify the organisers of any initiative before giving.</p>
         </div>
         <div class="trust-cta">
           <h2>New initiative: supporting the needy in Abutama</h2>
@@ -212,7 +212,7 @@
         </div>
         <div class="trust-cta">
           <h2>Have an initiative?</h2>
-          <p>Propose a new initiative to serve your village or Idariya, and we will list it here.</p>
+          <p>Propose a new initiative to serve your village or the Administrative Unit, and we will list it here.</p>
           <a href="https://wa.me/249912469556" target="_blank" rel="noopener">Propose an initiative on WhatsApp ↗</a>
         </div>
       </section>
@@ -557,7 +557,7 @@
               if (!shown.length) return;
               const card = mk("article", "need-card");
               const h = mk("h3"); const a = mk("a", null, it.name); a.href = "village.html?v=" + encodeURIComponent(it.name); h.append(a);
-              if (it.center) h.append(mk("span", "tag type", "Idariya centre"));
+              if (it.center) h.append(mk("span", "tag type", "Administrative Unit centre"));
               const dl = mk("dl");
               shown.forEach(d => { const box = mk("div"); box.append(mk("dt", null, d.name), mk("dd", null, it.needs[d.id].text)); dl.append(box); });
               card.append(h, dl);
