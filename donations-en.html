@@ -367,7 +367,7 @@
           log.forEach((x, i) => {
             const tr = document.createElement("tr");
             tr.append(el("td", "don-rank", String(i + 1)));
-            tr.append(el("td", null, x.donor || "Donor"));
+            tr.append(el("td", null, x.donor_en || x.donor || "Donor"));
             tr.append(el("td", "don-amt", human(x.amount) + " SDG"));
             tbody.append(tr);
           });

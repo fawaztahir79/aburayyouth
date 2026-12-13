@@ -91,592 +91,710 @@
           {
             "donor": "فاعل خير",
             "amount": 150000000,
-            "label": "150 مليون"
+            "label": "150 مليون",
+            "donor_en": "A generous donor"
           },
           {
             "donor": "محمد أحمد حسن الشرو",
             "amount": 1000000000,
-            "label": "مليار"
+            "label": "مليار",
+            "donor_en": "Mohamed Ahmed Hassan Al-Sharo"
           },
           {
             "donor": "المصري الريح",
             "amount": 1000000000,
-            "label": "مليار"
+            "label": "مليار",
+            "donor_en": "Al-Masri Al-Reih"
           },
           {
             "donor": "فاعل خير",
             "amount": 1000000000,
-            "label": "مليار"
+            "label": "مليار",
+            "donor_en": "A generous donor"
           },
           {
             "donor": "دكتور صلاح آدم",
             "amount": 1000000000,
-            "label": "مليار"
+            "label": "مليار",
+            "donor_en": "Dr. Salah Adam"
           },
           {
             "donor": "م. مجاهد عبدالله الفكي",
             "amount": 500000000,
-            "label": "500 مليون"
+            "label": "500 مليون",
+            "donor_en": "Eng. Mujahid Abdallah Al-Faki"
           },
           {
             "donor": "السعودي محمد سعيد",
             "amount": 200000000,
-            "label": "200 مليون"
+            "label": "200 مليون",
+            "donor_en": "Al-Saudi Mohamed Saeed"
           },
           {
             "donor": "المنا حمد عبدالرحيم",
             "amount": 20000000,
-            "label": "20 مليون"
+            "label": "20 مليون",
+            "donor_en": "Al-Mana Hamad Abdelrahim"
           },
           {
             "donor": "ود عريدة",
             "amount": 20000000,
-            "label": "20 مليون"
+            "label": "20 مليون",
+            "donor_en": "Wad Oreida"
           },
           {
             "donor": "الرجح أيدام",
             "amount": 30000000,
-            "label": "30 مليون"
+            "label": "30 مليون",
+            "donor_en": "Al-Rajih Aidam"
           },
           {
             "donor": "أنيس النور الأنصاري",
             "amount": 100000000,
-            "label": "100 مليون"
+            "label": "100 مليون",
+            "donor_en": "Anis Al-Nour Al-Ansari"
           },
           {
             "donor": "فتح الجليل شنان دوباي",
             "amount": 50000000,
-            "label": "50 مليون"
+            "label": "50 مليون",
+            "donor_en": "Fath Al-Jaleel Shanan Doubai"
           },
           {
             "donor": "جمال محمد الأمين",
             "amount": 20000000,
-            "label": "20 مليون"
+            "label": "20 مليون",
+            "donor_en": "Gamal Mohamed Al-Amin"
           },
           {
             "donor": "بكري جابك الله",
             "amount": 200000000,
-            "label": "200 مليون"
+            "label": "200 مليون",
+            "donor_en": "Bakri Jabakallah"
           },
           {
             "donor": "الخيري جادالسيد",
             "amount": 500000000,
-            "label": "500 مليون"
+            "label": "500 مليون",
+            "donor_en": "Al-Kheiri Jad Al-Sayed"
           },
           {
             "donor": "جمال الدين عبدالباقي حمد",
             "amount": 25000000,
-            "label": "25 مليون"
+            "label": "25 مليون",
+            "donor_en": "Gamal Al-Din Abdelbagi Hamad"
           },
           {
             "donor": "محمد الضي المهدي",
             "amount": 20000000,
-            "label": "20 مليون"
+            "label": "20 مليون",
+            "donor_en": "Mohamed Al-Dhai Al-Mahdi"
           },
           {
             "donor": "النور عبدالله الطيب الزومة",
             "amount": 200000000,
-            "label": "200 مليون"
+            "label": "200 مليون",
+            "donor_en": "Al-Nour Abdallah Al-Tayeb Al-Zoma"
           },
           {
             "donor": "صالح حسن عبدالله بريمة",
             "amount": 500000000,
-            "label": "500 مليون"
+            "label": "500 مليون",
+            "donor_en": "Saleh Hassan Abdallah Brima"
           },
           {
             "donor": "ياسر حمد السيد",
             "amount": 50000000,
-            "label": "50 مليون"
+            "label": "50 مليون",
+            "donor_en": "Yasser Hamad Al-Sayed"
           },
           {
             "donor": "عبدالمطلب عمر منفل",
             "amount": 100000000,
-            "label": "100 مليون"
+            "label": "100 مليون",
+            "donor_en": "Abdelmutalib Omar Manfal"
           },
           {
             "donor": "عزالدين حامد الهادي",
             "amount": 500000000,
-            "label": "500 مليون"
+            "label": "500 مليون",
+            "donor_en": "Ezzeldin Hamid Al-Hadi"
           },
           {
             "donor": "ود حمزه الحمري",
             "amount": 30000000,
-            "label": "30 مليون"
+            "label": "30 مليون",
+            "donor_en": "Wad Hamza Al-Hamri"
           },
           {
             "donor": "مهند مركز النيل جماع",
             "amount": 50000000,
-            "label": "50 مليون"
+            "label": "50 مليون",
+            "donor_en": "Mohannad Markaz Al-Nil Jamaa"
           },
           {
             "donor": "شرف الدين محمد",
             "amount": 50000000,
-            "label": "50 مليون"
+            "label": "50 مليون",
+            "donor_en": "Sharaf Al-Din Mohamed"
           },
           {
             "donor": "الفاضل جابر حبيب",
             "amount": 50000000,
-            "label": "50 مليون"
+            "label": "50 مليون",
+            "donor_en": "Al-Fadil Jaber Habib"
           },
           {
             "donor": "محمد دفع الله الدقيل",
             "amount": 100000000,
-            "label": "100 مليون"
+            "label": "100 مليون",
+            "donor_en": "Mohamed Difallah Al-Digail"
           },
           {
             "donor": "محمد القرشي النعيمة",
             "amount": 50000000,
-            "label": "50 مليون"
+            "label": "50 مليون",
+            "donor_en": "Mohamed Al-Gurashi Al-Naima"
           },
           {
             "donor": "محمد المصباح النعيمة مستور",
             "amount": 50000000,
-            "label": "50 مليون"
+            "label": "50 مليون",
+            "donor_en": "Mohamed Al-Misbah Al-Naima Mustour"
           },
           {
             "donor": "روح الاستاذ عبدالغني سليمان",
             "amount": 100000000,
-            "label": "100 مليون"
+            "label": "100 مليون",
+            "donor_en": "In memory of Mr. Abdelghani Suleiman"
           },
           {
             "donor": "روح المرحوم مركز النيل",
             "amount": 50000000,
-            "label": "50 مليون"
+            "label": "50 مليون",
+            "donor_en": "In memory of the late Markaz Al-Nil"
           },
           {
             "donor": "روح المرحوم مركز النيل",
             "amount": 100000000,
-            "label": "100 مليون"
+            "label": "100 مليون",
+            "donor_en": "In memory of the late Markaz Al-Nil"
           },
           {
             "donor": "روح المرحوم صالح حامد عجبنا",
             "amount": 200000000,
-            "label": "200 مليون"
+            "label": "200 مليون",
+            "donor_en": "In memory of the late Saleh Hamid Ajbana"
           },
           {
             "donor": "روح المرحوم ابوالقاسم جابر حبيب",
             "amount": 50000000,
-            "label": "50 مليون"
+            "label": "50 مليون",
+            "donor_en": "In memory of the late Abu Al-Qasim Jaber Habib"
           },
           {
             "donor": "روح المرحوم حسن عدريب",
             "amount": 50000000,
-            "label": "50 مليون"
+            "label": "50 مليون",
+            "donor_en": "In memory of the late Hassan Adreeb"
           },
           {
             "donor": "الشيخ محمدعلي احمد جابك الله",
             "amount": 50000000,
-            "label": "50 مليون"
+            "label": "50 مليون",
+            "donor_en": "Sheikh Mohamed Ali Ahmed Jabakallah"
           },
           {
             "donor": "احمد عوض العامري",
             "amount": 20000000,
-            "label": "20 مليون"
+            "label": "20 مليون",
+            "donor_en": "Ahmed Awad Al-Amiri"
           },
           {
             "donor": "بشري حسين جماع",
             "amount": 1000000000,
-            "label": "1 مليار"
+            "label": "1 مليار",
+            "donor_en": "Bushra Hussein Jamaa"
           },
           {
             "donor": "مهند محمد ا حسين",
             "amount": 100000000,
-            "label": "100 مليون"
+            "label": "100 مليون",
+            "donor_en": "Mohannad Mohamed A. Hussein"
           },
           {
             "donor": "د ع الرحمن ح الهادي",
             "amount": 100000000,
-            "label": "100 مليون"
+            "label": "100 مليون",
+            "donor_en": "Dr. Abdelrahman H. Al-Hadi"
           },
           {
             "donor": "الحسين ابو شقة",
             "amount": 200000000,
-            "label": "200 مليون"
+            "label": "200 مليون",
+            "donor_en": "Al-Hussein Abu Shaqa"
           },
           {
             "donor": "الاستاذ صدام حسين الشرو",
             "amount": 100000000,
-            "label": "100 مليون"
+            "label": "100 مليون",
+            "donor_en": "Mr. Saddam Hussein Al-Sharo"
           },
           {
             "donor": "صالح جبارة حبيب",
             "amount": 50000000,
-            "label": "50 مليون"
+            "label": "50 مليون",
+            "donor_en": "Saleh Jabara Habib"
           },
           {
             "donor": "فاروق جبارة حبيب",
             "amount": 50000000,
-            "label": "50 مليون"
+            "label": "50 مليون",
+            "donor_en": "Farouk Jabara Habib"
           },
           {
             "donor": "مستور حسن جبير",
             "amount": 100000000,
-            "label": "100 مليون"
+            "label": "100 مليون",
+            "donor_en": "Mustour Hassan Jabir"
           },
           {
             "donor": "روح المرحوم الضي الرضي",
             "amount": 100000000,
-            "label": "100 مليون"
+            "label": "100 مليون",
+            "donor_en": "In memory of the late Al-Dhai Al-Radi"
           },
           {
             "donor": "د جمال حامد حمدان",
             "amount": 50000000,
-            "label": "50 مليون"
+            "label": "50 مليون",
+            "donor_en": "Dr. Gamal Hamid Hamdan"
           },
           {
             "donor": "روح المرحوم فضل بدوي",
             "amount": 50000000,
-            "label": "50 مليون"
+            "label": "50 مليون",
+            "donor_en": "In memory of the late Fadl Badawi"
           },
           {
             "donor": "ادم هلال",
             "amount": 50000000,
-            "label": "50 مليون"
+            "label": "50 مليون",
+            "donor_en": "Adam Hilal"
           },
           {
             "donor": "روح المرحوم احمد م ابراهيم عوض",
             "amount": 100000000,
-            "label": "100 مليون"
+            "label": "100 مليون",
+            "donor_en": "In memory of the late Ahmed M. Ibrahim Awad"
           },
           {
             "donor": "يسرا عبدالرحيم حامد",
             "amount": 20000000,
-            "label": "20 مليون"
+            "label": "20 مليون",
+            "donor_en": "Yousra Abdelrahim Hamid"
           },
           {
             "donor": "روح فضل حبيب و نجوي حماد",
             "amount": 100000000,
-            "label": "100 مليون"
+            "label": "100 مليون",
+            "donor_en": "In memory of Fadl Habib and Najwa Hammad"
           },
           {
             "donor": "روح المرحومة بتول محمد جبريل",
             "amount": 50000000,
-            "label": "50 مليون"
+            "label": "50 مليون",
+            "donor_en": "In memory of the late Batool Mohamed Gibreel"
           },
           {
             "donor": "فاعل خير",
             "amount": 220000000,
-            "label": "220 مليون"
+            "label": "220 مليون",
+            "donor_en": "A generous donor"
           },
           {
             "donor": "روح المرحوم عبدالله الامين",
             "amount": 100000000,
-            "label": "100 مليون"
+            "label": "100 مليون",
+            "donor_en": "In memory of the late Abdallah Al-Amin"
           },
           {
             "donor": "روح المرحوم الضي الرضي",
             "amount": 200000000,
-            "label": "200 مليون"
+            "label": "200 مليون",
+            "donor_en": "In memory of the late Al-Dhai Al-Radi"
           },
           {
             "donor": "فاعل خير",
             "amount": 30000000,
-            "label": "30 مليون"
+            "label": "30 مليون",
+            "donor_en": "A generous donor"
           },
           {
             "donor": "زكريا حسن النور",
             "amount": 30000000,
-            "label": "30 مليون"
+            "label": "30 مليون",
+            "donor_en": "Zakaria Hassan Al-Nour"
           },
           {
             "donor": "الاستاذ محمد عيسى عبدالرحمن المليح",
             "amount": 250000000,
-            "label": "250 مليون"
+            "label": "250 مليون",
+            "donor_en": "Mr. Mohamed Eissa Abdelrahman Al-Malih"
           },
           {
             "donor": "الاستاذة مديحة ادم الفكي",
             "amount": 250000000,
-            "label": "250 مليون"
+            "label": "250 مليون",
+            "donor_en": "Ms. Madiha Adam Al-Faki"
           },
           {
             "donor": "الاستاذ انور ادم الفكي",
             "amount": 50000000,
-            "label": "50 مليون"
+            "label": "50 مليون",
+            "donor_en": "Mr. Anwar Adam Al-Faki"
           },
           {
             "donor": "الاستاذ عباس عيسى عبدالرحمن المليح",
             "amount": 50000000,
-            "label": "50 مليون"
+            "label": "50 مليون",
+            "donor_en": "Mr. Abbas Eissa Abdelrahman Al-Malih"
           },
           {
             "donor": "روح المرحوم الرضي محمد حبيب الله",
             "amount": 100000000,
-            "label": "100 مليون"
+            "label": "100 مليون",
+            "donor_en": "In memory of the late Al-Radi Mohamed Habiballah"
           },
           {
             "donor": "فاعل خير بنية شفاء الوالدة",
             "amount": 450000000,
-            "label": "450 مليون"
+            "label": "450 مليون",
+            "donor_en": "A generous donor, for the recovery of his mother"
           },
           {
             "donor": "أسامه ياسر محمد أحمد",
             "amount": 100000000,
-            "label": "100 مليون"
+            "label": "100 مليون",
+            "donor_en": "Osama Yasser Mohamed Ahmed"
           },
           {
             "donor": "روح المرحوم أنس بابكر ابراهيم",
             "amount": 200000000,
-            "label": "200 مليون"
+            "label": "200 مليون",
+            "donor_en": "In memory of the late Anas Babiker Ibrahim"
           },
           {
             "donor": "روح المرحومة فاطمة بلك",
             "amount": 100000000,
-            "label": "100 مليون"
+            "label": "100 مليون",
+            "donor_en": "In memory of the late Fatima Bilik"
           },
           {
             "donor": "محمد التجاني مركح",
             "amount": 200000000,
-            "label": "200 مليون"
+            "label": "200 مليون",
+            "donor_en": "Mohamed Al-Tijani Markah"
           },
           {
             "donor": "لازم محمد لازم",
             "amount": 1000000000,
-            "label": "1 مليار"
+            "label": "1 مليار",
+            "donor_en": "Lazim Mohamed Lazim"
           },
           {
             "donor": "حفيد الاشراف",
             "amount": 30000000,
-            "label": "30 مليون"
+            "label": "30 مليون",
+            "donor_en": "A descendant of the Ashraf"
           },
           {
             "donor": "باشمهندس عبدو محمد محمود",
             "amount": 3000000000,
-            "label": "3 مليار"
+            "label": "3 مليار",
+            "donor_en": "Eng. Abdu Mohamed Mahmoud"
           },
           {
             "donor": "محمد زاكي حمدان",
             "amount": 3000000000,
-            "label": "3 مليار"
+            "label": "3 مليار",
+            "donor_en": "Mohamed Zaki Hamdan"
           },
           {
             "donor": "د سليمان ادم احمد",
             "amount": 5000000000,
-            "label": "5 مليار"
+            "label": "5 مليار",
+            "donor_en": "Dr. Suleiman Adam Ahmed"
           },
           {
             "donor": "لروح الحاج محمد حامد ابوروبا",
             "amount": 50000000,
-            "label": "50 مليون"
+            "label": "50 مليون",
+            "donor_en": "In memory of Al-Hajj Mohamed Hamid Abu Rooba"
           },
           {
             "donor": "لروح الحاج ناصر لازم عبدالله",
             "amount": 50000000,
-            "label": "50 مليون"
+            "label": "50 مليون",
+            "donor_en": "In memory of Al-Hajj Nasir Lazim Abdallah"
           },
           {
             "donor": "باشمهندس محجوب محمد احمد شرف الدين",
             "amount": 3000000000,
-            "label": "3 مليار"
+            "label": "3 مليار",
+            "donor_en": "Eng. Mahjoub Mohamed Ahmed Sharafeldin"
           },
           {
             "donor": "لروح المرحوم مهدي حسن عبدالله",
             "amount": 20000000,
-            "label": "20 مليون"
+            "label": "20 مليون",
+            "donor_en": "In memory of the late Mahdi Hassan Abdallah"
           },
           {
             "donor": "د عمر هارون",
             "amount": 50000000,
-            "label": "50 مليون"
+            "label": "50 مليون",
+            "donor_en": "Dr. Omar Haroun"
           },
           {
             "donor": "حمدان حماد جابر",
             "amount": 100000000,
-            "label": "100 مليون"
+            "label": "100 مليون",
+            "donor_en": "Hamdan Hammad Jaber"
           },
           {
             "donor": "عبدالباقي ابراهيم (بقه إسترليني)",
             "amount": 200000000,
-            "label": "200 مليون"
+            "label": "200 مليون",
+            "donor_en": "Abdelbagi Ibrahim (Bagah Esterlini)"
           },
           {
             "donor": "أباذر صلاح (عن والديه وأسرته ونفسه)",
             "amount": 200000000,
-            "label": "200 مليون"
+            "label": "200 مليون",
+            "donor_en": "Abathar Salah (on behalf of his parents, family and himself)"
           },
           {
             "donor": "د زكريا ادم احمد",
             "amount": 3000000000,
-            "label": "3 مليار"
+            "label": "3 مليار",
+            "donor_en": "Dr. Zakaria Adam Ahmed"
           },
           {
             "donor": "ادم عبدالله الفكي ابونبيل",
             "amount": 100000000,
-            "label": "100 مليون"
+            "label": "100 مليون",
+            "donor_en": "Adam Abdallah Al-Faki (Abu Nabil)"
           },
           {
             "donor": "عبدالله حسين ابو رحيمة",
             "amount": 100000000,
-            "label": "100 مليون"
+            "label": "100 مليون",
+            "donor_en": "Abdallah Hussein Abu Rahma"
           },
           {
             "donor": "لروح المرحوم عوض علي",
             "amount": 500000000,
-            "label": "500 مليون"
+            "label": "500 مليون",
+            "donor_en": "In memory of the late Awad Ali"
           },
           {
             "donor": "عبدالله ادم دريقة",
             "amount": 50000000,
-            "label": "50 مليون"
+            "label": "50 مليون",
+            "donor_en": "Abdallah Adam Dreiga"
           },
           {
             "donor": "صدام النور سليمان",
             "amount": 200000000,
-            "label": "200 مليون"
+            "label": "200 مليون",
+            "donor_en": "Saddam Al-Nour Suleiman"
           },
           {
             "donor": "حيدر محمد حامد ابوسمية",
             "amount": 100000000,
-            "label": "100 مليون"
+            "label": "100 مليون",
+            "donor_en": "Haidar Mohamed Hamid Abu Sumaya"
           },
           {
             "donor": "مبارك محمود السوداني",
             "amount": 200000000,
-            "label": "200 مليون"
+            "label": "200 مليون",
+            "donor_en": "Mubarak Mahmoud Al-Sudani"
           },
           {
             "donor": "انس الدقيل شيبون",
             "amount": 150000000,
-            "label": "150 مليون"
+            "label": "150 مليون",
+            "donor_en": "Anas Al-Digail Shaboon"
           },
           {
             "donor": "روح المرحوم شيبون صافي",
             "amount": 50000000,
-            "label": "50 مليون"
+            "label": "50 مليون",
+            "donor_en": "In memory of the late Shaboon Safi"
           },
           {
             "donor": "لروح المرحوم ابشقة وأبنائه الشهدين (ابراهيم / طلال)",
             "amount": 150000000,
-            "label": "150 مليون"
+            "label": "150 مليون",
+            "donor_en": "In memory of the late Abshaga and his martyred sons (Ibrahim / Talal)"
           },
           {
             "donor": "احمد حامد الهادي",
             "amount": 500000000,
-            "label": "500 مليون"
+            "label": "500 مليون",
+            "donor_en": "Ahmed Hamid Al-Hadi"
           },
           {
             "donor": "روح الفكي ابراهيم وميرغني الفكي",
             "amount": 100000000,
-            "label": "100 مليون"
+            "label": "100 مليون",
+            "donor_en": "In memory of Al-Faki Ibrahim and Mirghani Al-Faki"
           },
           {
             "donor": "معتز حامد بلك",
             "amount": 100000000,
-            "label": "100 مليون"
+            "label": "100 مليون",
+            "donor_en": "Motaz Hamid Bilik"
           },
           {
             "donor": "ازهري ابراهيم محمد",
             "amount": 50000000,
-            "label": "50 مليون"
+            "label": "50 مليون",
+            "donor_en": "Azhari Ibrahim Mohamed"
           },
           {
             "donor": "طارق م ع الكريم لروح الوالدة",
             "amount": 100000000,
-            "label": "100 مليون"
+            "label": "100 مليون",
+            "donor_en": "Tariq M. A. Al-Kareem, in memory of his mother"
           },
           {
             "donor": "عماد ادم حامد",
             "amount": 50000000,
-            "label": "50 مليون"
+            "label": "50 مليون",
+            "donor_en": "Emad Adam Hamid"
           },
           {
             "donor": "ايوب فضل حبيب",
             "amount": 50000000,
-            "label": "50 مليون"
+            "label": "50 مليون",
+            "donor_en": "Ayoub Fadl Habib"
           },
           {
             "donor": "جبريل عبدالكريم جبريل عبدالله",
             "amount": 50000000,
-            "label": "50 مليون"
+            "label": "50 مليون",
+            "donor_en": "Gibreel Abdelkareem Gibreel Abdallah"
           },
           {
             "donor": "لروح الوالد الله جابو يوسف",
             "amount": 200000000,
-            "label": "200 مليون"
+            "label": "200 مليون",
+            "donor_en": "In memory of the father, Jabo Yousif"
           },
           {
             "donor": "احمد مكين و اخوانه لروح والدتهم خديجة ع الغني",
             "amount": 1000000000,
-            "label": "1 مليار"
+            "label": "1 مليار",
+            "donor_en": "Ahmed Makeen and his brothers, in memory of their mother Khadija Abdelghani"
           },
           {
             "donor": "يوسف ادم",
             "amount": 50000000,
-            "label": "50 مليون"
+            "label": "50 مليون",
+            "donor_en": "Yousif Adam"
           },
           {
             "donor": "دكتور متولي محمود",
             "amount": 100000000,
-            "label": "100 مليون"
+            "label": "100 مليون",
+            "donor_en": "Dr. Metwali Mahmoud"
           },
           {
             "donor": "هاشم الجاك جادالسيد",
             "amount": 20000000,
-            "label": "20 مليون"
+            "label": "20 مليون",
+            "donor_en": "Hashim Al-Jak Jad Al-Sayed"
           },
           {
             "donor": "ا تجاني ادم جبريل",
             "amount": 50000000,
-            "label": "50 مليون"
+            "label": "50 مليون",
+            "donor_en": "Al-Tijani Adam Gibreel"
           },
           {
             "donor": "نورهن حامد نورهن",
             "amount": 50000000,
-            "label": "50 مليون"
+            "label": "50 مليون",
+            "donor_en": "Nourhan Hamid Nourhan"
           },
           {
             "donor": "اسرة د سليمان ادم احمد",
             "amount": 5000000000,
-            "label": "5 مليار"
+            "label": "5 مليار",
+            "donor_en": "The family of Dr. Suleiman Adam Ahmed"
           },
           {
             "donor": "محمود فضل السيد",
             "amount": 250000000,
-            "label": "250 مليون"
+            "label": "250 مليون",
+            "donor_en": "Mahmoud Fadl Al-Sayed"
           },
           {
             "donor": "يوسف الفكي",
             "amount": 50000000,
-            "label": "50 مليون"
+            "label": "50 مليون",
+            "donor_en": "Yousif Al-Faki"
           },
           {
             "donor": "نفيسة امبوري",
             "amount": 50000000,
-            "label": "50 مليون"
+            "label": "50 مليون",
+            "donor_en": "Nafisa Amburi"
           },
           {
             "donor": "عوض محمد مسلم",
             "amount": 30000000,
-            "label": "30 مليون"
+            "label": "30 مليون",
+            "donor_en": "Awad Mohamed Muslim"
           },
           {
             "donor": "جلال ادم فضل المولى",
             "amount": 30000000,
-            "label": "30 مليون"
+            "label": "30 مليون",
+            "donor_en": "Jalal Adam Fadl Al-Mola"
           },
           {
             "donor": "لروح ادم اسماعيل هلال (اورتي)",
             "amount": 150000000,
-            "label": "150 مليون"
+            "label": "150 مليون",
+            "donor_en": "In memory of Adam Ismail Hilal (Orti)"
           },
           {
             "donor": "د.نون الفاتح",
             "amount": 50000000,
-            "label": "50 مليون"
+            "label": "50 مليون",
+            "donor_en": "Dr. Noon Al-Fatih"
           },
           {
             "donor": "لروح المرحوم يعقوب حامد (ابوةجانبيرة)",
             "amount": 100000000,
-            "label": "100 مليون"
+            "label": "100 مليون",
+            "donor_en": "In memory of the late Yaqoub Hamid (Abu Gaberra)"
           },
           {
             "donor": "اخوة خيرين أيرلندا",
             "amount": 5000000000,
-            "label": "5 مليار"
+            "label": "5 مليار",
+            "donor_en": "Generous brothers in Ireland"
           },
           {
             "donor": "اخوه خيرين أيرلندا",
             "amount": 1000000000,
-            "label": "1 مليار"
+            "label": "1 مليار",
+            "donor_en": "A generous brother in Ireland"
           }
         ]
       },
@@ -693,35 +811,35 @@
       ],
       "committee_en": [
         {
-          "name": "باشمهندس مجاهد عبدالله",
+          "name": "Eng. Mujahid Abdallah",
           "role": "Committee chair"
         },
         {
-          "name": "المصري الريح",
+          "name": "Al-Masri Al-Reih",
           "role": "Financial secretary"
         },
         {
-          "name": "فواز الطاهر",
+          "name": "Fawaz Al-Tahir",
           "role": "Financial secretary"
         },
         {
-          "name": "معتصم آدم بلك",
+          "name": "Motasim Adam Bilik",
           "role": "Technical supervisor"
         },
         {
-          "name": "محمد نور دردوق",
+          "name": "Mohamed Nour Dardouq",
           "role": "Member"
         },
         {
-          "name": "حبيب محمد أحمد حسين",
+          "name": "Habib Mohamed Ahmed Hussein",
           "role": "Member"
         },
         {
-          "name": "د. عدنان عطا ناصر",
+          "name": "Dr. Adnan Ata Nasir",
           "role": "Member"
         },
         {
-          "name": "محمد أحمد حسن الشرو",
+          "name": "Mohamed Ahmed Hassan Al-Sharo",
           "role": "Member"
         }
       ],
