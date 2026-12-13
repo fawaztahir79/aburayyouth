@@ -679,7 +679,66 @@
             "label": "1 مليار"
           }
         ]
-      }
+      },
+      "title_en": "Solar Energy System for the Abu Rai Water Station",
+      "summary_en": "A humanitarian initiative to buy and install a solar system that powers the Abu Rai water station, securing drinking water and saving residents from thirst.",
+      "estimatedCost_en": "85 billion Sudanese pounds",
+      "details_en": [
+        "A call to the people of Abu Rai and to all who love doing good to help secure drinking water and save residents from thirst.",
+        "Amid the difficult humanitarian and economic conditions in Abu Rai and nearby areas, caused by the ongoing war, rising fuel prices and a severe shortage of cash, water stations face the threat of shutdown, as residents can no longer afford to run the groundwater wells (dawanki).",
+        "In Abu Rai, residents are unable to buy the fuel needed to run the water station, even though the price of a barrel of water has risen to four thousand pounds, an amount beyond the means of many families already struggling with poor living conditions and no cash.",
+        "Faced with this crisis, the people of Abu Rai launched this humanitarian initiative, calling on the sons and daughters of the area wherever they are, along with generous donors, organisations and supporting bodies, to help buy and install a solar system to run the water station, easing the burden on residents and freeing them from fuel, which has become expensive and hard to get.",
+        "Water is a basic right that cannot be done without, and helping the people of Abu Rai get through this crisis is a humanitarian and communal responsibility. We appeal to all the people of the area at home and abroad, and to every generous donor, to adopt this initiative and contribute what they can.",
+        "Together for water.. and together to save Abu Rai and nearby areas from thirst."
+      ],
+      "committee_en": [
+        {
+          "name": "باشمهندس مجاهد عبدالله",
+          "role": "Committee chair"
+        },
+        {
+          "name": "المصري الريح",
+          "role": "Financial secretary"
+        },
+        {
+          "name": "فواز الطاهر",
+          "role": "Financial secretary"
+        },
+        {
+          "name": "معتصم آدم بلك",
+          "role": "Technical supervisor"
+        },
+        {
+          "name": "محمد نور دردوق",
+          "role": "Member"
+        },
+        {
+          "name": "حبيب محمد أحمد حسين",
+          "role": "Member"
+        },
+        {
+          "name": "د. عدنان عطا ناصر",
+          "role": "Member"
+        },
+        {
+          "name": "محمد أحمد حسن الشرو",
+          "role": "Member"
+        }
+      ],
+      "bankAccounts_en": [
+        {
+          "bank": "Bankak",
+          "label": "Account number",
+          "value": "2511274",
+          "holder": "Al-Masri Al-Reih Mohamed"
+        },
+        {
+          "bank": "Transfer from other banks",
+          "label": "BBAN",
+          "value": "04025112740001",
+          "holder": "Al-Masri Al-Reih Mohamed"
+        }
+      ]
     }
   ]
 }
