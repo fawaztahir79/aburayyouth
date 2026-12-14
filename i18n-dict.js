@@ -466,7 +466,16 @@ window.ABURAY_DICT = {
  "التوثيقات: توثيقات لأشخاص ومآثر تحفظ ذاكرة المكان، تُنسب كل منها إلى من وثّقها.": "Documentation: records of people and deeds that preserve the place's memory, each credited to the person who documented it.",
  "مولانا الشيخ محمد أحمد مركح، رحمه الله: محاسنه ومآثره. توثيق: صلاح دامبا.": "Mawlana Sheikh Mohamed Ahmed Markh, may God have mercy on him: his virtues and deeds. Documented by: Salah Damba.",
  "مبادرة دعم المحتاجين بقرية أبوتامة: المكتب التنفيذي، اللجنة، وبيانات التواصل والتبرع.": "Support for the needy initiative in Abu Tama village: the executive office, the committee, and contact and donation details.",
- "صفحة قرية من دليل قرى إدارية أبوراي، غرب كردفان؛ بيانات أولية قيد المراجعة.": "Village page from the village guide of the Abu-Ray Administrative Unit, West Kordofan; preliminary data under review."
+ "صفحة قرية من دليل قرى إدارية أبوراي، غرب كردفان؛ بيانات أولية قيد المراجعة.": "Village page from the village guide of the Abu-Ray Administrative Unit, West Kordofan; preliminary data under review.",
+ "أبوراي .. تجمعنا. تكافل أبناء قرية أبوتامة لدعم المحتاجين.": "Abu-Ray .. Unites Us. The people of Abu Tama village support one another to help those in need.",
+ "أبوراي .. تجمعنا. ملخص بصري لبيانات القرى الموثقة: الخدمات والسكان والأسواق.": "Abu-Ray .. Unites Us. A visual summary of documented village data: services, population and markets.",
+ "أبوراي .. تجمعنا. مبادرات خيرية يقودها أبناء الإدارية.": "Abu-Ray .. Unites Us. Charitable initiatives led by the sons and daughters of the administrative unit.",
+ "ساهم في حفظ ذاكرة القرى ومعلوماتها للأجيال القادمة.": "Help preserve the memory and information of the villages for future generations.",
+ "أبوراي | أرض الخير وناسها الطيبين": "Abu-Ray | A land of goodness and good people",
+ "أبوراي .. تجمعنا. موقع مجتمعي يوثق القرى والهوية والأنشطة والمبادرات في غرب كردفان، السودان.": "Abu-Ray .. Unites Us. A community website documenting the villages, identity, activities and initiatives of West Kordofan, Sudan.",
+ "أبوراي .. تجمعنا. توثيقات لأشخاص ومآثر تحفظ ذاكرة المكان.": "Abu-Ray .. Unites Us. Documentation of people and their deeds that preserve the memory of the place.",
+ "أبوراي .. تجمعنا. بيانات القرية وخدماتها وصورها.": "Abu-Ray .. Unites Us. Village data, services and photos.",
+ "محاسن الشيخ ومآثره، رحمه الله. توثيق: صلاح دامبا.": "The virtues and deeds of the Sheikh, may God have mercy on him. Documented by Salah Damba."
 };
 window.ABURAY_PATTERNS = [
  [

@@ -214,6 +214,10 @@
     if (!root.dataset.titleAr) root.dataset.titleAr = document.title;
     if (lang === "en" && root.dataset.titleEn) document.title = root.dataset.titleEn;
 
+    document.querySelectorAll('meta[property="og:title"], meta[property="og:description"]').forEach(function (m) {
+      if (!m.dataset.ar) m.dataset.ar = m.getAttribute("content") || "";
+    });
+
     var desc = document.querySelector('meta[name="description"]');
     if (desc) {
       if (!desc.dataset.ar) desc.dataset.ar = desc.getAttribute("content") || "";
@@ -246,6 +250,9 @@
 
     if (lang !== "en") return;
     loadDict();
+    document.querySelectorAll('meta[property="og:title"], meta[property="og:description"]').forEach(function (m) {
+      if (m.dataset.ar) m.setAttribute("content", translate(m.dataset.ar));
+    });
     if (desc && !desc.dataset.en) desc.setAttribute("content", translate(desc.dataset.ar));
     observe();
     translateTree(document);
