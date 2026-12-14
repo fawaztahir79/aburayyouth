@@ -802,18 +802,19 @@
             "label": "30 مليون",
             "donor_en": "Mohamed Awad Muslim"
           }
-        ]
+        ],
+        "goalLabel_en": "85 billion Sudanese pounds"
       },
-      "title_en": "Solar Energy System for the Abu Rai Water Station",
-      "summary_en": "A humanitarian initiative to buy and install a solar system that powers the Abu Rai water station, securing drinking water and saving residents from thirst.",
+      "title_en": "Solar Energy System for the Abu-Ray Water Station",
+      "summary_en": "A humanitarian initiative to buy and install a solar system that powers the Abu-Ray water station, so residents keep access to safe drinking water.",
       "estimatedCost_en": "85 billion Sudanese pounds",
       "details_en": [
-        "A call to the people of Abu Rai and to all who love doing good to help secure drinking water and save residents from thirst.",
-        "Amid the difficult humanitarian and economic conditions in Abu Rai and nearby areas, caused by the ongoing war, rising fuel prices and a severe shortage of cash, water stations face the threat of shutdown, as residents can no longer afford to run the groundwater wells (dawanki).",
-        "In Abu Rai, residents are unable to buy the fuel needed to run the water station, even though the price of a barrel of water has risen to four thousand pounds, an amount beyond the means of many families already struggling with poor living conditions and no cash.",
-        "Faced with this crisis, the people of Abu Rai launched this humanitarian initiative, calling on the sons and daughters of the area wherever they are, along with generous donors, organisations and supporting bodies, to help buy and install a solar system to run the water station, easing the burden on residents and freeing them from fuel, which has become expensive and hard to get.",
-        "Water is a basic right that cannot be done without, and helping the people of Abu Rai get through this crisis is a humanitarian and communal responsibility. We appeal to all the people of the area at home and abroad, and to every generous donor, to adopt this initiative and contribute what they can.",
-        "Together for water.. and together to save Abu Rai and nearby areas from thirst."
+        "We call on the people of Abu-Ray and everyone who wants to do good to help keep drinking water flowing to the community.",
+        "The humanitarian and economic situation in Abu-Ray and nearby areas is extremely difficult. The ongoing war, rising fuel prices and a severe shortage of cash have left water stations at risk of shutting down, because residents can no longer afford to run the groundwater wells (locally called dawanki).",
+        "Residents cannot afford the fuel needed to run the water station. The price of a barrel of water has risen to 4,000 pounds, a cost many families already struggling without cash cannot meet.",
+        "In response, the people of Abu-Ray launched this initiative and call on the sons and daughters of the area, wherever they live, along with generous donors, organisations and supporting bodies, to help buy and install a solar system for the water station. This would reduce the burden on residents and free them from relying on fuel, which has become expensive and hard to obtain.",
+        "Water is a basic need, and helping the people of Abu-Ray get through this crisis is a shared humanitarian responsibility. We ask everyone in the area, at home and abroad, and every generous donor to support this initiative with whatever they can.",
+        "Together for water, and together to protect Abu-Ray and nearby areas from thirst."
       ],
       "committee_en": [
         {
@@ -862,7 +863,8 @@
           "value": "04025112740001",
           "holder": "Al-Masri Al-Reih Mohamed"
         }
-      ]
+      ],
+      "type_en": "Public benefit"
     }
   ]
 }
