@@ -12,7 +12,7 @@
         "population": "3,000 نسمة (رقم محدد للنسخة التجريبية بناءً على توجيه إدارة السجل؛ غير معتمد نهائياً)",
         "families": "وردت تقديرات متباينة: 10 و750 و1,000 أسرة",
         "review": "تم تحديد عدد السكان بـ3,000 لأغراض النسخة التجريبية فقط؛ بقية البيانات والخدمات تحتاج مراجعة بسبب اختلاف الإفادات",
-        "water": "وردت مياه أمطار وحفائر، كما وردت الدوانكي في رد آخر. توفر المياه وُصف بأنه شحيح أو موسمي أو متوفر دائماً أو غير متوفر؛ يلزم التحقق",
+        "water": "وردت مياه أمطار وحفائر، كما وردت الدونكي في رد آخر. توفر المياه وُصف بأنه شحيح أو موسمي أو متوفر دائماً أو غير متوفر؛ يلزم التحقق",
         "education": "مدرسة أساسية مختلطة؛ وُصفت المباني بأنها تحتاج إلى صيانة أو سيئة، مع إفادة بوجود مدرسة متوقفة في أحد الردود",
         "health": "توجد إفادة بوجود قابلة صحية، بينما اختلفت الردود بشأن المنشأة الصحية؛ أحد الردود ذكر عيادة متوقفة",
         "market": "ورد ذكر سوق أبوتامة يوم الأحد، لكن اختلفت الردود حول كونه أسبوعياً أو دائماً، كما ورد رد ينفي وجود سوق؛ وأفادت استمارة أحدث بأنه سوق أسبوعي يوم الأحد، وأن أهم السلع الفول والدخن، مع وجود متاجر دائمة",
@@ -22,13 +22,28 @@
           "مياه: مصادر متنوعة",
           "مدرسة أساسية مختلطة",
           "خدمات سوق أسبوعي"
+        ],
+        "sheikh_en": "Two names appear in the forms: Abu Dukka, and Salim Mohamed Ali Abu Dukka / Mohamdeen",
+        "population_en": "3,000 people (a fixed figure for the trial version, on the records office's instruction; not finally approved)",
+        "families_en": "Estimates vary: 10, 750 and 1,000 families",
+        "review_en": "The population is set at 3,000 for trial purposes only; the rest of the data and services need review because the accounts differ",
+        "water_en": "Rainwater and hafir (rain-fed pond) sources were reported, and a donki was mentioned in another response. Water availability was described as scarce, seasonal, permanently available, or unavailable; this needs verification",
+        "education_en": "A mixed primary school. Its buildings were described as needing maintenance or as in poor condition, and one response reported a school that has stopped operating",
+        "health_en": "One response reports a midwife. The responses disagree about the health facility, and one mentions a clinic that is out of service",
+        "market_en": "The Abu Tama market was mentioned as held on Sunday, but responses disagree on whether it is weekly or permanent, and one response denies that a market exists. The most recent form says it is a weekly market held on Sunday, with fava beans and dukhn (millet) as the main goods, and that permanent shops exist",
+        "note_en": "4 forms; preliminary data under review, not finally approved",
+        "history_en": "A village in the Abu-Ray administrative unit, about 10 kilometres from Abu-Ray. Several roads connect to it, and its schools need more attention.",
+        "services_en": [
+          "Water: various sources",
+          "Mixed primary school",
+          "Weekly market services"
         ]
       },
       "record": {
         "sheikh": "سالم محمد علي / محمد رمضان",
         "population": "750–3,000",
         "numbersType": "تقديرية",
-        "water": "شحيحة، لا توجد دوانكي",
+        "water": "شحيحة، لا توجد دونكي",
         "education": "مدرسة أساسية، مبانٍ سيئة",
         "health": "عيادة أو مركز متوقف",
         "police": "لا يوجد",
@@ -37,15 +52,24 @@
         "reliability": "ضعيفة لتضارب البيانات",
         "updated": "18/10/2026",
         "reviewNotes": "تم دمج 4 سجلات واستبعاد 300,000 كخطأ مطبعي محتمل",
-        "fieldNotes": ""
+        "fieldNotes": "",
+        "sheikh_en": "Salim Mohamed Ali / Mohamed Ramadan",
+        "water_en": "Scarce, no donki",
+        "education_en": "Primary school, poor buildings",
+        "health_en": "Clinic or center out of service",
+        "police_en": "None",
+        "reviewStatus_en": "Complete after merge",
+        "reliability_en": "Weak, due to conflicting data",
+        "reviewNotes_en": "Four records merged; population figure of 300,000 excluded as a probable typo"
       },
       "needs": {
         "water": {
-          "text": "عدم وجود دوانكي، والوقود (الجاز)، ومشكلات دائمة في المياه",
+          "text": "عدم وجود دونكي، والوقود (الجاز)، ومشكلات دائمة في المياه",
           "themes": [
             "sources",
             "fuel"
-          ]
+          ],
+          "text_en": "Lack of donki, fuel (kerosene), and persistent water problems"
         },
         "education": {
           "text": "مدارس ومعلمون، وتأهيل المباني (وُصفت بأنها غير مؤهلة تماماً)، وبناء، وكتب",
@@ -54,16 +78,20 @@
             "teachers",
             "buildings",
             "supplies"
-          ]
+          ],
+          "text_en": "Schools and teachers, rehabilitation of the buildings (described as completely unfit), construction, and books"
         },
         "health": {
           "text": "مركز صحي",
           "themes": [
             "facility"
-          ]
+          ],
+          "text_en": "Health center"
         },
-        "other": "وصف أحد الردود الحاجة بأنها «كل شيء: المياه والصحة والتعليم»"
-      }
+        "other": "وصف أحد الردود الحاجة بأنها «كل شيء: المياه والصحة والتعليم»",
+        "other_en": "One response described the need as “everything: water, health, and education”"
+      },
+      "name_en": "Abu Tama"
     },
     {
       "name": "ابوقيد",
@@ -73,23 +101,34 @@
     {
       "name": "ابومليسي",
       "guide": {
-        "water": "ذُكرت الدوانكي ومياه الشرب المتوفرة دائماً",
+        "water": "ذُكرت الدونكي ومياه الشرب المتوفرة دائماً",
         "education": "مدرسة حكومية بالمرحلة الابتدائية؛ حالة المباني وُصفت بأنها سيئة، مع إفادة بالحاجة إلى الصيانة ووجود مدرسة متوقفة",
         "health": "وردت إفادة بوجود قابلة وصيدلية، ولا توجد وسيلة إسعاف بحسب الرد",
         "market": "سوق أسبوعي؛ ورد اسم السوق بصيغة تحتاج إلى مراجعة، ويومه الخميس",
         "note": "استمارة واحدة؛ بيانات أولية قيد المراجعة وغير معتمدة نهائياً",
-        "history": "قرية ذات حضور مجتمعي نشط، وتتوفر فيها مصادر مياه ودوانكي، إلى جانب مدرسة أساسية.",
+        "history": "قرية ذات حضور مجتمعي نشط، وتتوفر فيها مصادر مياه ودونكي، إلى جانب مدرسة أساسية.",
         "services": [
-          "دوانكي ومياه شرب",
+          "دونكي ومياه شرب",
           "مدرسة أساسية",
           "سوق أسبوعي"
+        ],
+        "water_en": "Donki and permanently available drinking water were mentioned",
+        "education_en": "A government primary school. Its buildings were described as in poor condition, with a need for maintenance, and a school that has stopped operating was reported",
+        "health_en": "A midwife and a pharmacy were reported, and according to the response there is no ambulance",
+        "market_en": "Weekly market. The market's name appears in a form that needs review; it is held on Thursday",
+        "note_en": "One form; preliminary data under review, not finally approved",
+        "history_en": "An active community village, with water sources and donki available, alongside a primary school.",
+        "services_en": [
+          "Donki and drinking water",
+          "Primary school",
+          "Weekly market"
         ]
       },
       "record": {
         "sheikh": "غير مذكور",
         "population": "غير مذكور",
         "numbersType": "غير مذكور",
-        "water": "دوانكي متوفرة دائماً",
+        "water": "دونكي متوفرة دائماً",
         "education": "مدرسة ابتدائية، مبانٍ سيئة",
         "health": "لا يوجد",
         "police": "لا يوجد",
@@ -98,8 +137,17 @@
         "reliability": "متوسطة لنقص البيانات",
         "updated": "13/10/2026",
         "reviewNotes": "سجل وحيد متاح",
-        "fieldNotes": ""
-      }
+        "fieldNotes": "",
+        "sheikh_en": "Not stated",
+        "water_en": "Donki available year-round",
+        "education_en": "Primary school, poor buildings",
+        "health_en": "None",
+        "police_en": "None",
+        "reviewStatus_en": "Complete",
+        "reliability_en": "Medium, due to missing data",
+        "reviewNotes_en": "Only one record available"
+      },
+      "name_en": "Abu Mulaisi"
     },
     {
       "name": "اخيضر",
@@ -115,16 +163,28 @@
       "name": "الجقومي",
       "guide": {
         "review": "استمارة واحدة؛ لم يُذكر عدد السكان ولا اسم الشيخ، ويلزم استكمال البيانات",
-        "water": "الدوانكي مصدر المياه (عددها 1 وهي عاملة)؛ مياه الشرب متوفرة دائماً",
+        "water": "الدونكي مصدر المياه (عددها 1 وهي عاملة)؛ مياه الشرب متوفرة دائماً",
         "education": "مدرسة الجقومي الابتدائية الحكومية؛ المباني تحتاج إلى صيانة، مع إفادة بوجود مدرسة متوقفة عن العمل",
         "health": "لم يُذكر وجود قابلة أو منشأة صحية أو صيدلية أو وسيلة إسعاف",
         "market": "سوق الجقومي الأسبوعي يوم الأحد؛ أهم السلع: الأساسيات. لم يُعرف إن كانت هناك متاجر دائمة، ولا توجد أماكن لبيع المنتجات الزراعية والحيوانية",
         "note": "استمارة بتاريخ 18 أكتوبر 2026؛ بيانات أولية قيد المراجعة وغير معتمدة نهائياً",
         "history": "قرية في إدارية أبوراي، طريقها ترابي، وأقرب مركز شرطة لها أم دبيبة.",
         "services": [
-          "دوانكي",
+          "دونكي",
           "مدرسة ابتدائية",
           "سوق أسبوعي يوم الأحد"
+        ],
+        "review_en": "One form; the population and the sheikh's name are not stated, and the data needs to be completed",
+        "water_en": "Donki is the water source (one, and it is working); drinking water is available year-round",
+        "education_en": "Al-Jaqoumi government primary school. The buildings need maintenance, and a school that has stopped operating was reported",
+        "health_en": "No midwife, health facility, pharmacy, or ambulance was reported",
+        "market_en": "Al-Jaqoumi weekly market on Sunday; main goods: basic necessities. It is not known whether there are permanent shops, and there are no places to sell agricultural and livestock products",
+        "note_en": "Form dated 18 October 2026; preliminary data under review, not finally approved",
+        "history_en": "A village in the Abu-Ray administrative unit, with an unpaved road. The nearest police station is Umm Dibeiba.",
+        "services_en": [
+          "Donki",
+          "Primary school",
+          "Weekly market on Sunday"
         ]
       },
       "record": {
@@ -132,7 +192,7 @@
         "population": "غير مذكور",
         "families": "غير مذكور",
         "numbersType": "غير مذكور",
-        "water": "دوانكي متوفرة دائماً",
+        "water": "دونكي متوفرة دائماً",
         "education": "مدرسة ابتدائية تحتاج إلى صيانة",
         "health": "لا يوجد",
         "police": "لا يوجد",
@@ -141,8 +201,17 @@
         "reliability": "متوسطة لنقص البيانات",
         "updated": "18/10/2026",
         "reviewNotes": "سجل وحيد متاح؛ لم يُذكر عدد السكان ولا اسم الشيخ",
-        "fieldNotes": ""
-      }
+        "fieldNotes": "",
+        "sheikh_en": "Not stated",
+        "water_en": "Donki available year-round",
+        "education_en": "Primary school needing maintenance",
+        "health_en": "None",
+        "police_en": "None",
+        "reviewStatus_en": "Complete",
+        "reliability_en": "Medium, due to missing data",
+        "reviewNotes_en": "Only one record available; the population and the sheikh's name are not stated"
+      },
+      "name_en": "Al-Jaqoumi"
     },
     {
       "name": "الحلفاية",
@@ -171,7 +240,7 @@
         "population": "نحو 1,500 نسمة (تقديري)",
         "families": "نحو 150 أسرة (تقديري)",
         "review": "تقديرات من استمارة واحدة، غير معتمدة رسمياً",
-        "water": "مياه أمطار وحفائر؛ توفر مياه الشرب شحيح، ولا توجد دوانكي بحسب الرد",
+        "water": "مياه أمطار وحفائر؛ توفر مياه الشرب شحيح، ولا توجد دونكي بحسب الرد",
         "education": "مدرسة أم دودلي الأساسية المختلطة؛ المباني وُصفت بأنها سيئة وتحتاج إلى تحسين",
         "health": "لم يُذكر وجود منشأة صحية أو قابلة أو صيدلية؛ وردت إفادة بوجود وسيلة لنقل المرضى",
         "market": "سوق أم دودلي الأسبوعي يوم الأربعاء",
@@ -182,6 +251,22 @@
           "مدرسة أساسية مختلطة",
           "صيدلية / عيادة مطلوبة",
           "سوق أسبوعي"
+        ],
+        "sheikh_en": "Al-Hadi Abdellatif Mohamed Eissa",
+        "population_en": "About 1,500 people (estimate)",
+        "families_en": "About 150 families (estimate)",
+        "review_en": "Estimates from one form, not officially approved",
+        "water_en": "Rainwater and hafir sources; drinking water is scarce, and according to the response there are no donki",
+        "education_en": "Umm Dudley mixed primary school. The buildings were described as poor and in need of improvement",
+        "health_en": "No health facility, midwife, or pharmacy was mentioned; one response reported a means of transporting patients",
+        "market_en": "Umm Dudley weekly market on Wednesday",
+        "note_en": "Form dated 14 October 2026; preliminary data under review, not finally approved",
+        "history_en": "Umm Dudley is far from Abu-Ray, and its people depend on rainwater and hafir sources. The village is working to improve education and basic services.",
+        "services_en": [
+          "Rainwater and hafir",
+          "Mixed primary school",
+          "Pharmacy / clinic needed",
+          "Weekly market"
         ]
       },
       "record": {
@@ -197,14 +282,23 @@
         "reliability": "عالية لسجل وحيد",
         "updated": "14/10/2026",
         "reviewNotes": "سجل وحيد متاح",
-        "fieldNotes": ""
+        "fieldNotes": "",
+        "sheikh_en": "Al-Hadi Abdellatif Mohamed Eissa",
+        "water_en": "Scarce rainwater",
+        "education_en": "Primary school, poor buildings",
+        "health_en": "Clinic and pharmacy",
+        "police_en": "None",
+        "reviewStatus_en": "Complete",
+        "reliability_en": "High for a single record",
+        "reviewNotes_en": "Only one record available"
       },
       "needs": {
         "water": {
-          "text": "عدم وجود دوانكي أو آبار، وبعد المسافة",
+          "text": "عدم وجود دونكي أو آبار، وبعد المسافة",
           "themes": [
             "sources"
-          ]
+          ],
+          "text_en": "Lack of donki or wells, and the long distance"
         },
         "education": {
           "text": "فصول دراسية وكتب ومعلمون",
@@ -212,16 +306,19 @@
             "buildings",
             "supplies",
             "teachers"
-          ]
+          ],
+          "text_en": "Classrooms, books, and teachers"
         },
         "health": {
           "text": "عيادة وصيدلية",
           "themes": [
             "facility",
             "pharmacy"
-          ]
+          ],
+          "text_en": "Clinic and pharmacy"
         }
-      }
+      },
+      "name_en": "Umm Dudley"
     },
     {
       "name": "ام رميلة",
@@ -230,7 +327,7 @@
         "population": "نحو 750 نسمة (تقديري)",
         "families": "نحو 150 أسرة (تقديري)",
         "review": "تقديرات من استمارة واحدة، غير معتمدة رسمياً",
-        "water": "تعتمد على مياه الأمطار والحفائر؛ أفادت الاستمارة بعدم توفر مياه الشرب، وبالحاجة إلى محطة مياه. لا توجد دوانكي بحسب الرد",
+        "water": "تعتمد على مياه الأمطار والحفائر؛ أفادت الاستمارة بعدم توفر مياه الشرب، وبالحاجة إلى محطة مياه. لا توجد دونكي بحسب الرد",
         "education": "مدرسة أم رميلة الابتدائية المختلطة؛ المباني وُصفت بأنها سيئة، مع إفادة بتوقف المدرسة والحاجة إلى الكوادر والصيانة",
         "health": "لم يُذكر وجود قابلة أو منشأة صحية أو صيدلية أو وسيلة إسعاف",
         "market": "أفادت الاستمارة بعدم وجود سوق داخل القرية",
@@ -239,6 +336,20 @@
         "services": [
           "مياه أمطار وحفائر",
           "مدرسة ابتدائية مختلطة"
+        ],
+        "sheikh_en": "Hamad Hammad Allah Gad Hamad",
+        "population_en": "About 750 people (estimate)",
+        "families_en": "About 150 families (estimate)",
+        "review_en": "Estimates from one form, not officially approved",
+        "water_en": "Depends on rainwater and hafir sources; the form reported that drinking water is not available and that a water station is needed. There are no donki according to the response",
+        "education_en": "Umm Rumaila mixed primary school. The buildings were described as poor, and the form reported that the school has stopped and needs staff and maintenance",
+        "health_en": "No midwife, health facility, pharmacy, or ambulance was mentioned",
+        "market_en": "The form reported that there is no market inside the village",
+        "note_en": "Form dated 13 October 2026; preliminary data under review, not finally approved",
+        "history_en": "A village east of Abu-Ray city, reached through the Abu Kilkilak water station. It is distinguished by its people's efforts to support the school and improve the learning environment.",
+        "services_en": [
+          "Rainwater and hafir",
+          "Mixed primary school"
         ]
       },
       "record": {
@@ -254,20 +365,30 @@
         "reliability": "عالية لسجل وحيد",
         "updated": "13/10/2026",
         "reviewNotes": "سجل وحيد متاح",
-        "fieldNotes": ""
+        "fieldNotes": "",
+        "sheikh_en": "Hamad Hammad Allah Gad Hamad",
+        "water_en": "Rainwater, carried by animals",
+        "education_en": "Primary school, poor buildings",
+        "health_en": "None",
+        "police_en": "Normal situation according to the report",
+        "reviewStatus_en": "Complete",
+        "reliability_en": "High for a single record",
+        "reviewNotes_en": "Only one record available"
       },
       "needs": {
         "water": {
           "text": "محطة مياه (لا توجد محطة بالقرية ويُنقل الماء من مصدر آخر)",
           "themes": [
             "sources"
-          ]
+          ],
+          "text_en": "A water station (the village has none, and water is carried from another source)"
         },
         "education": {
           "text": "الكادر المؤهل وتهيئة البيئة المناسبة للتعليم",
           "themes": [
             "teachers"
-          ]
+          ],
+          "text_en": "Qualified staff and a suitable learning environment"
         },
         "health": {
           "text": "قابلة وطبيب ومركز صحي وصيدلية",
@@ -275,9 +396,11 @@
             "staff",
             "facility",
             "pharmacy"
-          ]
+          ],
+          "text_en": "Midwife, doctor, health center, and pharmacy"
         }
-      }
+      },
+      "name_en": "Umm Rumaila"
     },
     {
       "name": "ام عويشة",
@@ -291,15 +414,29 @@
         "population": "نحو 200 نسمة (تقديري)",
         "families": "نحو 11 أسرة (تقديري)؛ وورد عدد الذكور 6 والإناث 5، ولا يتسق ذلك مع عدد السكان",
         "review": "تقديرات من استمارة واحدة، وبعض أرقامها غير متسقة؛ يلزم تأكيدها",
-        "water": "الدوانكي مصدر المياه؛ مياه الشرب متوفرة دائماً. ورد أن عدد الدوانكي 1 وأنها عاملة ومتوقفة في آن واحد، وهي إفادة تحتاج توضيحاً",
+        "water": "الدونكي مصدر المياه؛ مياه الشرب متوفرة دائماً. ورد أن عدد الدونكي 1 وأنها عاملة ومتوقفة في آن واحد، وهي إفادة تحتاج توضيحاً",
         "education": "مدرسة ابتدائية حكومية واحدة؛ المباني وُصفت بأنها سيئة وتحتاج إلى صيانة، ولم يُعرف إن كانت هناك مدرسة متوقفة",
         "health": "لا توجد منشأة صحية ولا صيدلية ولا وسيلة إسعاف؛ أجابت الاستمارة بعدم وجود قابلة صحية مع ذكر عددها 1",
         "market": "أفادت الاستمارة بعدم وجود سوق داخل القرية",
         "note": "استمارة بتاريخ 18 أكتوبر 2026؛ بيانات أولية قيد المراجعة وغير معتمدة نهائياً",
         "history": "قرية في إدارية أبوراي، تبعد نحو 40 كيلومتراً عن أبوراي، وأقرب مركز شرطة لها أبوراي.",
         "services": [
-          "دوانكي",
+          "دونكي",
           "مدرسة ابتدائية"
+        ],
+        "sheikh_en": "Adam Al-Tahir Hamad",
+        "population_en": "About 200 people (estimate)",
+        "families_en": "About 11 families (estimate); the number of males is 6 and females is 5, which does not match the population figure",
+        "review_en": "Estimates from one form; some of its figures are inconsistent and need confirmation",
+        "water_en": "The donki is the water source; drinking water is available year-round. The form says there is one donki and that it is both working and out of service at once, a statement that needs clarification",
+        "education_en": "One government primary school; the buildings were described as poor and in need of maintenance. It is not known whether a school has stopped operating",
+        "health_en": "No health facility, pharmacy, or ambulance; the form answered that there is no midwife while giving her number as 1",
+        "market_en": "The form reported that there is no market inside the village",
+        "note_en": "Form dated 18 October 2026; preliminary data under review, not finally approved",
+        "history_en": "A village in the Abu-Ray administrative unit, about 40 kilometres from Abu-Ray. The nearest police station is in Abu-Ray.",
+        "services_en": [
+          "Donki",
+          "Primary school"
         ]
       },
       "record": {
@@ -307,7 +444,7 @@
         "population": "200",
         "families": "11",
         "numbersType": "غير مذكور",
-        "water": "دوانكي متوفرة دائماً",
+        "water": "دونكي متوفرة دائماً",
         "education": "مدرسة ابتدائية، مبانٍ سيئة",
         "health": "لا يوجد",
         "police": "لا يوجد",
@@ -315,23 +452,35 @@
         "reviewStatus": "مكتملة",
         "reliability": "متوسطة لتناقض بعض الأرقام",
         "updated": "18/10/2026",
-        "reviewNotes": "سجل وحيد متاح؛ بعض الأرقام لا تتسق: الذكور 6 والإناث 5 مقابل 200 نسمة، ودوانكي واحدة عاملة ومتوقفة معاً، وقابلة صحية بإجابة «لا» وعددها 1",
-        "fieldNotes": ""
+        "reviewNotes": "سجل وحيد متاح؛ بعض الأرقام لا تتسق: الذكور 6 والإناث 5 مقابل 200 نسمة، ودونكي واحدة عاملة ومتوقفة معاً، وقابلة صحية بإجابة «لا» وعددها 1",
+        "fieldNotes": "",
+        "sheikh_en": "Adam Al-Tahir Hamad",
+        "water_en": "Donki available year-round",
+        "education_en": "Primary school, poor buildings",
+        "health_en": "None",
+        "police_en": "None",
+        "market_en": "None",
+        "reviewStatus_en": "Complete",
+        "reliability_en": "Medium, due to inconsistent figures",
+        "reviewNotes_en": "Only one record available; some figures are inconsistent: 6 males and 5 females against 200 people; one donki both working and out of service; a midwife answered “no” while the count is 1"
       },
       "needs": {
         "education": {
           "text": "مدارس",
           "themes": [
             "schools"
-          ]
+          ],
+          "text_en": "Schools"
         },
         "health": {
           "text": "مستشفى",
           "themes": [
             "facility"
-          ]
+          ],
+          "text_en": "Hospital"
         }
-      }
+      },
+      "name_en": "Abu Musiqi"
     },
     {
       "name": "بليلة",
@@ -345,16 +494,31 @@
         "population": "نحو 2,000 نسمة (تقديري)",
         "families": "نحو 600 أسرة (تقديري)",
         "review": "تقديرات من استمارة واحدة، غير معتمدة رسمياً",
-        "water": "الدوانكي مصدر المياه (عددها 1 وهي عاملة)؛ مياه الشرب شحيحة",
+        "water": "الدونكي مصدر المياه (عددها 1 وهي عاملة)؛ مياه الشرب شحيحة",
         "education": "مدرسة جبارة الأساسية الحكومية بالمرحلة الابتدائية؛ المباني وُصفت بأنها سيئة، مع إفادة بوجود مدرسة متوقفة عن العمل",
         "health": "لم يُذكر وجود قابلة أو منشأة صحية أو صيدلية أو وسيلة إسعاف",
         "market": "سوق جبارة الأسبوعي يوم الجمعة؛ يُباع فيه الإنتاج الزراعي من المحاصيل والأغنام. توجد متاجر دائمة وأماكن لبيع المنتجات الزراعية والحيوانية، ووُصف النشاط التجاري بأنه جيد في فترة ما بعد الخريف",
         "note": "استمارة بتاريخ 18 أكتوبر 2026؛ بيانات أولية قيد المراجعة وغير معتمدة نهائياً",
         "history": "قرية في إدارية أبوراي، تبعد نحو 60 كيلومتراً عن أبوراي، وطريقها ترابي.",
         "services": [
-          "دوانكي",
+          "دونكي",
           "مدرسة أساسية",
           "سوق أسبوعي"
+        ],
+        "sheikh_en": "Alyan Seddik Youssef",
+        "population_en": "About 2,000 people (estimate)",
+        "families_en": "About 600 families (estimate)",
+        "review_en": "Estimates from one form, not officially approved",
+        "water_en": "The donki is the water source (one, and it is working); drinking water is scarce",
+        "education_en": "Jabara government primary school for the primary stage. The buildings were described as poor, and a school that has stopped operating was reported",
+        "health_en": "No midwife, health facility, pharmacy, or ambulance was mentioned",
+        "market_en": "Jabara weekly market on Friday, where agricultural produce (crops and sheep) is sold. There are permanent shops and places to sell agricultural and livestock products; business was described as good in the period after the autumn",
+        "note_en": "Form dated 18 October 2026; preliminary data under review, not finally approved",
+        "history_en": "A village in the Abu-Ray administrative unit, about 60 kilometres from Abu-Ray, reached by an unpaved road.",
+        "services_en": [
+          "Donki",
+          "Primary school",
+          "Weekly market"
         ]
       },
       "record": {
@@ -362,7 +526,7 @@
         "population": "2,000",
         "families": "600",
         "numbersType": "تقديرية",
-        "water": "دوانكي شحيحة",
+        "water": "دونكي شحيحة",
         "education": "مدرسة أساسية، مبانٍ سيئة",
         "health": "لا يوجد",
         "police": "لا يوجد (ورد أن الوضع «نوعاً ما آمن»)",
@@ -371,30 +535,45 @@
         "reliability": "عالية لسجل وحيد",
         "updated": "18/10/2026",
         "reviewNotes": "سجل وحيد متاح؛ وصف الأمن كما ورد في الإفادة، وليس مؤشراً رسمياً",
-        "fieldNotes": ""
+        "fieldNotes": "",
+        "sheikh_en": "Alyan Seddik Youssef",
+        "population_en": "2,000",
+        "families_en": "600",
+        "water_en": "Scarce donki",
+        "education_en": "Primary school, poor buildings",
+        "health_en": "None",
+        "police_en": "None (the situation was described as “fairly safe”)",
+        "market_en": "Friday",
+        "reviewStatus_en": "Complete",
+        "reliability_en": "High for a single record",
+        "reviewNotes_en": "Only one record available; the security description is as given in the report, and is not an official indicator"
       },
       "needs": {
         "water": {
           "text": "أعطال في الوابورات",
           "themes": [
             "maintenance"
-          ]
+          ],
+          "text_en": "Breakdowns in the pump engines"
         },
         "education": {
           "text": "ترميم المدرسة وإعادتها ودعمها بالكتب والأجلاس",
           "themes": [
             "buildings",
             "supplies"
-          ]
+          ],
+          "text_en": "Rehabilitation of the school and its return to service, and support with books and seats"
         },
         "health": {
           "text": "مركز صحي وصيدلية",
           "themes": [
             "facility",
             "pharmacy"
-          ]
+          ],
+          "text_en": "Health center and pharmacy"
         }
-      }
+      },
+      "name_en": "Jabara"
     },
     {
       "name": "جرابة",
@@ -403,16 +582,31 @@
         "population": "وردت تقديرات متباينة: نحو 5,000 و4,000 نسمة (تقديرية)",
         "families": "وردت تقديرات متباينة: نحو 400 و115 أسرة؛ وورد في الاستمارة الثانية عدد الذكور 1,875 والإناث 225، ولا يتسق ذلك مع عدد السكان",
         "review": "استمارتان متباينتان في عدد السكان والأسر والمسافة وتوفر المياه؛ الأرقام تقديرية وغير معتمدة رسمياً، ويلزم تأكيدها",
-        "water": "دوانكي؛ توفر المياه وُصف بأنه جيد في استمارة وغير متوفر في أخرى، مع الحاجة إلى متابعة الاستمرارية. ورد في الاستمارة الثانية أن عدد الدوانكي 1 وأنها متوقفة",
+        "water": "دونكي؛ توفر المياه وُصف بأنه جيد في استمارة وغير متوفر في أخرى، مع الحاجة إلى متابعة الاستمرارية. ورد في الاستمارة الثانية أن عدد الدونكي 1 وأنها متوقفة",
         "education": "مدرسة جرابة الأساسية؛ وردت للبنين والبنات بمرحلتي الابتدائي والمتوسط في استمارة، وبالمرحلة الابتدائية فقط في أخرى، والمباني تحتاج إلى صيانة في الاستمارتين. وردت إفادة بتوقف مدرسة في استمارة ونفتها أخرى",
         "health": "لم يُذكر وجود قابلة أو منشأة صحية أو صيدلية أو وسيلة إسعاف",
         "market": "أفادت الاستمارة بعدم وجود سوق داخل القرية",
         "note": "استمارتان بتاريخي 13 و18 أكتوبر 2026؛ بيانات أولية قيد المراجعة وغير معتمدة نهائياً",
         "history": "قرية كبيرة من قرى الإدارية، تبعد عن أبوراي نحو 20 كيلومتراً في استمارة ونحو 4 كيلومترات في أخرى، وتضم مدرسة أساسية.",
         "services": [
-          "دوانكي",
+          "دونكي",
           "مدرسة أساسية للبنين والبنات",
           "مركز شرطة قريب"
+        ],
+        "sheikh_en": "Mohamed Suleiman Bashara (Abu Hawa)",
+        "population_en": "Estimates vary: about 5,000 and 4,000 people (estimated)",
+        "families_en": "Estimates vary: about 400 and 115 families. The second form lists 1,875 males and 225 females, which does not match the population figure",
+        "review_en": "The two forms differ in population, families, distance, and water availability. The figures are estimates, not officially approved, and need confirmation",
+        "water_en": "Donki. Water availability was described as good in one form and unavailable in the other, with a need to follow up on continuity. The second form says there is one donki and that it is out of service",
+        "education_en": "Jarraba primary school. It was listed for boys and girls at primary and intermediate levels in one form, and at primary level only in the other; the buildings need maintenance in both forms. One form reports a school that stopped, and the other denies it",
+        "health_en": "No midwife, health facility, pharmacy, or ambulance was mentioned",
+        "market_en": "The form reported that there is no market inside the village",
+        "note_en": "Two forms dated 13 and 18 October 2026; preliminary data under review, not finally approved",
+        "history_en": "A large village in the administrative unit, about 20 kilometres from Abu-Ray according to one form and about 4 kilometres according to another, and it includes a primary school.",
+        "services_en": [
+          "Donki",
+          "Primary school for boys and girls",
+          "Nearby police station"
         ]
       },
       "record": {
@@ -420,7 +614,7 @@
         "population": "4,000–5,000",
         "families": "115–400",
         "numbersType": "تقديرية",
-        "water": "دوانكي، وتوفر المياه متضارب بين الاستمارتين",
+        "water": "دونكي، وتوفر المياه متضارب بين الاستمارتين",
         "education": "مدرسة أساسية تحتاج إلى صيانة",
         "health": "لا يوجد",
         "police": "ورد «مستوى أمني 90%» ويحتاج إلى توضيح",
@@ -429,16 +623,29 @@
         "reliability": "متوسطة لتضارب الأرقام",
         "updated": "18/10/2026",
         "reviewNotes": "تم دمج سجلين؛ تباينت أعداد السكان (5,000 و4,000) والأسر (نحو 400 و115) والمسافة إلى أبوراي (20 و4 كم) وتوفر المياه، وسُجّل تاريخ جمع المعلومات في الاستمارة الثانية 13/11/2024 وهو على الأرجح خطأ إدخال. وصف الأمن كما ورد في الإفادة، وليس مؤشراً رسمياً",
-        "fieldNotes": ""
+        "fieldNotes": "",
+        "sheikh_en": "Mohamed Suleiman Bashara",
+        "population_en": "4,000–5,000",
+        "families_en": "115–400",
+        "water_en": "Donki; water availability conflicts between the two forms",
+        "education_en": "Primary school needing maintenance",
+        "health_en": "None",
+        "police_en": "“90% security level” reported, needs clarification",
+        "market_en": "None",
+        "reviewStatus_en": "Complete after merge",
+        "reliability_en": "Medium, due to conflicting figures",
+        "reviewNotes_en": "Two records merged; the population figures (5,000 and 4,000), the family figures (about 400 and 115), the distance to Abu-Ray (20 and 4 km), and water availability differed. The collection date recorded in the second form, 13/11/2024, is most likely a data-entry error. The security description is as given in the report, and is not an official indicator"
       },
       "needs": {
         "health": {
           "text": "مركز طبي",
           "themes": [
             "facility"
-          ]
+          ],
+          "text_en": "Medical center"
         }
-      }
+      },
+      "name_en": "Jarraba"
     },
     {
       "name": "جماع",
@@ -457,24 +664,40 @@
         "population": "نحو 5,000 نسمة (تقديري)",
         "families": "نحو 250 أسرة وفق الاستمارة الأحدث؛ تقدير يحتاج إلى تأكيد",
         "review": "استمارتان متقاربتان في السكان واسم المسؤول والمدرسة والسوق؛ توجد اختلافات في المياه والمستوى الدراسي وحالة المنشأة الصحية",
-        "water": "مياه الشرب شحيحة في الإفادتين. اختلفت الإجابات حول المصدر بين الدوانكي ومياه الأمطار والحفائر، لكن الإفادتين أجابتا بعدم وجود دوانكي بالقرية؛ ذُكرت أعطال التيار في إحدى الإفادات",
+        "water": "مياه الشرب شحيحة في الإفادتين. اختلفت الإجابات حول المصدر بين الدونكي ومياه الأمطار والحفائر، لكن الإفادتين أجابتا بعدم وجود دونكي بالقرية؛ ذُكرت أعطال التيار في إحدى الإفادات",
         "education": "مدرسة حكومية واحدة؛ وردت باسم مدرسة حمير الوالي الأساسية وباسم المدرسة المختلطة. اتفقت الإفادتان على سوء حالة المباني والحاجة إلى الصيانة ووجود إفادة بتوقف المدرسة؛ اختلفتا في المرحلة الدراسية (ابتدائي/متوسط)",
         "health": "اتفقت الإفادتان على وجود قابلة صحية واحدة وعدم وجود صيدلية أو إسعاف. اختلفتا حول المنشأة الصحية: إفادة تنفي وجودها، وأخرى تذكر عيادة/وحدة صحية صغيرة تعمل جزئياً؛ يلزم تحقق ميداني",
         "market": "سوق أسبوعي يوم الثلاثاء؛ اتفقت الإفادتان على اليوم ووجود السوق",
         "note": "استمارتان بتاريخي 13 و14 أكتوبر 2026؛ رُجّحت المعلومات المتطابقة مؤقتاً لأغراض التجربة، والخلافات موضحة للمراجعة",
         "history": "قرية عامرة بالحركة المجتمعية، فيها مدرسة أساسية وسوق أسبوعي يخدم الأهالي والقرى المحيطة.",
         "services": [
-          "دوانكي",
+          "دونكي",
           "مدرسة أساسية",
           "نقطة صحية",
           "سوق أسبوعي"
+        ],
+        "sheikh_en": "Hamid Mohamed Hamid Suleiman",
+        "population_en": "About 5,000 people (estimate)",
+        "families_en": "About 250 families according to the most recent form; an estimate that needs confirmation",
+        "review_en": "Two forms are similar in population, the name of the official, the school, and the market; they differ on water, the school level, and the condition of the health facility",
+        "water_en": "Drinking water is scarce in both forms. The answers differ on the source (donki, rainwater, and hafir), but both forms say there is no donki in the village; power cuts were mentioned in one form",
+        "education_en": "One government school, listed both as Humair Al-Wali Primary School and as a mixed school. Both forms agree that the buildings are in poor condition and need maintenance, and that a school has stopped operating; they differ on the level (primary or intermediate)",
+        "health_en": "Both forms agree on one midwife and on the absence of a pharmacy or ambulance. They differ about the health facility: one denies it exists, while the other mentions a small clinic or health unit that works partially; field verification is needed",
+        "market_en": "Weekly market on Tuesday; both forms agree on the day and on the market's existence",
+        "note_en": "Two forms dated 13 and 14 October 2026; matching information was provisionally accepted for the trial, and the disagreements are noted for review",
+        "history_en": "A village full of community activity, with a primary school and a weekly market serving residents and nearby villages.",
+        "services_en": [
+          "Donki",
+          "Primary school",
+          "Health point",
+          "Weekly market"
         ]
       },
       "record": {
         "sheikh": "حامد محمد حامد سليمان",
         "population": "5,000",
         "numbersType": "تقديرية",
-        "water": "دوانكي شحيحة",
+        "water": "دونكي شحيحة",
         "education": "مدرسة أساسية مختلطة، مبانٍ سيئة",
         "health": "لا يوجد / مركز متوقف",
         "police": "نقطة تفتيش",
@@ -483,28 +706,42 @@
         "reliability": "عالية لتطابق معظم البيانات",
         "updated": "15/10/2026",
         "reviewNotes": "تم دمج سجلين متقاربين؛ بعض التفاصيل تحتاج تحققاً",
-        "fieldNotes": ""
+        "fieldNotes": "",
+        "sheikh_en": "Hamid Mohamed Hamid Suleiman",
+        "population_en": "5,000",
+        "water_en": "Scarce donki",
+        "education_en": "Mixed primary school, poor buildings",
+        "health_en": "None / center out of service",
+        "police_en": "Checkpoint",
+        "market_en": "Tuesday",
+        "reviewStatus_en": "Complete after merge",
+        "reliability_en": "High, as most of the data matches",
+        "reviewNotes_en": "Two similar records merged; some details need verification"
       },
       "needs": {
         "water": {
           "text": "أعطال التيار",
           "themes": [
             "power"
-          ]
+          ],
+          "text_en": "Power cuts"
         },
         "education": {
           "text": "مدرسة متكاملة؛ وورد أن القرية تفتقر للتعليم",
           "themes": [
             "schools"
-          ]
+          ],
+          "text_en": "A complete school; the village is reported to lack education"
         },
         "health": {
           "text": "مركز صحي أو مستوصف أو عيادة",
           "themes": [
             "facility"
-          ]
+          ],
+          "text_en": "Health center, dispensary, or clinic"
         }
-      }
+      },
+      "name_en": "Humair Al-Wali"
     },
     {
       "name": "خشوم",
@@ -513,17 +750,33 @@
         "population": "نحو 3,000 نسمة (تقديري)",
         "families": "نحو 750 أسرة (تقديري)؛ وورد عدد الذكور 100 والإناث 1,900، ولا يتسق ذلك مع عدد السكان",
         "review": "تقديرات من استمارة واحدة، وبعض أرقامها غير متسقة؛ يلزم تأكيدها",
-        "water": "الدوانكي مصدر المياه (عددها 2 وكلتاهما عاملة)؛ مياه الشرب متوفرة موسمياً",
+        "water": "الدونكي مصدر المياه (عددها 2 وكلتاهما عاملة)؛ مياه الشرب متوفرة موسمياً",
         "education": "مدرسة خشوم الابتدائية الحكومية؛ المباني تحتاج إلى صيانة، مع إفادة بوجود مدرسة متوقفة عن العمل",
         "health": "لم يُذكر وجود قابلة أو منشأة صحية أو صيدلية أو وسيلة إسعاف",
         "market": "سوق خشوم الأسبوعي يوم الأحد؛ أهم السلع: الصمغ والفول والعيش وسائر المنتجات الزراعية والحيوانية. توجد متاجر دائمة وأماكن لبيع المنتجات الزراعية والحيوانية، ووُصف النشاط التجاري بأنه كبير جداً",
         "note": "استمارة بتاريخ 20 أكتوبر 2026؛ بيانات أولية قيد المراجعة وغير معتمدة نهائياً",
         "history": "قرية في إدارية أبوراي، تبعد نحو 95 كيلومتراً عن غبيش، وطريقها ترابي. وُصف الطريق إليها: غبيش، دمتقل الطيب، حمير الوالي، خشوم.",
         "services": [
-          "دوانكي (2، عاملتان)",
+          "دونكي (2، عاملتان)",
           "مدرسة ابتدائية",
           "سوق أسبوعي يوم الأحد",
           "متاجر دائمة"
+        ],
+        "sheikh_en": "Suleiman Ahmed Mohamed Mustour / Mustour Hammad",
+        "population_en": "About 3,000 people (estimate)",
+        "families_en": "About 750 families (estimate); the number of males is 100 and females is 1,900, which does not match the population figure",
+        "review_en": "Estimates from one form; some of its figures are inconsistent and need confirmation",
+        "water_en": "The donki is the water source (two, both working); drinking water is available seasonally",
+        "education_en": "Khashoum government primary school. The buildings need maintenance, and a school that has stopped operating was reported",
+        "health_en": "No midwife, health facility, pharmacy, or ambulance was mentioned",
+        "market_en": "Khashoum weekly market on Sunday; main goods: gum arabic, fava beans, bread, and other agricultural and livestock products. There are permanent shops and places to sell agricultural and livestock products, and the commercial activity was described as very large",
+        "note_en": "Form dated 20 October 2026; preliminary data under review, not finally approved",
+        "history_en": "A village in the Abu-Ray administrative unit, about 95 kilometres from Ghubaish, reached by an unpaved road. The route to it was described as: Ghubaish, Demtagal Al-Tayeb, Humair Al-Wali, Khashoum.",
+        "services_en": [
+          "Donki (2, both working)",
+          "Primary school",
+          "Weekly market on Sunday",
+          "Permanent shops"
         ]
       },
       "record": {
@@ -531,7 +784,7 @@
         "population": "3,000",
         "families": "750",
         "numbersType": "تقديرية",
-        "water": "دوانكي متوفرة موسمياً",
+        "water": "دونكي متوفرة موسمياً",
         "education": "مدرسة ابتدائية تحتاج إلى صيانة",
         "health": "لا يوجد",
         "police": "لا يوجد",
@@ -540,7 +793,18 @@
         "reliability": "متوسطة لتناقض بعض الأرقام",
         "updated": "20/10/2026",
         "reviewNotes": "سجل وحيد متاح؛ عدد الذكور (100) والإناث (1,900) لا يساوي عدد السكان (3,000)",
-        "fieldNotes": ""
+        "fieldNotes": "",
+        "sheikh_en": "Suleiman Ahmed Mohamed Mustour / Mustour Hammad",
+        "population_en": "3,000",
+        "families_en": "750",
+        "water_en": "Donki available seasonally",
+        "education_en": "Primary school needing maintenance",
+        "health_en": "None",
+        "police_en": "None",
+        "market_en": "Sunday",
+        "reviewStatus_en": "Complete",
+        "reliability_en": "Medium, due to conflicting figures",
+        "reviewNotes_en": "Only one record available; the number of males (100) and females (1,900) does not equal the population (3,000)"
       },
       "needs": {
         "water": {
@@ -549,7 +813,8 @@
             "fuel",
             "maintenance",
             "power"
-          ]
+          ],
+          "text_en": "Fuel, maintenance of the wells, and lack of electricity"
         },
         "education": {
           "text": "المباني والتجليس والكتب وسكن المعلمين",
@@ -557,7 +822,8 @@
             "buildings",
             "supplies",
             "teachers"
-          ]
+          ],
+          "text_en": "Buildings, seating, books, and housing for teachers"
         },
         "health": {
           "text": "مركز صحي متكامل ومعمل وصيدلية",
@@ -565,9 +831,11 @@
             "facility",
             "lab",
             "pharmacy"
-          ]
+          ],
+          "text_en": "Integrated health center, laboratory, and pharmacy"
         }
-      }
+      },
+      "name_en": "Khashoum"
     },
     {
       "name": "سرنمبي",
@@ -576,15 +844,29 @@
         "population": "نحو 37 نسمة (تقديري)",
         "families": "نحو 8 أسر (تقديري)",
         "review": "تقديرات من استمارة واحدة؛ يلزم تأكيدها",
-        "water": "أفادت الاستمارة بأن مياه الشرب غير متوفرة ولا توجد دوانكي",
+        "water": "أفادت الاستمارة بأن مياه الشرب غير متوفرة ولا توجد دونكي",
         "education": "أفادت الاستمارة بعدم وجود مدرسة داخل القرية",
         "health": "أفادت الاستمارة بعدم وجود قابلة أو منشأة صحية أو صيدلية أو وسيلة إسعاف",
         "market": "أفادت الاستمارة بعدم وجود سوق داخل القرية",
         "note": "استمارة بتاريخ 13 أكتوبر 2026؛ بيانات أولية قيد المراجعة وغير معتمدة نهائياً",
         "history": "قرية صغيرة في إدارية أبوراي، تحفظ مكانها في ذاكرة المنطقة وتعمل على تطوير الخدمات المتاحة لأهلها.",
         "services": [
-          "دوانكي",
+          "دونكي",
           "موقع قريب من مركز رئيسي"
+        ],
+        "sheikh_en": "Osama Suleiman",
+        "population_en": "About 37 people (estimate)",
+        "families_en": "About 8 families (estimate)",
+        "review_en": "Estimates from one form; needs confirmation",
+        "water_en": "The form reported that drinking water is not available and that there is no donki",
+        "education_en": "The form reported that there is no school inside the village",
+        "health_en": "The form reported that there is no midwife, health facility, pharmacy, or ambulance",
+        "market_en": "The form reported that there is no market inside the village",
+        "note_en": "Form dated 13 October 2026; preliminary data under review, not finally approved",
+        "history_en": "A small village in the Abu-Ray administrative unit, which keeps its place in the memory of the area and works to develop the services available to its people.",
+        "services_en": [
+          "Donki",
+          "Location close to a main center"
         ]
       },
       "record": {
@@ -600,31 +882,54 @@
         "reliability": "عالية لسجل وحيد",
         "updated": "13/10/2026",
         "reviewNotes": "سجل وحيد متاح",
-        "fieldNotes": ""
-      }
+        "fieldNotes": "",
+        "sheikh_en": "Osama Suleiman",
+        "water_en": "Not available",
+        "education_en": "None",
+        "health_en": "None",
+        "police_en": "None",
+        "market_en": "None",
+        "reviewStatus_en": "Complete",
+        "reliability_en": "High for a single record",
+        "reviewNotes_en": "Only one record available"
+      },
+      "name_en": "Sarnambi"
     },
     {
       "name": "صبي",
       "guide": {
         "sheikh": "حامد أحمد الطاهر",
-        "water": "دوانكي؛ مياه الشرب شحيحة، وذُكر وجود دوانكي واحدة",
+        "water": "دونكي؛ مياه الشرب شحيحة، وذُكر وجود دونكي واحدة",
         "education": "مدرسة حكومية بالمرحلة الابتدائية؛ المباني تحتاج إلى صيانة",
         "health": "وردت إفادة بوجود نقطة صحية تعمل، مع عدم توفر معلومات كافية عن بقية الخدمات",
         "market": "سوق صبي الأسبوعي يوم الخميس",
         "note": "استمارة بتاريخ 13 أكتوبر 2026؛ عدد السكان غير معروف في الرد",
         "history": "قرية تتوفر فيها مدرسة أساسية ونقطة صحية وسوق أسبوعي، وتعمل على دعم استمرارية الخدمات.",
         "services": [
-          "دوانكي",
+          "دونكي",
           "مدرسة أساسية",
           "نقطة صحية",
           "سوق أسبوعي"
+        ],
+        "sheikh_en": "Hamid Ahmed Al-Tahir",
+        "water_en": "Donki; drinking water is scarce, and one donki was mentioned",
+        "education_en": "Government primary school; the buildings need maintenance",
+        "health_en": "One response reported a working health point, with insufficient information about the other services",
+        "market_en": "Sabi weekly market on Thursday",
+        "note_en": "Form dated 13 October 2026; the population is not known in the response",
+        "history_en": "A village with a primary school, a health point, and a weekly market, working to keep its services running.",
+        "services_en": [
+          "Donki",
+          "Primary school",
+          "Health point",
+          "Weekly market"
         ]
       },
       "record": {
         "sheikh": "حامد أحمد الطاهر",
         "population": "غير معروف",
         "numbersType": "غير مذكور",
-        "water": "دوانكي شحيحة",
+        "water": "دونكي شحيحة",
         "education": "مدرسة ابتدائية تحتاج إلى صيانة",
         "health": "نقطة صحية تعمل",
         "police": "غير معروف",
@@ -633,8 +938,19 @@
         "reliability": "عالية لسجل وحيد",
         "updated": "13/10/2026",
         "reviewNotes": "السكان غير معروفين في السجل",
-        "fieldNotes": ""
-      }
+        "fieldNotes": "",
+        "sheikh_en": "Hamid Ahmed Al-Tahir",
+        "population_en": "Unknown",
+        "water_en": "Scarce donki",
+        "education_en": "Primary school needing maintenance",
+        "health_en": "Working health point",
+        "police_en": "Unknown",
+        "market_en": "Thursday",
+        "reviewStatus_en": "Complete",
+        "reliability_en": "High for a single record",
+        "reviewNotes_en": "The population is unknown in the record"
+      },
+      "name_en": "Sabi"
     },
     {
       "name": "عطرون",
@@ -678,18 +994,35 @@
         "population": "5,000 نسمة (رقم محدد للنسخة التجريبية بناءً على توجيه إدارة السجل؛ غير معتمد نهائياً)",
         "families": "نحو 1,700 أسرة (بالتوجيه نفسه)؛ وردت في الاستمارات تقديرات: 2,100 و3,000 و5,000 أسرة",
         "review": "تم تحديد عدد السكان بـ5,000 وعدد الأسر بنحو 1,700 لأغراض النسخة التجريبية فقط؛ ما زال اسم المسؤول وبعض الخدمات متعارضة بين 4 استمارات",
-        "water": "الدوانكي مذكورة في جميع الردود المفصلة؛ ورد أن عددها 2، لكن توفر المياه وُصف بأنه دائم في بعض الردود وشحيح في رد آخر. إحدى الإفادات ذكرت واحدة عاملة وأخرى متوقفة",
+        "water": "الدونكي مذكورة في جميع الردود المفصلة؛ ورد أن عددها 2، لكن توفر المياه وُصف بأنه دائم في بعض الردود وشحيح في رد آخر. إحدى الإفادات ذكرت واحدة عاملة وأخرى متوقفة",
         "education": "ورد وجود مدارس حكومية ابتدائية ومتوسطة؛ أسماء المدارس وأعدادها مختلفة بين الردود، والمباني تحتاج إلى صيانة في عدة إفادات",
         "health": "وردت إفادات بوجود مستشفى أو مركز صحي، مع اختلاف حالة التشغيل بين يعمل ويعمل جزئياً",
         "market": "سوق مربعات الأسبوعي مذكور في عدة ردود؛ السبت هو اليوم الأكثر تكراراً، وورد الجمعة في رد واحد",
         "note": "4 استمارات؛ معلومات أولية متعارضة تحتاج مراجعة ميدانية",
         "history": "من القرى التي تتوفر عنها معلومات متعددة في السجل المجتمعي، وتضم مرافق تعليمية وصحية ونشاطاً تجارياً أسبوعياً.",
         "services": [
-          "دوانكي",
+          "دونكي",
           "مدرستان",
           "مركز صحي",
           "سوق أسبوعي",
           "نشاط زراعي وتجاري"
+        ],
+        "sheikh_en": "Several names appear for the official: Tur Jamous, Faisal Mohamed Hamid Karraja, and Mohamed Hamid Karraja Tur Jamous; the current name needs confirmation",
+        "population_en": "5,000 people (a fixed figure for the trial version, on the records office's instruction; not finally approved)",
+        "families_en": "About 1,700 families (on the same instruction); the forms give estimates of 2,100, 3,000, and 5,000 families",
+        "review_en": "The population is set at 5,000 and the number of families at about 1,700 for trial purposes only; the official's name and some services conflict across 4 forms",
+        "water_en": "Donki is mentioned in all detailed responses. Two are said to exist, but water availability is described as permanent in some responses and scarce in another. One response reports one working and one out of service",
+        "education_en": "Government primary and intermediate schools are reported. The school names and numbers differ between the responses, and the buildings need maintenance in several forms",
+        "health_en": "Forms report a hospital or a health center, with differences in operating status between working and partially working",
+        "market_en": "Murabaat weekly market is mentioned in several responses. Saturday is the most frequently mentioned day, and Friday appears in one response",
+        "note_en": "4 forms; conflicting preliminary information that needs field review",
+        "history_en": "One of the villages with several sources of information in the community record, which includes educational and health facilities and a weekly commercial activity.",
+        "services_en": [
+          "Donki",
+          "Two schools",
+          "Health center",
+          "Weekly market",
+          "Agricultural and commercial activity"
         ]
       },
       "record": {
@@ -697,7 +1030,7 @@
         "population": "5,000",
         "families": "1,700",
         "numbersType": "تقديرية",
-        "water": "دوانكي متوفرة دائماً بحسب السجل المفلتر",
+        "water": "دونكي متوفرة دائماً بحسب السجل المفلتر",
         "education": "مدرستان: أساس وثانوي، تحتاجان إلى صيانة",
         "health": "مركز صحي يعمل جزئياً",
         "police": "لا يوجد (وردت إفادة عن انعدام الأمان)",
@@ -706,21 +1039,33 @@
         "reliability": "متوسطة لتضارب الأرقام",
         "updated": "14/10/2026",
         "reviewNotes": "تم دمج 4 سجلات لنفس القرية؛ واستُبعد رقم السكان 18,000، وحُدّد عدد السكان بـ5,000 والأسر بنحو 1,700 بتوجيه إدارة السجل (الاستمارات: 3,000 و6,000 نسمة، و2,100 و3,000 و5,000 أسرة)",
-        "fieldNotes": ""
+        "fieldNotes": "",
+        "sheikh_en": "Faisal Mohamed Hamid (Tur Jamous)",
+        "families_en": "1,700",
+        "water_en": "Donki available year-round according to the filtered record",
+        "education_en": "Two schools: primary and secondary, needing maintenance",
+        "health_en": "Health center partially working",
+        "police_en": "None (a report of a lack of security was received)",
+        "market_en": "Saturday",
+        "reviewStatus_en": "Complete after merge",
+        "reliability_en": "Medium, due to conflicting figures",
+        "reviewNotes_en": "Four records for the same village merged. A population figure of 18,000 was excluded. The population was set at 5,000 and the families at about 1,700 on the records office's instruction (the forms: 3,000 and 6,000 people, and 2,100, 3,000, and 5,000 families)"
       },
       "needs": {
         "water": {
-          "text": "نقص الوقود، وعدم توفر الدوانكي",
+          "text": "نقص الوقود، وعدم توفر الدونكي",
           "themes": [
             "fuel",
             "sources"
-          ]
+          ],
+          "text_en": "Shortage of fuel, and lack of donki"
         },
         "education": {
           "text": "مدرسة ثانوية، وتوفير التعليم",
           "themes": [
             "schools"
-          ]
+          ],
+          "text_en": "Secondary school, and provision of education"
         },
         "health": {
           "text": "إجراء العمليات القيصرية، ومعمل متكامل، وتوفير الدواء، وصيدلية وإسعاف",
@@ -728,9 +1073,11 @@
             "emergency",
             "lab",
             "pharmacy"
-          ]
+          ],
+          "text_en": "Cesarean sections, a complete laboratory, medicine supply, pharmacy, and ambulance"
         }
-      }
+      },
+      "name_en": "Murabaat"
     },
     {
       "name": "ود جودات",
@@ -745,7 +1092,7 @@
         "population": "950",
         "families": "150",
         "numbersType": "تقديرية",
-        "water": "دوانكي متوفرة دائماً",
+        "water": "دونكي متوفرة دائماً",
         "education": "مدرسة أساسية ومتوسطة، المباني سيئة",
         "health": "لا يوجد",
         "police": "لا يوجد",
@@ -754,29 +1101,42 @@
         "reliability": "عالية لسجل وحيد",
         "updated": "15/10/2026",
         "reviewNotes": "سجل وحيد متاح",
-        "fieldNotes": ""
+        "fieldNotes": "",
+        "sheikh_en": "Fadlallah Adam",
+        "water_en": "Donki available year-round",
+        "education_en": "Primary and intermediate school, poor buildings",
+        "health_en": "None",
+        "police_en": "None",
+        "market_en": "Saturday",
+        "reviewStatus_en": "Complete",
+        "reliability_en": "High for a single record",
+        "reviewNotes_en": "Only one record available"
       },
       "needs": {
         "water": {
-          "text": "أعطال الدوانكي المتكررة",
+          "text": "أعطال الدونكي المتكررة",
           "themes": [
             "maintenance"
-          ]
+          ],
+          "text_en": "Repeated breakdowns of the donki"
         },
         "education": {
           "text": "البنية التحتية، وجميع المستلزمات شبه معدومة",
           "themes": [
             "buildings",
             "supplies"
-          ]
+          ],
+          "text_en": "Infrastructure; almost all supplies are missing"
         },
         "health": {
           "text": "مركز صحي",
           "themes": [
             "facility"
-          ]
+          ],
+          "text_en": "Health center"
         }
-      }
+      },
+      "name_en": "Wad Fadl"
     },
     {
       "name": "ود ليونة",
@@ -785,18 +1145,35 @@
         "population": "نحو 3,000 نسمة (تقديري)",
         "families": "نحو 900 إلى 1,100 أسرة (تقديري)",
         "review": "استمارة واحدة؛ عُدّل عدد السكان والأسر بتوجيه إدارة السجل، والأرقام تقديرية وغير معتمدة رسمياً",
-        "water": "دوانكي؛ ورد أن عددها 2، واحدة عاملة وأخرى متوقفة. توفر المياه وُصف بأنه دائم، مع الحاجة إلى زيادة المحطات",
+        "water": "دونكي؛ ورد أن عددها 2، واحدة عاملة وأخرى متوقفة. توفر المياه وُصف بأنه دائم، مع الحاجة إلى زيادة المحطات",
         "education": "مدرسة خالد بن الوليد الأساسية؛ مرحلة ابتدائية، والمباني تحتاج إلى صيانة",
         "health": "وردت إفادة بوجود قابلة وصيدلية ووحدة صحية تعمل، ولا توجد وسيلة إسعاف بحسب الرد",
         "market": "سوق أسبوعي يوم الاثنين، مع نشاط لبيع المنتجات الزراعية والحيوانية",
         "note": "استمارة واحدة؛ وُحّد الاسم في الملف كله بالصيغة «ود ليونة»؛ بيانات أولية قيد المراجعة وغير معتمدة نهائياً",
         "history": "قرية ود ليونة تقع على مسافة تقارب 70 كيلومتراً من أقرب مركز رئيسي. تتميز بنشاط تجاري وزراعي ممتاز، وتضم مدرسة أساسية ووحدة صحية.",
         "services": [
-          "دوانكي (2، واحدة عاملة)",
+          "دونكي (2، واحدة عاملة)",
           "مدرسة خالد بن الوليد الأساسية",
           "وحدة صحية عاملة",
           "سوق أسبوعي يوم الاثنين",
           "منتجات زراعية وحيوانية"
+        ],
+        "sheikh_en": "Hamad Hamid Mogaddam Ahmed",
+        "population_en": "About 3,000 people (estimate)",
+        "families_en": "About 900 to 1,100 families (estimate)",
+        "review_en": "One form; the population and families were adjusted on the records office's instruction, and the figures are estimates, not officially approved",
+        "water_en": "Donki; two are reported, one working and one out of service. Water availability was described as permanent, with a need for more water stations",
+        "education_en": "Khalid bin Al-Walid primary school, primary stage; the buildings need maintenance",
+        "health_en": "A midwife, a pharmacy, and a working health unit were reported; no ambulance is available according to the response",
+        "market_en": "Weekly market on Monday, with an activity selling agricultural and livestock products",
+        "note_en": "One form; the name was unified across the file as “Wad Liyouna”; preliminary data under review, not finally approved",
+        "history_en": "Wad Liyouna is about 70 kilometres from the nearest main center. It is distinguished by excellent commercial and agricultural activity, and includes a primary school and a health unit.",
+        "services_en": [
+          "Donki (2, one working)",
+          "Khalid bin Al-Walid Primary School",
+          "Working health unit",
+          "Weekly market on Monday",
+          "Agricultural and livestock products"
         ]
       },
       "record": {
@@ -804,7 +1181,7 @@
         "population": "3,000",
         "families": "900–1,100",
         "numbersType": "تقديرية",
-        "water": "دوانكي متوفرة",
+        "water": "دونكي متوفرة",
         "education": "مدرسة أساسية تحتاج إلى صيانة",
         "health": "وحدة صحية تعمل",
         "police": "لا يوجد",
@@ -813,29 +1190,43 @@
         "reliability": "عالية لسجل وحيد",
         "updated": "13/10/2026",
         "reviewNotes": "سجل وحيد متاح؛ وُحّد الاسم بالصيغة «ود ليونة»؛ وعُدّل عدد السكان إلى 3,000 والأسر إلى 900–1,100 بتوجيه إدارة السجل (الاستمارة: 15,000 نسمة ونحو 3,000 أسرة)",
-        "fieldNotes": ""
+        "fieldNotes": "",
+        "sheikh_en": "Hamad Hamid Mogaddam Ahmed",
+        "families_en": "900–1,100",
+        "water_en": "Donki available",
+        "education_en": "Primary school needing maintenance",
+        "health_en": "Health unit working",
+        "police_en": "None",
+        "market_en": "Monday",
+        "reviewStatus_en": "Complete",
+        "reliability_en": "High for a single record",
+        "reviewNotes_en": "Only one record available; the name was unified as “Wad Liyouna”; the population was adjusted to 3,000 and the families to 900–1,100 on the records office's instruction (the form: 15,000 people and about 3,000 families)"
       },
       "needs": {
         "water": {
           "text": "قلة المحطات في المنطقة",
           "themes": [
             "sources"
-          ]
+          ],
+          "text_en": "Shortage of water stations in the area"
         },
         "education": {
           "text": "توفير البنية التحتية والكادر",
           "themes": [
             "buildings",
             "teachers"
-          ]
+          ],
+          "text_en": "Infrastructure and staff"
         },
         "health": {
           "text": "توفير مستشفى في المنطقة",
           "themes": [
             "facility"
-          ]
+          ],
+          "text_en": "Hospital in the area"
         }
-      }
+      },
+      "name_en": "Wad Liyouna"
     }
   ],
   "centers": [
@@ -846,7 +1237,7 @@
         "population": "5,000–9,000",
         "families": "2,000",
         "numbersType": "تقديرية",
-        "water": "دوانكي متوفرة وشحيحة",
+        "water": "دونكي متوفرة وشحيحة",
         "education": "4–6 مدارس، تحتاج صيانة",
         "health": "مستشفى متوقفة",
         "police": "قسم شرطة أبوراي",
@@ -855,22 +1246,35 @@
         "reliability": "متوسطة لتضارب الأرقام",
         "updated": "16/10/2026",
         "reviewNotes": "تم دمج سجلين لنفس القرية؛ واعتُمد عدد الأسر 2,000 واستُبعد 450 بتوجيه إدارة السجل",
-        "fieldNotes": ""
+        "fieldNotes": "",
+        "sheikh_en": "Mohamed Ali Ahmed Jabak Allah",
+        "families_en": "2,000",
+        "water_en": "Donki available, but scarce",
+        "education_en": "4–6 schools, needing maintenance",
+        "health_en": "Hospital out of service",
+        "police_en": "Abu-Ray police station",
+        "market_en": "Friday and Monday",
+        "reviewStatus_en": "Complete after merge",
+        "reliability_en": "Medium, due to conflicting figures",
+        "reviewNotes_en": "Two records for the same village merged; the family figure of 2,000 was adopted and 450 excluded on the records office's instruction"
       },
       "needs": {
         "education": {
           "text": "البنية التحتية والأوضاع المادية، وأساسات وترميم",
           "themes": [
             "buildings"
-          ]
+          ],
+          "text_en": "Infrastructure and financial conditions, and foundations and repairs"
         },
         "health": {
           "text": "مستشفى أو مركز صحي محلي، وتهيئة مستشفى أبوراي",
           "themes": [
             "facility"
-          ]
+          ],
+          "text_en": "Local hospital or health center, and preparing the Abu-Ray hospital"
         }
-      }
+      },
+      "name_en": "Abu-Ray"
     }
   ]
 }

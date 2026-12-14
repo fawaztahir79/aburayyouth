@@ -81,6 +81,8 @@
       .vp-nav{flex-direction:column}
     }
   </style>
+  <script src="i18n-dict.js"></script>
+  <script src="i18n.js"></script>
 </head>
 <body>
   <div class="page-shell" id="top">
@@ -91,7 +93,7 @@
       </div>
       <nav class="main-nav" aria-label="التنقل الرئيسي">
         <a href="index.html">الرئيسية</a><a href="index.html#villages">القرى</a><a href="dashboard.html">لوحة المؤشرات</a><a href="form.html">استمارة التوثيق</a><a href="donations.html">التبرعات والمبادرات</a><a href="tawtheeq.html">التوثيقات</a>
-      </nav>
+      <a class="lang-toggle" href="#" id="langToggle">English</a></nav>
     </header>
 
     <div class="beta-notice" role="status" aria-label="تنبيه النسخة التجريبية"><strong>تنبيه: نسخة تجريبية</strong><span>بيانات هذه القرية أولية، قيد المراجعة، ولم تُعتمد نهائياً. لا تُعد مرجعاً رسمياً.</span><a href="form.html">صحّح أو أضف معلومة ↗</a></div>
@@ -132,7 +134,7 @@
         { src: "images/marabaat-2-rainy-season.webp", cap: "موسم الخريف في مربعات" }
       ]
     };
-    const PLACEHOLDERS = ["الدوانكي", "السوق", "المدرسة", "الطريق"];
+    const PLACEHOLDERS = ["الدونكي", "السوق", "المدرسة", "الطريق"];
 
     const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
     const param = new URLSearchParams(location.search).get("v") || "";
