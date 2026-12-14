@@ -801,6 +801,24 @@
             "amount": 30000000,
             "label": "30 مليون",
             "donor_en": "Mohamed Awad Muslim"
+          },
+          {
+            "donor": "ياسر مبارك",
+            "amount": 50000000,
+            "label": "50 مليون",
+            "donor_en": "Yasser Mubarak"
+          },
+          {
+            "donor": "النور برير الطيب",
+            "amount": 100000000,
+            "label": "100 مليون",
+            "donor_en": "Al-Nour Burair Al-Tayeb"
+          },
+          {
+            "donor": "فاعل خير (بنية شفاء الوالدة)",
+            "amount": 100000000,
+            "label": "100 مليون",
+            "donor_en": "A generous donor, for the recovery of his mother"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
