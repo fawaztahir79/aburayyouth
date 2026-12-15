@@ -825,6 +825,12 @@
             "amount": 300000000,
             "label": "300 مليون",
             "donor_en": "Mujtaba Al-Sheikh Mohamed Ali"
+          },
+          {
+            "donor": "مصطفي الهادي حميدتي",
+            "amount": 500000000,
+            "label": "500 مليون",
+            "donor_en": "Mustafa Al-Hadi Hemedti"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
