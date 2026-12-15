@@ -843,6 +843,12 @@
             "amount": 100000000,
             "label": "100 مليون",
             "donor_en": "In memory of Manhal Gumaa, and Al-Naima Mohamed Bozeh"
+          },
+          {
+            "donor": "بدرالدين منفل جبارة",
+            "amount": 100000000,
+            "label": "100 مليون",
+            "donor_en": "Badreldin Manfal Gubara"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
