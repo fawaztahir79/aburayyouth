@@ -41,10 +41,10 @@
     .th-read{margin-top:auto;padding-top:6px;font:700 13px Tajawal;color:var(--green)}
     .th-read span{color:var(--brown);font-size:17px;margin-inline-start:6px}
     .th-empty{text-align:center;padding:46px 24px;background:var(--surface);border-radius:12px;color:var(--muted);line-height:2}
-    .th-cta{margin:60px 0 70px;background:var(--green);color:#faf6ee;border-radius:12px;padding:30px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+    .th-cta{margin:60px 0 70px;background:var(--btn);color:var(--tx-faf6ee);border-radius:12px;padding:30px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
     .th-cta h2{margin:0 0 6px;font:700 24px Cairo}
     .th-cta p{margin:0;font-size:14px;line-height:1.9;max-width:560px}
-    .th-cta a{min-height:46px;display:inline-flex;align-items:center;padding:0 20px;border-radius:6px;font-weight:700;font-size:14px;background:var(--gold);color:#173b2a}
+    .th-cta a{min-height:46px;display:inline-flex;align-items:center;padding:0 20px;border-radius:6px;font-weight:700;font-size:14px;background:var(--gold);color:var(--on-gold)}
     @media(max-width:800px){
       .th-hero{padding:34px 0 6px}
       .th-grid{grid-template-columns:1fr}
@@ -53,6 +53,8 @@
   </style>
   <script src="i18n-dict.js"></script>
   <script src="i18n.js"></script>
+  <script>(function(){try{var t=localStorage.getItem("aburay-theme");if(t!=="dark"&&t!=="light"){t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
+  <script src="theme.js" defer></script>
 </head>
 <body>
   <div class="page-shell" id="top">

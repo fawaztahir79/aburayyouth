@@ -34,7 +34,7 @@
     .hero-fig{font:800 clamp(60px,8vw,88px)/1 Cairo;color:var(--green)}
     .hero-of{font:600 17px Cairo;color:var(--muted)}
     .meter{height:10px;border-radius:5px;background:var(--track);overflow:hidden;margin:18px 0 10px}
-    .meter>i{display:block;height:100%;background:var(--green);border-radius:5px}
+    .meter>i{display:block;height:100%;background:var(--btn);border-radius:5px}
     .cov-note{font-size:13px;color:var(--muted);line-height:1.9;margin:0 0 16px}
 
     .ico{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;font:800 11px/1 Tajawal;color:#fff;flex:none}
@@ -72,7 +72,7 @@
     .pop-row{display:grid;grid-template-columns:110px 1fr 120px;align-items:center;gap:14px}
     .pop-name{font:700 14px Cairo}.pop-name a{color:var(--ink)}
     .pop-track{position:relative;height:22px;border-inline-start:1px solid var(--baseline)}
-    .pop-bar,.pop-ext{position:absolute;top:0;bottom:0;background:var(--green);border-start-end-radius:4px;border-end-end-radius:4px}
+    .pop-bar,.pop-ext{position:absolute;top:0;bottom:0;background:var(--btn);border-start-end-radius:4px;border-end-end-radius:4px}
     .pop-bar{inset-inline-start:0;width:max(3px,var(--min))}
     .pop-bar.has-ext{border-radius:0}
     .pop-ext{inset-inline-start:calc(var(--min) + 2px);width:var(--ext);opacity:.35}
@@ -111,16 +111,16 @@
     details.twin .tbl-wrap{margin-top:12px}
     details.twin table.dt{min-width:640px}
 
-    .dash-cta{margin:60px 0 70px;background:var(--green);color:#faf6ee;border-radius:12px;padding:30px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+    .dash-cta{margin:60px 0 70px;background:var(--btn);color:var(--tx-faf6ee);border-radius:12px;padding:30px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
     .dash-cta h2{margin:0 0 6px;font:700 24px Cairo}
     .dash-cta p{margin:0;font-size:14px;line-height:1.9;max-width:560px}
-    .dash-cta a{min-height:46px;display:inline-flex;align-items:center;padding:0 20px;border-radius:6px;font-weight:700;font-size:14px;background:var(--gold);color:#173b2a}
+    .dash-cta a{min-height:46px;display:inline-flex;align-items:center;padding:0 20px;border-radius:6px;font-weight:700;font-size:14px;background:var(--gold);color:var(--on-gold)}
     .dash-error{padding:40px 20px;text-align:center;color:var(--muted)}
 
-    #tip{position:fixed;z-index:60;max-width:270px;background:#191919;color:#efefef;border-radius:8px;padding:10px 12px;font-size:12px;line-height:1.8;box-shadow:0 8px 24px rgba(0,0,0,.25);pointer-events:none}
+    #tip{position:fixed;z-index:60;max-width:270px;background:var(--bg-191919);color:var(--tx-efefef);border-radius:8px;padding:10px 12px;font-size:12px;line-height:1.8;box-shadow:0 8px 24px rgba(0,0,0,.25);pointer-events:none}
     #tip[hidden]{display:none}
     #tip .v{display:block;font:700 15px Cairo;color:#fff}
-    #tip .n{display:block;color:#c9c9c9}
+    #tip .n{display:block;color:var(--tx-c9c9c9)}
     #tip .k{display:inline-block;width:14px;height:3px;border-radius:2px;margin-inline-end:7px;vertical-align:middle}
 
     @media(max-width:800px){
@@ -141,6 +141,8 @@
   </style>
   <script src="i18n-dict.js"></script>
   <script src="i18n.js"></script>
+  <script>(function(){try{var t=localStorage.getItem("aburay-theme");if(t!=="dark"&&t!=="light"){t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
+  <script src="theme.js" defer></script>
 </head>
 <body>
   <div class="page-shell" id="top">

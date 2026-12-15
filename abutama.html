@@ -31,7 +31,7 @@
     .ab-card li{font-size:14px;line-height:2;color:var(--ink)}
     .ab-account{background:var(--surface);border-right:4px solid var(--gold);border-radius:6px;padding:14px 16px;font-size:14px;line-height:2;color:var(--ink)}
     .ab-account strong{color:var(--green)}
-    .ab-wa{display:inline-block;margin-top:10px;background:var(--green);color:#fff;padding:12px 20px;border-radius:8px;text-decoration:none;font:700 14px Cairo}
+    .ab-wa{display:inline-block;margin-top:10px;background:var(--btn);color:#fff;padding:12px 20px;border-radius:8px;text-decoration:none;font:700 14px Cairo}
     .ab-poster{display:block;width:100%;max-width:760px;margin:0 auto;border:0;padding:0;cursor:zoom-in;border-radius:12px;overflow:hidden;border-bottom:4px solid var(--gold);background:var(--surface);box-shadow:var(--shadow)}
     .ab-poster img{width:100%;height:auto;display:block}
     .ab-back{display:inline-block;margin:30px 0;color:var(--green);font:700 14px Cairo}
@@ -43,6 +43,8 @@
   </style>
   <script src="i18n-dict.js"></script>
   <script src="i18n.js"></script>
+  <script>(function(){try{var t=localStorage.getItem("aburay-theme");if(t!=="dark"&&t!=="light"){t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
+  <script src="theme.js" defer></script>
 </head>
 <body>
   <div class="page-shell" id="top">
