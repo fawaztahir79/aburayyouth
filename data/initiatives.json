@@ -831,6 +831,18 @@
             "amount": 500000000,
             "label": "500 مليون",
             "donor_en": "Mustafa Al-Hadi Hemedti"
+          },
+          {
+            "donor": "عبدالرحمن ادم النور",
+            "amount": 50000000,
+            "label": "50 مليون",
+            "donor_en": "Abdelrahman Adam Al-Nour"
+          },
+          {
+            "donor": "لروح منهل جمعة والنعيمة محمد بوزه",
+            "amount": 100000000,
+            "label": "100 مليون",
+            "donor_en": "In memory of Manhal Gumaa, and Al-Naima Mohamed Bozeh"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
