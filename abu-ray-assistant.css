@@ -20,6 +20,7 @@
 .abu-ray-assistant-actions { display: flex; flex-wrap: wrap; gap: 8px; }
 .abu-ray-assistant-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 14px; border-radius: 999px; font-size: 14px; font-weight: 700; text-decoration: none; overflow-wrap: anywhere; }
 .abu-ray-assistant-btn-donate { background: var(--btn, #1f4d2b); color: #fff; }
-.abu-ray-assistant-btn-wa { background: var(--wa, #1fa855); color: #fff; }
+/* #17834a: white text contrast 4.79:1 (WCAG AA for normal text); #1fa855 gives 3.09:1 */
+.abu-ray-assistant-btn-wa { background: #17834a; color: #fff; }
 .abu-ray-assistant-panel, .abu-ray-assistant-launch { max-width: calc(100vw - 28px); }
 @media (prefers-reduced-motion: reduce) { .abu-ray-assistant * { transition: none !important; animation: none !important; } }
