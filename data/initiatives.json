@@ -850,6 +850,21 @@
             "amount": 100000000,
             "label": "100 مليون",
             "donor_en": "Badreldin Manfal Gubara"
+          },
+          {
+            "donor": "عبدالرحيم الصادق",
+            "amount": 30000000,
+            "label": "30 مليون"
+          },
+          {
+            "donor": "عبدالباسط يوسف ابودور",
+            "amount": 100000000,
+            "label": "100 مليون"
+          },
+          {
+            "donor": "لروح حسن جمعة و منهل جمعة",
+            "amount": 200000000,
+            "label": "200 مليون"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
