@@ -1,0 +1,26 @@
+/* abu-ray-assistant.css — كل الأصناف مسبوقة بـ abu-ray-assistant- */
+.abu-ray-assistant { position: fixed; right: max(14px, env(safe-area-inset-right)); bottom: max(14px, env(safe-area-inset-bottom)); z-index: 15; font-family: inherit; }
+.abu-ray-assistant [hidden] { display: none !important; }
+.abu-ray-assistant-launch { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 4px 14px 4px 6px; border: 1px solid var(--line-strong, #c7bda9); border-radius: 999px; background: var(--card, #fff); color: var(--green, #1f4d2b); font: inherit; font-weight: 700; font-size: 14px; box-shadow: var(--shadow, 0 16px 45px rgba(58,40,34,.12)); cursor: pointer; }
+.abu-ray-assistant-icon { width: 42px; height: auto; display: block; }
+.abu-ray-assistant-launch:focus-visible, .abu-ray-assistant-q:focus-visible, .abu-ray-assistant-btn:focus-visible, .abu-ray-assistant-close:focus-visible, .abu-ray-assistant-back:focus-visible { outline: 3px solid var(--gold, #c9a24d); outline-offset: 2px; }
+.abu-ray-assistant-panel { position: fixed; top: var(--abu-ray-assistant-top, 96px); right: max(14px, env(safe-area-inset-right)); width: min(340px, calc(100vw - 28px)); max-height: calc(100vh - 140px); overflow: auto; padding: 14px; border: 1px solid var(--line, #dccfb6); border-radius: 16px; background: var(--card, #fff); color: var(--ink, #3a2822); box-shadow: var(--shadow, 0 16px 45px rgba(58,40,34,.12)); }
+.abu-ray-assistant-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+.abu-ray-assistant-title { margin: 0; font-size: 16px; line-height: 1.4; }
+.abu-ray-assistant-title:focus { outline: none; }
+.abu-ray-assistant-close { width: 44px; height: 44px; border: 1px solid var(--line-strong, #c7bda9); border-radius: 50%; background: transparent; color: inherit; font: inherit; font-size: 20px; line-height: 1; cursor: pointer; flex: 0 0 auto; }
+.abu-ray-assistant-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.abu-ray-assistant-q { width: 100%; min-height: 44px; padding: 10px 12px; border: 1px solid var(--line, #dccfb6); border-radius: 10px; background: transparent; color: inherit; font: inherit; font-size: 14px; text-align: start; cursor: pointer; }
+.abu-ray-assistant-q:hover { border-color: var(--gold, #c9a24d); }
+.abu-ray-assistant-back { min-height: 44px; padding: 6px 10px; border: 0; background: transparent; color: var(--green, #1f4d2b); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
+.abu-ray-assistant-qtitle { margin: 6px 0 8px; font-size: 15px; line-height: 1.5; }
+.abu-ray-assistant-qtitle:focus { outline: none; }
+.abu-ray-assistant-answer p { margin: 0 0 10px; font-size: 14.5px; line-height: 1.85; }
+.abu-ray-assistant-closing { color: var(--muted, #6b5a50); font-style: normal; }
+.abu-ray-assistant-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.abu-ray-assistant-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 14px; border-radius: 999px; font-size: 14px; font-weight: 700; text-decoration: none; overflow-wrap: anywhere; }
+.abu-ray-assistant-btn-donate { background: var(--btn, #1f4d2b); color: #fff; }
+/* #17834a: white text contrast 4.79:1 (WCAG AA for normal text); #1fa855 gives 3.09:1 */
+.abu-ray-assistant-btn-wa { background: #17834a; color: #fff; }
+.abu-ray-assistant-panel, .abu-ray-assistant-launch { max-width: calc(100vw - 28px); }
+@media (prefers-reduced-motion: reduce) { .abu-ray-assistant * { transition: none !important; animation: none !important; } }

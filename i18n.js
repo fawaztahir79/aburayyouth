@@ -157,7 +157,7 @@
 
   function skipped(el) {
     for (var p = el; p && p.nodeType === 1; p = p.parentElement) {
-      if (SKIP_TAGS[p.tagName] || p.id === "langToggle" || p.hasAttribute("data-en")) return true;
+      if (SKIP_TAGS[p.tagName] || p.id === "langToggle" || p.hasAttribute("data-en") || p.hasAttribute("data-abu-ray-assistant")) return true;
     }
     return false;
   }
