@@ -158,6 +158,7 @@
   </style>
 <script src="i18n-dict.js"></script><script src="i18n.js"></script>  <script>(function(){try{var t=localStorage.getItem("aburay-theme");if(t!=="dark"&&t!=="light"){t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
   <script src="theme.js" defer></script>
+<link href="abu-ray-assistant.css?v=20261216-1" rel="stylesheet"/>
 </head>
 <body>
 <div class="page-shell" id="top">
@@ -262,6 +263,7 @@
 <button aria-label="إغلاق" id="poster-close" type="button">✕</button>
 <img alt="بوستر مبادرة مشروع الطاقة الشمسية لدونكي أبوراي" id="poster-img"/>
 </div>
+<script src="abu-ray-figures.js?v=20261216-1"></script>
 <script>
     /* صفحة التبرعات: تقرأ المبادرات من data/initiatives.json.
        المصدر الوحيد للبيانات هو الملف نفسه. أضف مبادرة بتعديله فقط.
@@ -287,13 +289,9 @@
     };
 
     /* صيغة مقروءة للمبالغ الكبيرة: 4650000000 ← "4.65 مليار" */
-    const human = n => {
-      const v = Number(n) || 0;
-      const trim = x => String(Math.round(x * 100) / 100);
-      if (v >= 1e9) return trim(v / 1e9) + t(" مليار", " billion");
-      if (v >= 1e6) return trim(v / 1e6) + t(" مليون", " million");
-      return v.toLocaleString("en-US");
-    };
+    /* الحساب المشترك: abu-ray-figures.js (نفس الصيغ والنتائج؛ لا تُعدَّل هنا) */
+    const F = window.ABURAY_FIGURES;
+    const human = n => F.human(n, { billion: t(" مليار", " billion"), million: t(" مليون", " million") });
     const slug = i => "init-" + (i + 1);
     const pageUrl = id => location.origin + location.pathname + "#" + id;
 
@@ -350,13 +348,13 @@
       /* التبرعات: إجمالي + شريط تقدّم نحو الهدف + كشف تفصيلي */
       if (item.donations && Array.isArray(item.donations.log)) {
         const d = item.donations;
-        const log = d.log.filter(x => x && typeof x.amount === "number");
+        const log = F.donationLog(d);
         if (log.length) {
-          const raised = log.reduce((s, x) => s + x.amount, 0);
-          const goal = Number(d.goal) || 0;
-          const pct = goal > 0 ? Math.min(100, (raised / goal) * 100) : 0;
+          const raised = F.raisedOf(log);
+          const goal = F.goalOf(d);
+          const pct = F.pctOf(raised, goal);
           const fmt = n => Number(n).toLocaleString("en-US");
-          const pctText = pct >= 10 ? Math.round(pct) + "%" : (Math.round(pct * 10) / 10) + "%";
+          const pctText = F.pctText(pct);
 
           const box = el("div", "init-donations");
           box.append(el("strong", "don-title", t("التبرعات حتى الآن", "Donations so far")));
@@ -629,5 +627,7 @@
     })();
   </script>
 <script defer="" src="visitor-counter.js"></script>
+<script src="abu-ray-assistant-content.js?v=20261216-1"></script>
+<script src="abu-ray-assistant.js?v=20261216-1" defer></script>
 </body>
 </html>
