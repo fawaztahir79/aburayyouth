@@ -4,7 +4,7 @@
 window.ABURAY_ASSISTANT_CONTENT = {
  "ar": {
   "ui": {
-   "launch": "اسأل أبو رأي",
+   "launch": "اسأل أبوراي",
    "heading": "كيف نستطيع مساعدتك؟",
    "donate": "تبرّع وشارك من هنا",
    "wa": "راسلنا في واتساب",
