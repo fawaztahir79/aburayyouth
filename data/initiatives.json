@@ -895,6 +895,11 @@
             "donor": "لروح المرحوم مستور محمد هدي",
             "amount": 500000000,
             "label": "500 مليون"
+          },
+          {
+            "donor": "الامين محمداحمد شرف الدين",
+            "amount": 1000000000,
+            "label": "1000 مليون"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
