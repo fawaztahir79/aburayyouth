@@ -880,6 +880,11 @@
             "donor": "حامد عبدالله بنية شفاء الوالدة",
             "amount": 3720000000,
             "label": "3720 مليون"
+          },
+          {
+            "donor": "تقوي النور سليمان",
+            "amount": 50000000,
+            "label": "50 مليون"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
