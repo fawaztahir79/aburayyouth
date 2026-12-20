@@ -910,6 +910,16 @@
             "donor": "النيل ود الرحمة",
             "amount": 30000000,
             "label": "30 مليون"
+          },
+          {
+            "donor": "مجدي احمد الصاغ",
+            "amount": 20000000,
+            "label": "20 مليون"
+          },
+          {
+            "donor": "المعز عبدالشافع الأمين الحاج",
+            "amount": 20000000,
+            "label": "20 مليون"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
