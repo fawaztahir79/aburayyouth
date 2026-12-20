@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="موقع شباب إدارية أبوراي، غرب كردفان: القرى، الموقع، الأنشطة، والهوية المجتمعية." />
+  <meta name="description" content="موقع شباب إدارية أبوراي (أبو راي) بمحلية غبيش، ولاية غرب كردفان، السودان: دليل 34 قرية وخدماتها وأسواقها، ومبادرة الطاقة الشمسية لمحطة مياه أبوراي." />
   <link rel="canonical" href="https://abu-ray.com/" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="ar_AR" />
@@ -22,7 +22,7 @@
   <meta name="twitter:title" content="أبوراي | أرض الخير وناسها الطيبين" />
   <meta name="twitter:description" content="أبوراي .. تجمعنا. موقع مجتمعي يوثق القرى والهوية والأنشطة والمبادرات في غرب كردفان، السودان." />
   <meta name="twitter:image" content="https://abu-ray.com/brand-banner.jpg?v=20261206" />
-  <title>شباب إدارية أبوراي | أبوراي .. تجمعنا</title>
+  <title>إدارية أبوراي، غرب كردفان | دليل القرى الـ34 ومبادرات أهلها</title>
   <link rel="icon" type="image/jpeg" href="brand-logo.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -37,13 +37,23 @@
         "@type": "Organization",
         "@id": "https://abu-ray.com/#org",
         "name": "شباب إدارية أبوراي",
-        "alternateName": "Abu Ray",
+        "alternateName": ["Abu Ray", "Abu Rai", "أبو راي"],
         "url": "https://abu-ray.com/",
         "logo": "https://abu-ray.com/brand-logo.jpg",
         "image": "https://abu-ray.com/brand-banner.jpg",
         "description": "موقع مجتمعي لإدارية أبوراي في غرب كردفان، السودان: دليل القرى والخدمات والمبادرات الخيرية.",
-        "areaServed": "West Kordofan, Sudan",
+        "areaServed": { "@id": "https://abu-ray.com/#place" },
         "sameAs": ["https://www.facebook.com/share/g/1E6NHGtmCt/"]
+      },
+      {
+        "@type": "AdministrativeArea",
+        "@id": "https://abu-ray.com/#place",
+        "name": "إدارية أبوراي",
+        "alternateName": ["أبو راي", "ابوراي", "Abu Rai", "Abu Ray"],
+        "description": "وحدة إدارية في محلية غبيش، ولاية غرب كردفان، السودان، تضم 34 قرية، على بعد نحو 70 كم غرب النهود ونحو 65 كم شرق غبيش.",
+        "geo": { "@type": "GeoCoordinates", "latitude": 12.4, "longitude": 27.8833 },
+        "containedInPlace": { "@type": "AdministrativeArea", "name": "ولاية غرب كردفان، السودان" },
+        "url": "https://abu-ray.com/"
       },
       {
         "@type": "WebSite",
@@ -78,11 +88,11 @@
 
     <main>
       <section class="hero identity-hero" id="about">
-        <div class="hero-copy"><p class="eyebrow"><span class="eyebrow-dot"></span> غرب كردفان · السودان</p><h1>أبوراي ..<br /><em>تجمعنا.</em></h1><p class="hero-lead">دليل تجريبي لقرى غرب كردفان، بين النهود وغبيش. هنا يلتقي شباب الإدارية في الأعمال الاجتماعية والثقافية والرياضية.</p><div class="hero-actions"><a class="button primary" href="#villages">تصفح القرى <span>←</span></a><a class="text-link" href="form.html">ساهم في توثيق قريتك <span>↗</span></a><a class="text-link" href="https://wa.me/249912469556" target="_blank" rel="noopener">تواصل عبر واتساب <span>↗</span></a></div></div>
+        <div class="hero-copy"><p class="eyebrow"><span class="eyebrow-dot"></span> غرب كردفان · السودان</p><h1>أبوراي ..<br /><em>تجمعنا.</em></h1><p class="hero-lead">إدارية أبوراي بمحلية غبيش، ولاية غرب كردفان، السودان. دليل تجريبي لقرى الإدارية الـ34 بين النهود وغبيش، وهنا يلتقي شباب الإدارية في الأعمال الاجتماعية والثقافية والرياضية.</p><div class="hero-actions"><a class="button primary" href="#villages">تصفح القرى <span>←</span></a><a class="text-link" href="form.html">ساهم في توثيق قريتك <span>↗</span></a><a class="text-link" href="https://wa.me/249912469556" target="_blank" rel="noopener">تواصل عبر واتساب <span>↗</span></a></div></div>
         <div class="identity-image"><img src="brand-banner.webp" width="900" height="600" fetchpriority="high" alt="هوية أبوراي: أرض الخير وناسها الطيبين" /><div class="image-caption"><span>ABU RAY · WEST KORDOFAN</span><strong>أرض الخير وناسها الطيبين</strong></div></div>
       </section>
 
-      <section class="intro-row" aria-labelledby="intro-title"><div><p class="section-kicker">عن الإدارية</p><h2 id="intro-title">منطقة تنبض<br /><span>بأهلها.</span></h2></div><p>إدارية أبوراي في ولاية غرب كردفان. هذا الدليل في مرحلة التجربة وجمع المعلومات. تبعد نحو 70 كم غرب مدينة النهود، ونحو 65 كم شرق مدينة غبيش. هذا الموقع يجمع الهوية والمعلومة والذاكرة في مساحة واحدة.</p><div class="coordinate-note"><span>12° 24′ N · 27° 53′ E</span><small>بين النهود وغبيش</small></div></section>
+      <section class="intro-row" aria-labelledby="intro-title"><div><p class="section-kicker">عن الإدارية</p><h2 id="intro-title">إدارية أبوراي:<br /><span>منطقة تنبض بأهلها.</span></h2></div><p>إدارية أبوراي (وتُكتب أيضاً أبو راي، Abu Rai) وحدة إدارية في محلية غبيش بولاية غرب كردفان في السودان، تضم 34 قرية. تبعد نحو 70 كم غرب مدينة النهود، ونحو 65 كم شرق مدينة غبيش. هذا الدليل في مرحلة التجربة وجمع المعلومات، ويجمع الهوية والمعلومة والذاكرة في مساحة واحدة.</p><div class="coordinate-note"><span>12° 24′ N · 27° 53′ E</span><small>بين النهود وغبيش</small></div></section>
 
       <section class="give-banner" aria-labelledby="give-banner-title">
         <div class="give-banner-text">
@@ -107,7 +117,7 @@
         </div>
       </section>
 
-      <section class="villages-section" id="villages" aria-labelledby="villages-title"><div class="section-heading"><div><p class="section-kicker">دليل القرى</p><h2 id="villages-title">أسماءٌ تحفظ <span>المكان.</span></h2></div><div class="heading-note"><span>01</span><p>ابحث عن قريتك<br />واكتشف ما نعرفه عنها</p></div></div><div class="search-wrap"><span class="search-icon">⌕</span><label class="sr-only" for="villageSearch">ابحث عن قرية</label><input id="villageSearch" type="search" placeholder="اكتب اسم القرية للبحث..." autocomplete="off" /><span class="search-count" id="searchCount">34 قرية</span></div><div class="village-list" id="villageList"></div><p class="no-results" id="noResults" hidden>لم نجد قرية بهذا الاسم. جرّب كتابة جزء من الاسم.</p></section>
+      <section class="villages-section" id="villages" aria-labelledby="villages-title"><div class="section-heading"><div><p class="section-kicker">دليل القرى</p><h2 id="villages-title">أسماءٌ تحفظ <span>المكان.</span></h2></div><div class="heading-note"><span>01</span><p>ابحث عن قريتك<br />واكتشف ما نعرفه عنها</p></div></div><div class="search-wrap"><span class="search-icon">⌕</span><label class="sr-only" for="villageSearch">ابحث عن قرية</label><input id="villageSearch" type="search" placeholder="اكتب اسم القرية للبحث..." autocomplete="off" /><span class="search-count" id="searchCount">34 قرية</span></div><div class="village-list" id="villageList"></div><p class="no-results" id="noResults" hidden>لم نجد قرية بهذا الاسم. جرّب كتابة جزء من الاسم.</p><nav class="village-index" aria-label="كل قرى الإدارية"><p><strong>قرى إدارية أبوراي الـ34:</strong> <a href="village.html?v=%D8%A7%D8%A8%D9%88%D8%AA%D8%A7%D9%85%D8%A9">ابوتامة</a> · <a href="village.html?v=%D8%A7%D8%A8%D9%88%D9%82%D9%8A%D8%AF">ابوقيد</a> · <a href="village.html?v=%D8%A7%D8%A8%D9%88%D9%85%D9%84%D9%8A%D8%B3%D9%8A">ابومليسي</a> · <a href="village.html?v=%D8%A7%D8%AE%D9%8A%D8%B6%D8%B1">اخيضر</a> · <a href="village.html?v=%D8%A7%D9%84%D8%A8%D9%88%D8%B1">البور</a> · <a href="village.html?v=%D8%A7%D9%84%D8%AC%D9%82%D9%88%D9%85%D9%8A">الجقومي</a> · <a href="village.html?v=%D8%A7%D9%84%D8%AD%D9%84%D9%81%D8%A7%D9%8A%D8%A9">الحلفاية</a> · <a href="village.html?v=%D8%A7%D9%84%D8%AD%D9%85%D8%B1%D8%A7%D9%8A%D8%A9">الحمراية</a> · <a href="village.html?v=%D8%A7%D9%85%20%D8%A8%D8%AC%D9%83%D8%A9">ام بجكة</a> · <a href="village.html?v=%D8%A7%D9%85%20%D8%AD%D8%B1%D9%8A%D8%B1%D8%A9">ام حريرة</a> · <a href="village.html?v=%D8%A7%D9%85%20%D8%AF%D9%88%D8%AF%D9%84%D9%8A">ام دودلي</a> · <a href="village.html?v=%D8%A7%D9%85%20%D8%B1%D9%85%D9%8A%D9%84%D8%A9">ام رميلة</a> · <a href="village.html?v=%D8%A7%D9%85%20%D8%B9%D9%88%D9%8A%D8%B4%D8%A9">ام عويشة</a> · <a href="village.html?v=%D8%A7%D8%A8%D9%88%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%8A">ابوموسيقي</a> · <a href="village.html?v=%D8%A8%D9%84%D9%8A%D9%84%D8%A9">بليلة</a> · <a href="village.html?v=%D8%AC%D8%A8%D8%A7%D8%B1%D8%A9">جبارة</a> · <a href="village.html?v=%D8%AC%D8%B1%D8%A7%D8%A8%D8%A9">جرابة</a> · <a href="village.html?v=%D8%AC%D9%85%D8%A7%D8%B9">جماع</a> · <a href="village.html?v=%D8%AD%D9%84%D8%A9%20%D9%81%D8%B6%D9%84">حلة فضل</a> · <a href="village.html?v=%D8%AD%D9%85%D9%8A%D8%B1%20%D8%A7%D9%84%D9%88%D8%A7%D9%84%D9%8A">حمير الوالي</a> · <a href="village.html?v=%D8%AE%D8%B4%D9%88%D9%85">خشوم</a> · <a href="village.html?v=%D8%B3%D8%B1%D9%86%D9%85%D8%A8%D9%8A">سرنمبي</a> · <a href="village.html?v=%D8%B5%D8%A8%D9%8A">صبي</a> · <a href="village.html?v=%D8%B9%D8%B7%D8%B1%D9%88%D9%86">عطرون</a> · <a href="village.html?v=%D8%B9%D9%83%D8%A7%D8%B2%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D8%B1">عكاز المدير</a> · <a href="village.html?v=%D8%B9%D9%8A%D8%A7%D9%84%20%D9%86%D8%B9%D9%8A%D9%85">عيال نعيم</a> · <a href="village.html?v=%D9%81%D9%84%D9%86%D8%AF%D9%88">فلندو</a> · <a href="village.html?v=%D9%82%D8%B5%D8%A7%D8%B1%D9%8A">قصاري</a> · <a href="village.html?v=%D9%83%D8%B1%D8%AC%D8%A9">كرجة</a> · <a href="village.html?v=%D9%83%D9%88%D9%83%D8%AF%D8%A9">كوكدة</a> · <a href="village.html?v=%D9%85%D8%B1%D8%A8%D8%B9%D8%A7%D8%AA">مربعات</a> · <a href="village.html?v=%D9%88%D8%AF%20%D8%AC%D9%88%D8%AF%D8%A7%D8%AA">ود جودات</a> · <a href="village.html?v=%D9%88%D8%AF%20%D9%81%D8%B6%D9%84">ود فضل</a> · <a href="village.html?v=%D9%88%D8%AF%20%D9%84%D9%8A%D9%88%D9%86%D8%A9">ود ليونة</a></p></nav></section>
 
       <section class="contribute-section" aria-labelledby="contribute-title">
         <div class="contribute-copy"><p class="section-kicker">ذاكرة أبوراي</p><h2 id="contribute-title">كل معلومة تحفظ<br /><span>حكاية قرية.</span></h2><p>ساعدنا في حصر وتوثيق بيانات القرى والخدمات والسكان. اترك المعلومات التي لا تعرفها فارغة، ولا تضع تقديرات على أنها أرقام رسمية.</p><a class="button primary" href="form.html">ساهم في توثيق قريتك <span>↗</span></a></div>

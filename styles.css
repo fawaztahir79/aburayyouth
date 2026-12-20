@@ -79,3 +79,4 @@ body{background:var(--cream);color:var(--ink)}
 .theme-toggle:focus-visible{box-shadow:0 0 0 3px rgba(201,162,77,.45)}
 .theme-toggle svg{width:16px;height:16px}
 @media (prefers-reduced-motion:no-preference){.theme-anim,.theme-anim *{transition:background-color .2s ease,color .2s ease,border-color .2s ease!important}}
+.village-index{margin-top:22px;padding-top:16px;border-top:1px solid var(--line)}.village-index p{margin:0;font-size:13px;line-height:2.1;color:var(--muted)}.village-index strong{color:var(--green);margin-inline-end:6px}.village-index a{color:var(--muted);text-decoration:underline;text-decoration-color:var(--line-strong);text-underline-offset:4px}.village-index a:hover{color:var(--green)}

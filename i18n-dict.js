@@ -1,6 +1,18 @@
 /* Arabic display text -> English. Used only in English mode (see i18n.js).
    EXACT: whole-text matches. PATTERNS: [regex source, English template]. Generated from /tmp/dict; edit there. */
 window.ABURAY_DICT = {
+ "إدارية أبوراي، غرب كردفان": "Abu-Ray Administrative Unit, West Kordofan",
+ "دليل القرى الـ34 ومبادرات أهلها": "A guide to its 34 villages and its people's initiatives",
+ "موقع شباب إدارية أبوراي (أبو راي) بمحلية غبيش، ولاية غرب كردفان، السودان: دليل 34 قرية وخدماتها وأسواقها، ومبادرة الطاقة الشمسية لمحطة مياه أبوراي.": "Website of the Abu-Ray (Abu Rai) Administrative Unit Youth in Ghubaish locality, West Kordofan State, Sudan: a guide to 34 villages, their services and markets, and the solar power initiative for the Abu-Ray water station.",
+ "إدارية أبوراي بمحلية غبيش، ولاية غرب كردفان، السودان. دليل تجريبي لقرى الإدارية الـ34 بين النهود وغبيش، وهنا يلتقي شباب الإدارية في الأعمال الاجتماعية والثقافية والرياضية.": "Abu-Ray Administrative Unit, Ghubaish locality, West Kordofan State, Sudan. A trial guide to the Unit's 34 villages between Al-Nuhud and Ghubaish, where the Unit's youth meet for social, cultural and sports activities.",
+ "إدارية أبوراي:": "Abu-Ray Administrative Unit:",
+ "منطقة تنبض بأهلها.": "a region that pulses with its people.",
+ "إدارية أبوراي (وتُكتب أيضاً أبو راي، Abu Rai) وحدة إدارية في محلية غبيش بولاية غرب كردفان في السودان، تضم 34 قرية. تبعد نحو 70 كم غرب مدينة النهود، ونحو 65 كم شرق مدينة غبيش. هذا الدليل في مرحلة التجربة وجمع المعلومات، ويجمع الهوية والمعلومة والذاكرة في مساحة واحدة.": "Abu-Ray Administrative Unit (also written Abu Rai) is an administrative unit in Ghubaish locality, West Kordofan State, Sudan, made up of 34 villages. It lies about 70 km west of Al-Nuhud city and about 65 km east of Ghubaish city. This guide is in its trial and information-gathering phase, and brings identity, information and memory together in one space.",
+ "قرى إدارية أبوراي الـ34:": "The 34 villages of Abu-Ray Administrative Unit:",
+ "كل قرى الإدارية": "All villages of the Unit",
+ "مؤشرات قرى إدارية أبوراي: المياه والتعليم والصحة والأسواق": "Abu-Ray Administrative Unit village indicators: water, education, health and markets",
+ "لوحة مؤشرات قرى إدارية أبوراي بغرب كردفان: توفر المياه والمدارس والخدمات الصحية وأيام الأسواق وعدد السكان، من بيانات أولية قيد المراجعة.": "Dashboard of Abu-Ray Administrative Unit villages in West Kordofan: water availability, schools, health services, market days and population, from preliminary data under review.",
+ "استمارة توثيق قرى إدارية أبوراي": "Abu-Ray Administrative Unit village documentation form",
  "شباب إدارية أبوراي": "Abu-Ray Administrative Unit Youth",
  "أبوراي .. تجمعنا": "Abu-Ray .. Unites Us",
  "أبوراي ..": "Abu-Ray ..",
