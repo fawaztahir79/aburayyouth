@@ -925,6 +925,11 @@
             "donor": "عبدالله محمدين ابكر",
             "amount": 20000000,
             "label": "20 مليون"
+          },
+          {
+            "donor": "العجب ابراهيم داني حولي",
+            "amount": 20000000,
+            "label": "20 مليون"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
