@@ -945,6 +945,11 @@
             "donor": "فاعل خير",
             "amount": 200000000,
             "label": "200 مليون"
+          },
+          {
+            "donor": "شرف هارون محمد احمد",
+            "amount": 500000000,
+            "label": "500 مليون"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
