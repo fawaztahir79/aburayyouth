@@ -76,6 +76,11 @@ for (const v of all) {
     if (p && !existsSync(join(ROOT, p))) fail(f, `رابط مكسور: ${u}`);
   }
 }
+// القالب لا يُفهرس، ولا تتسرب علاماته إلى الصفحات
+const tpl = readFileSync(join(ROOT, "templates/village.html"), "utf8");
+if (!/<meta name="robots" content="noindex, nofollow" data-template-only \/>/.test(tpl)) fail("templates/village.html", "القالب بلا noindex");
+files.forEach(f => { if (readFileSync(join(ROOT, f), "utf8").includes("data-template-only")) fail(f, "علامة القالب في صفحة مولّدة"); });
+if (sitemap.includes("templates/")) fail("sitemap.xml", "القالب في خريطة الموقع");
 // خريطة الموقع
 if (!/^<\?xml[\s\S]*<urlset[\s\S]*<\/urlset>\s*$/.test(sitemap)) fail("sitemap.xml", "بنية غير صالحة");
 if (new Set(locs).size !== locs.length) fail("sitemap.xml", "روابط مكررة");

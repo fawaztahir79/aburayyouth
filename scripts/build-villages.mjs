@@ -16,7 +16,10 @@ const AbuRay = require(join(ROOT, "vdata.js"));
 const read = p => readFileSync(join(ROOT, p), "utf8");
 const db = JSON.parse(read("data/villages.json"));
 const PHOTOS = JSON.parse(read("data/village-photos.json"));
-const TEMPLATE = read("templates/village.html").replace(/^<!--[\s\S]*?-->\n/, "");
+// القالب نفسه يحمل noindex وعنواناً داخلياً حتى لا يُفهرس إن فُتح على الموقع؛ يُحذف السطران من الصفحات المولّدة.
+const TEMPLATE_RAW = read("templates/village.html");
+const TEMPLATE = TEMPLATE_RAW.replace(/^<!--[\s\S]*?-->\n/, "").replace(/^ *<meta name="robots" content="noindex, nofollow" data-template-only \/>\n/m, "").replace(/^ *<title>قالب داخلي[^<]*<\/title>\n/m, "");
+if (TEMPLATE.includes("data-template-only") || TEMPLATE.includes("قالب داخلي")) { console.error("لم تُحذف علامات القالب"); process.exit(1); }
 
 /* ---------- قائمة الحقول العامة المسموح بنشرها (whitelist) ----------
    أي حقل غير مذكور هنا لا يظهر في الصفحات أبداً، مهما أُضيف إلى ملف البيانات.
