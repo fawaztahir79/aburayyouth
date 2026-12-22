@@ -88,7 +88,7 @@ const buildVillage = village => {
   }
 
   const pageLink = document.createElement("a");
-  pageLink.href = "village.html?v=" + encodeURIComponent(name);
+  pageLink.href = village.slug ? "village-" + village.slug + ".html" : "village.html?v=" + encodeURIComponent(name);
   pageLink.className = "text-link village-page-link";
   pageLink.textContent = "فتح صفحة القرية الكاملة ←";
   body.append(pageLink);

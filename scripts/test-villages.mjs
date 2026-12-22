@@ -81,6 +81,16 @@ const tpl = readFileSync(join(ROOT, "templates/village.html"), "utf8");
 if (!/<meta name="robots" content="noindex, nofollow" data-template-only \/>/.test(tpl)) fail("templates/village.html", "القالب بلا noindex");
 files.forEach(f => { if (readFileSync(join(ROOT, f), "utf8").includes("data-template-only")) fail(f, "علامة القالب في صفحة مولّدة"); });
 if (sitemap.includes("templates/")) fail("sitemap.xml", "القالب في خريطة الموقع");
+// روابط القرى في الصفحات الأخرى: كل رابط ثابت في الرئيسية يشير إلى ملف موجود، والصفحات التي تبني الروابط بجافاسكربت تستخدم slug
+const home = readFileSync(join(ROOT, "index.html"), "utf8");
+for (const m of home.matchAll(/href="([^"]+)"/g)) {
+  const u = m[1]; if (/^(https?:|mailto:|tel:|#)/.test(u)) continue;
+  const p = u.split(/[?#]/)[0]; if (p && !existsSync(join(ROOT, p))) fail("index.html", `رابط مكسور: ${u}`);
+}
+if (/href="village\.html\?v=/.test(home)) fail("index.html", "رابط قديم village.html?v=");
+all.forEach(v => { if (!home.includes(`href="village-${v.slug}.html"`) && !v.isCenter && db.villages.includes(v)) fail("index.html", `لا رابط لقرية ${v.name}`); });
+[["app.js", /"village-" \+ village\.slug \+ "\.html"/], ["dashboard.html", /"village-" \+ SLUGS\[name\] \+ "\.html"/], ["donations.html", /"village-" \+ it\.slug \+ "\.html"/]]
+  .forEach(([f, re]) => { if (!re.test(readFileSync(join(ROOT, f), "utf8"))) fail(f, "روابط القرى لا تستخدم slug"); });
 // خريطة الموقع
 if (!/^<\?xml[\s\S]*<urlset[\s\S]*<\/urlset>\s*$/.test(sitemap)) fail("sitemap.xml", "بنية غير صالحة");
 if (new Set(locs).size !== locs.length) fail("sitemap.xml", "روابط مكررة");

@@ -577,7 +577,7 @@
           const villages = (db.villages || []).filter(v => v && v.name);
           const centers = (db.centers || []).filter(c => c && c.name);
           const items = [...villages.map(v => ({ v, center: false })), ...centers.map(v => ({ v, center: true }))]
-            .map(({ v, center }) => ({ name: v.name, center, needs: A.needsOf(v) }))
+            .map(({ v, center }) => ({ name: v.name, slug: v.slug, center, needs: A.needsOf(v) }))
             .filter(x => x.needs);
           if (!items.length) return;
 
@@ -591,7 +591,7 @@
               const shown = A.NEED_DOMAINS.filter(d => it.needs[d.id] && (domain === "all" || domain === d.id));
               if (!shown.length) return;
               const card = mk("article", "need-card");
-              const h = mk("h3"); const a = mk("a", null, it.name); a.href = "village.html?v=" + encodeURIComponent(it.name); h.append(a);
+              const h = mk("h3"); const a = mk("a", null, it.name); a.href = it.slug ? "village-" + it.slug + ".html" : "village.html?v=" + encodeURIComponent(it.name); h.append(a);
               if (it.center) h.append(mk("span", "tag type", t("مركز الإدارية", "Administrative Unit centre")));
               const dl = mk("dl");
               shown.forEach(d => { const box = mk("div"); box.append(mk("dt", null, d.name), mk("dd", null, it.needs[d.id].text)); dl.append(box); });

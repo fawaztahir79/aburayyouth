@@ -244,7 +244,8 @@
       const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
       const fmt = n => Number(n).toLocaleString("en-US");
       const vWord = n => n === 1 ? "قرية واحدة" : n === 2 ? "قريتان" : n <= 10 ? n + " قرى" : n + " قرية";
-      const vlink = name => { const a = el("a", null, name); a.href = "village.html?v=" + encodeURIComponent(name); return a; };
+      let SLUGS = {};
+      const vlink = name => { const a = el("a", null, name); a.href = SLUGS[name] ? "village-" + SLUGS[name] + ".html" : "village.html?v=" + encodeURIComponent(name); return a; };
       const ORDER = ["good", "warn", "bad", "unk"];
       const SERVICES = [
         { f: "water", name: "المياه" },
@@ -520,6 +521,7 @@
       fetch("data/villages.json", { cache: "no-cache" })
         .then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
         .then(db => {
+          SLUGS = Object.fromEntries([...(db.villages || []), ...(db.centers || [])].filter(v => v && v.name && v.slug).map(v => [v.name, v.slug]));
           const villages = (db.villages || []).filter(v => v && v.name);
           const centers = (db.centers || []).filter(c => c && c.name && A.recordOf(c));
           const rows = villages.filter(v => A.recordOf(v)).map(v => toRow(v, false));
