@@ -955,6 +955,11 @@
             "donor": "لروح الوالد صالح حامد مستور",
             "amount": 50000000,
             "label": "50 مليون"
+          },
+          {
+            "donor": "باشمهندس احمد عباس البحري",
+            "amount": 500000000,
+            "label": "500 مليون"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
