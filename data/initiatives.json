@@ -960,6 +960,11 @@
             "donor": "باشمهندس احمد عباس البحري",
             "amount": 500000000,
             "label": "500 مليون"
+          },
+          {
+            "donor": "رياض فتحي عبدالله بخيت",
+            "amount": 100000000,
+            "label": "100 مليون"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
