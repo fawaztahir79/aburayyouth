@@ -1,6 +1,8 @@
 /* Arabic display text -> English. Used only in English mode (see i18n.js).
    EXACT: whole-text matches. PATTERNS: [regex source, English template]. Generated from /tmp/dict; edit there. */
 window.ABURAY_DICT = {
+ "قرى إدارية أبوراي": "Villages of the Abu-Ray Administrative Unit",
+ "اختر قريتك من القائمة:": "Choose your village from the list:",
  "لا توجد بيانات موثقة بعد": "No documented data yet",
  "هذه القرية من قرى إدارية أبوراي الـ34 بمحلية غبيش في ولاية غرب كردفان. لم تصل بعدُ بيانات موثقة عن خدماتها وسكانها، ولذلك لا نعرض عنها أي أرقام أو أوصاف.": "This village is one of the 34 villages of the Abu-Ray Administrative Unit in Ghubaish locality, West Kordofan State. No documented data on its services and population has arrived yet, so we show no figures or descriptions for it.",
  "ساعد في توثيق القرية": "Help document the village",

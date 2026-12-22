@@ -248,6 +248,71 @@ for (const e of entries) {
   outputs.set(fileOf(e), html);
 }
 
+/* village.html: الرابط القديم village.html?v=<الاسم> ينتقل فوراً إلى صفحة القرية الجديدة، مع الحفاظ على ?lang،
+   وnoindex، وcanonical يشير إلى الصفحة الجديدة. الاسم المجهول أو الغائب يعرض قائمة كل القرى. */
+const normName = v => String(v ?? "").replace(/[\u064B-\u0670\u065F\u0640]/g, "").replace(/[أإآ]/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه").replace(/\s+/g, "").toLowerCase();
+const redirectMap = {};
+entries.forEach(e => { redirectMap[normName(e.name)] = e.slug; redirectMap[e.slug] = e.slug; });
+if (Object.keys(redirectMap).length !== entries.length * 2) { console.error("تعارض في أسماء القرى بعد التوحيد"); process.exit(1); }
+const legacyList = entries.map(e => `<li><a href="${fileOf(e)}">${esc(e.name)}</a>${e.isCenter ? " <small>مركز الإدارية</small>" : ""}</li>`).join("\n          ");
+const legacy = `<!doctype html>
+<!-- مولّدة تلقائياً بواسطة scripts/build-villages.mjs: تحويل الروابط القديمة village.html?v=… إلى صفحات القرى. لا تعدّلها يدوياً. -->
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <link rel="canonical" href="${SITE}/" />
+  <title>قرى إدارية أبوراي | شباب إدارية أبوراي</title>
+  <script>
+    (function () {
+      var M = ${JSON.stringify(redirectMap)};
+      function norm(v) { return String(v == null ? "" : v).replace(/[\\u064B-\\u0670\\u065F\\u0640]/g, "").replace(/[أإآ]/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه").replace(/\\s+/g, "").toLowerCase(); }
+      var q = new URLSearchParams(location.search), v = q.get("v") || "", s = v && M[norm(v)];
+      if (s) {
+        var c = document.querySelector('link[rel="canonical"]'); if (c) c.href = "${SITE}/village-" + s + ".html";
+        var lang = q.get("lang"), u = "village-" + s + ".html" + (lang === "en" || lang === "ar" ? "?lang=" + lang : "") + location.hash;
+        location.replace(u);
+      } else if (v) {
+        document.documentElement.setAttribute("data-unknown-village", v);
+      }
+    })();
+  </script>
+  <link rel="icon" type="image/jpeg" href="brand-logo.jpg" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>.legacy-list{columns:3 180px;padding:0;margin:18px 0 0;list-style:none;line-height:2.4}.legacy-list a{color:var(--green);font-weight:700}.legacy-list small{color:var(--muted)}</style>
+  <script src="i18n-dict.js"></script>
+  <script src="i18n.js"></script>
+  <script>(function(){try{var t=localStorage.getItem("aburay-theme");if(t!=="dark"&&t!=="light"){t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
+  <script src="theme.js" defer></script>
+</head>
+<body>
+  <div class="page-shell" id="top">
+    <header class="site-header">
+      <div class="brand-bar">
+        <a class="brand" href="index.html" aria-label="العودة إلى الموقع الرئيسي"><img src="brand-logo.jpg" alt="شعار أبوراي" /><span><strong>شباب إدارية أبوراي</strong><small>أبوراي .. تجمعنا</small></span></a>
+        <a class="header-join" href="index.html#villages">دليل القرى <span>↗</span></a>
+      </div>
+    </header>
+    <main class="content-section">
+      <h1 style="font:800 clamp(32px,5vw,48px)/1.3 Cairo;color:var(--green);margin:0 0 10px">قرى إدارية أبوراي</h1>
+      <p id="legacyMsg" style="color:var(--muted);line-height:2">اختر قريتك من القائمة:</p>
+      <ul class="legacy-list">
+          ${legacyList}
+      </ul>
+    </main>
+  </div>
+  <script>
+    (function () {
+      var v = document.documentElement.getAttribute("data-unknown-village");
+      if (v) document.getElementById("legacyMsg").textContent = "لم نجد قرية باسم «" + v + "».";
+    })();
+  </script>
+</body>
+</html>
+`;
+outputs.set("village.html", legacy);
+
 /* خريطة الموقع: تُستبدل الكتلة بين العلامتين فقط، وكل رابط آخر يبقى كما هو حرفياً */
 const ddmmyyyy = s => { const m = /^(\d{1,2})\/(\d{1,2})\/(\d{4})$/.exec(String(s || "").trim()); return m ? `${m[3]}-${m[2].padStart(2, "0")}-${m[1].padStart(2, "0")}` : null; };
 const START = "  <!-- villages:start (مولّدة بواسطة scripts/build-villages.mjs) -->", END = "  <!-- villages:end -->";

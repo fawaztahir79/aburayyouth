@@ -91,6 +91,40 @@ if (/href="village\.html\?v=/.test(home)) fail("index.html", "رابط قديم 
 all.forEach(v => { if (!home.includes(`href="village-${v.slug}.html"`) && !v.isCenter && db.villages.includes(v)) fail("index.html", `لا رابط لقرية ${v.name}`); });
 [["app.js", /"village-" \+ village\.slug \+ "\.html"/], ["dashboard.html", /"village-" \+ SLUGS\[name\] \+ "\.html"/], ["donations.html", /"village-" \+ it\.slug \+ "\.html"/]]
   .forEach(([f, re]) => { if (!re.test(readFileSync(join(ROOT, f), "utf8"))) fail(f, "روابط القرى لا تستخدم slug"); });
+// الرابط القديم village.html?v=: يُشغَّل سكربت التحويل في بيئة معزولة لكل اسم وكل صيغة
+{
+  const { runInNewContext } = await import("node:vm");
+  const legacy = readFileSync(join(ROOT, "village.html"), "utf8");
+  if (!/<meta name="robots" content="noindex" \/>/.test(legacy)) fail("village.html", "بلا noindex");
+  const code = legacy.match(/<script>\s*\(function \(\) \{\s*var M = [\s\S]*?<\/script>/)?.[0].replace(/<\/?script>/g, "");
+  if (!code) fail("village.html", "سكربت التحويل غير موجود");
+  const run = search => {
+    const out = { to: null, canon: null, unknown: null };
+    const link = { set href(v) { out.canon = v; } };
+    runInNewContext(code, {
+      URLSearchParams, location: { search, hash: "#x", replace: u => { out.to = u; } },
+      document: { querySelector: () => link, documentElement: { setAttribute: (k, v) => { out.unknown = v; } } }
+    });
+    return out;
+  };
+  const variants = n => [n, n.replace(/ا/g, "أ"), n.replace(/ه$/, "ة").replace(/ة$/, "ه"), n.replace(/ي$/, "ى"), " " + n + " "];
+  for (const v of all) {
+    for (const form of variants(v.name)) {
+      for (const [q, lang] of [[`?v=${encodeURIComponent(form)}`, ""], [`?v=${encodeURIComponent(form)}&lang=en`, "?lang=en"], [`?v=${form.replace(/ /g, "+")}`, ""]]) {
+        const r = run(q);
+        const want = `village-${v.slug}.html${lang}#x`;
+        if (r.to !== want) fail("village.html", `${q} -> ${r.to} بدل ${want}`);
+        if (r.canon !== `${SITE}/village-${v.slug}.html`) fail("village.html", `canonical خاطئ لـ ${v.name}`);
+      }
+    }
+    if (!legacy.includes(`href="village-${v.slug}.html"`)) fail("village.html", `القائمة بلا ${v.name}`);
+  }
+  const u = run("?v=" + encodeURIComponent("قرية غير موجودة"));
+  if (u.to || u.unknown !== "قرية غير موجودة") fail("village.html", "الاسم المجهول لم يعرض القائمة");
+  const m = run("");
+  if (m.to || m.unknown) fail("village.html", "الرابط بلا اسم لم يعرض القائمة");
+  if (!/لم نجد قرية باسم/.test(legacy) || !/class="legacy-list"/.test(legacy)) fail("village.html", "رسالة أو قائمة الاسم المجهول غير موجودة");
+}
 // خريطة الموقع
 if (!/^<\?xml[\s\S]*<urlset[\s\S]*<\/urlset>\s*$/.test(sitemap)) fail("sitemap.xml", "بنية غير صالحة");
 if (new Set(locs).size !== locs.length) fail("sitemap.xml", "روابط مكررة");

@@ -1,92 +1,33 @@
 <!doctype html>
+<!-- مولّدة تلقائياً بواسطة scripts/build-villages.mjs: تحويل الروابط القديمة village.html?v=… إلى صفحات القرى. لا تعدّلها يدوياً. -->
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="صفحة قرية من دليل قرى إدارية أبوراي، غرب كردفان؛ بيانات أولية قيد المراجعة." />
-  <meta property="og:title" content="صفحة القرية | شباب إدارية أبوراي" />
-  <meta property="og:description" content="أبوراي .. تجمعنا. بيانات القرية وخدماتها وصورها." />
-  <meta property="og:type" content="website" />
-  <meta property="og:locale" content="ar_AR" />
-  <meta property="og:locale:alternate" content="en_US" />
-  <title>صفحة القرية | شباب إدارية أبوراي</title>
-  <link rel="canonical" href="https://abu-ray.com/village.html" />
-  <meta property="og:site_name" content="شباب إدارية أبوراي" />
-  <meta property="og:url" content="https://abu-ray.com/village.html" />
-  <meta property="og:image" content="https://abu-ray.com/brand-banner.jpg" />
-  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="robots" content="noindex" />
+  <link rel="canonical" href="https://abu-ray.com/" />
+  <title>قرى إدارية أبوراي | شباب إدارية أبوراي</title>
+  <script>
+    (function () {
+      var M = {"ابوتامه":"abu-tama","abu-tama":"abu-tama","ابوقيد":"abu-gaid","abu-gaid":"abu-gaid","ابومليسي":"abu-mulaisi","abu-mulaisi":"abu-mulaisi","اخيضر":"akhaidir","akhaidir":"akhaidir","البور":"al-bour","al-bour":"al-bour","الجقومي":"al-jaqoumi","al-jaqoumi":"al-jaqoumi","الحلفايه":"al-halfaya","al-halfaya":"al-halfaya","الحمرايه":"al-hamraya","al-hamraya":"al-hamraya","امبجكه":"umm-bajaka","umm-bajaka":"umm-bajaka","امحريره":"umm-harira","umm-harira":"umm-harira","امدودلي":"umm-dudley","umm-dudley":"umm-dudley","امرميله":"umm-rumaila","umm-rumaila":"umm-rumaila","امعويشه":"umm-uwaisha","umm-uwaisha":"umm-uwaisha","ابوموسيقي":"abu-musiqi","abu-musiqi":"abu-musiqi","بليله":"balila","balila":"balila","جباره":"jabara","jabara":"jabara","جرابه":"jarraba","jarraba":"jarraba","جماع":"jammaa","jammaa":"jammaa","حلهفضل":"hillat-fadl","hillat-fadl":"hillat-fadl","حميرالوالي":"humair-al-wali","humair-al-wali":"humair-al-wali","خشوم":"khashum","khashum":"khashum","سرنمبي":"serambe","serambe":"serambe","صبي":"sabi","sabi":"sabi","عطرون":"atroun","atroun":"atroun","عكازالمدير":"ukkaz-al-mudir","ukkaz-al-mudir":"ukkaz-al-mudir","عيالنعيم":"iyal-naim","iyal-naim":"iyal-naim","فلندو":"falando","falando":"falando","قصاري":"qassari","qassari":"qassari","كرجه":"karja","karja":"karja","كوكده":"kokada","kokada":"kokada","مربعات":"murabaat","murabaat":"murabaat","ودجودات":"wad-joudat","wad-joudat":"wad-joudat","ودفضل":"wad-fadl","wad-fadl":"wad-fadl","ودليونه":"wad-liyouna","wad-liyouna":"wad-liyouna","ابوراي":"abu-ray-town","abu-ray-town":"abu-ray-town"};
+      function norm(v) { return String(v == null ? "" : v).replace(/[\u064B-\u0670\u065F\u0640]/g, "").replace(/[أإآ]/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه").replace(/\s+/g, "").toLowerCase(); }
+      var q = new URLSearchParams(location.search), v = q.get("v") || "", s = v && M[norm(v)];
+      if (s) {
+        var c = document.querySelector('link[rel="canonical"]'); if (c) c.href = "https://abu-ray.com/village-" + s + ".html";
+        var lang = q.get("lang"), u = "village-" + s + ".html" + (lang === "en" || lang === "ar" ? "?lang=" + lang : "") + location.hash;
+        location.replace(u);
+      } else if (v) {
+        document.documentElement.setAttribute("data-unknown-village", v);
+      }
+    })();
+  </script>
   <link rel="icon" type="image/jpeg" href="brand-logo.jpg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
-  <style>
-    /* صفحة القرية — تبني على متغيرات الهوية في styles.css */
-    .vp-main{padding:24px 0 70px}
-    .crumbs{font-size:12px;color:var(--muted);padding:6px 0 0;line-height:2}
-    .crumbs a{color:var(--green);font-weight:700}
-    .vp-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;padding:20px 0 0}
-    .vp-head .section-kicker{margin:0 0 8px}
-    .vp-head h1{font:800 clamp(40px,6vw,64px)/1.15 Cairo;color:var(--green);letter-spacing:-2px;margin:0}
-    .badge{font:700 12px Tajawal;padding:6px 13px;border-radius:20px;white-space:nowrap}
-    .badge.ok{background:var(--bg-e2ebd9);color:var(--ok-ink)}.badge.mid{background:var(--bg-fff1d4);color:var(--tx-7a4a10)}.badge.no{background:var(--bg-f6dadd);color:#7a1f2b}
-    .vp-facts{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:22px 0 0}
-    .vp-facts div{background:var(--paper);padding:16px 20px;display:flex;flex-direction:column;gap:3px}
-    .vp-facts span{font-size:12px;color:var(--muted)}
-    .vp-facts b{font:700 17px/1.6 Cairo;color:var(--green)}
-    .vp-sec{padding:46px 0 0}
-    .vp-sec h2{font:700 28px Cairo;color:var(--green);margin:0 0 16px}
-    .vp-sec h2 span{font-family:Georgia,serif;font-weight:400;color:var(--brown)}
-    .gal{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:200px 200px;gap:12px}
-    .g-item,.g-ph{position:relative;border:0;padding:0;border-radius:12px;overflow:hidden;border-bottom:4px solid var(--gold)}
-    .g-item{cursor:pointer;background:var(--surface)}.g-item:first-child{grid-row:span 2}
-    .g-item img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}
-    .g-item:hover img{transform:scale(1.04)}
-    .g-item figcaption,.g-ph span{position:absolute;right:0;left:0;bottom:0;padding:10px 14px;background:rgba(23,59,42,.82);color:var(--tx-faf6ee);font-size:13px}
-    .g-ph{display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--bg-e3d6b6),var(--bg-cdb989));color:var(--tx-5e5046);font-size:14px}
-    .gal-note{color:var(--muted);font-size:12px;line-height:2;margin:14px 0 0}
-    .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-    .svc{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:8px}
-    .svc .svc-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
-    .svc h3{margin:0;font:700 18px Cairo;color:var(--green)}
-    .svc p{margin:0;font-size:14px;line-height:1.9;color:var(--ink)}
-    .svc p.rec{font-weight:700}
-    .svc p.gd{font-size:13px;color:var(--muted)}
-    .vp-two{display:grid;grid-template-columns:1.4fr 1fr;gap:20px;padding:46px 0 0}
-    .vp-note{background:var(--paper);border:1px solid var(--line);border-top:6px solid var(--gold);border-radius:12px;padding:24px}
-    .vp-note h2{margin:0 0 8px;font:700 22px Cairo;color:var(--green)}
-    .vp-note p{margin:0;font-size:14px;line-height:2;color:var(--ink)}
-    .vp-cta{background:var(--btn);color:var(--tx-faf6ee);border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:12px;justify-content:center}
-    .vp-cta h2{margin:0;font:700 22px Cairo}
-    .vp-cta p{margin:0;font-size:14px;line-height:1.9}
-    .vp-cta .row{display:flex;gap:10px;flex-wrap:wrap}
-    .vp-cta a{min-height:46px;display:inline-flex;align-items:center;padding:0 18px;border-radius:6px;font-weight:700;font-size:14px}
-    .vp-cta a.gold{background:var(--gold);color:var(--on-gold)}.vp-cta a.line{border:1px solid #faf6ee;color:var(--tx-faf6ee)}
-    .vp-nav{display:flex;justify-content:space-between;gap:12px;padding:34px 0 0;font-weight:700;color:var(--green)}
-    .vp-nav a,.vp-nav span{border:1px solid var(--line);background:var(--paper);border-radius:8px;padding:12px 20px;font-size:14px}
-    .vp-nav span{color:var(--muted);opacity:.5}
-    .vp-missing{text-align:center;padding:70px 20px;color:var(--muted)}
-    .vp-missing a{color:var(--green);font-weight:700}
-    #lb{position:fixed;inset:0;z-index:50;background:rgba(15,25,18,.93);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:60px 16px 24px}
-    #lb[hidden]{display:none}
-    #lb img{max-width:100%;max-height:78vh;border-radius:8px}
-    #lb p{color:var(--tx-faf6ee);margin:0;font-size:14px}
-    #lb button{position:absolute;background:rgba(255,255,255,.16);color:#fff;border:0;border-radius:50%;width:48px;height:48px;font-size:22px;cursor:pointer}
-    #lbClose{top:max(12px,env(safe-area-inset-top));left:12px}#lbPrev{right:12px;top:50%}#lbNext{left:12px;top:50%}
-    @media(max-width:800px){
-      .vp-facts{grid-template-columns:1fr 1fr}
-      .gal{grid-template-columns:1fr 1fr;grid-template-rows:180px;grid-auto-rows:130px}
-      .g-item:first-child{grid-column:span 2;grid-row:span 1;height:200px}
-      .svc-grid{grid-template-columns:1fr}
-      .vp-two{grid-template-columns:1fr}
-      .vp-nav{flex-direction:column}
-    }
-  </style>
+  <style>.legacy-list{columns:3 180px;padding:0;margin:18px 0 0;list-style:none;line-height:2.4}.legacy-list a{color:var(--green);font-weight:700}.legacy-list small{color:var(--muted)}</style>
   <script src="i18n-dict.js"></script>
   <script src="i18n.js"></script>
   <script>(function(){try{var t=localStorage.getItem("aburay-theme");if(t!=="dark"&&t!=="light"){t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
   <script src="theme.js" defer></script>
-<link href="abu-ray-assistant.css?v=20261216-1" rel="stylesheet"/>
 </head>
 <body>
   <div class="page-shell" id="top">
@@ -95,282 +36,54 @@
         <a class="brand" href="index.html" aria-label="العودة إلى الموقع الرئيسي"><img src="brand-logo.jpg" alt="شعار أبوراي" /><span><strong>شباب إدارية أبوراي</strong><small>أبوراي .. تجمعنا</small></span></a>
         <a class="header-join" href="index.html#villages">دليل القرى <span>↗</span></a>
       </div>
-      <nav class="main-nav" aria-label="التنقل الرئيسي">
-        <a href="index.html">الرئيسية</a><a href="index.html#villages">القرى</a><a href="dashboard.html">لوحة المؤشرات</a><a href="form.html">استمارة التوثيق</a><a href="donations.html">التبرعات والمبادرات</a><a href="tawtheeq.html">التوثيقات</a>
-      <a class="lang-toggle" href="#" id="langToggle">English</a></nav>
     </header>
-
-    <div class="beta-notice" role="status" aria-label="تنبيه النسخة التجريبية"><strong>تنبيه: نسخة تجريبية</strong><span>بيانات هذه القرية أولية، قيد المراجعة، ولم تُعتمد نهائياً. لا تُعد مرجعاً رسمياً.</span><a href="form.html">صحّح أو أضف معلومة ↗</a></div>
-
-    <main class="vp-main" id="vpMain">
-      <h1 class="vp-fallback-title">قرى إدارية أبوراي</h1>
-      <p class="vp-missing" id="vpLoading">جارٍ تحميل بيانات القرية…</p>
+    <main class="content-section">
+      <h1 style="font:800 clamp(32px,5vw,48px)/1.3 Cairo;color:var(--green);margin:0 0 10px">قرى إدارية أبوراي</h1>
+      <p id="legacyMsg" style="color:var(--muted);line-height:2">اختر قريتك من القائمة:</p>
+      <ul class="legacy-list">
+          <li><a href="village-abu-tama.html">ابوتامة</a></li>
+          <li><a href="village-abu-gaid.html">ابوقيد</a></li>
+          <li><a href="village-abu-mulaisi.html">ابومليسي</a></li>
+          <li><a href="village-akhaidir.html">اخيضر</a></li>
+          <li><a href="village-al-bour.html">البور</a></li>
+          <li><a href="village-al-jaqoumi.html">الجقومي</a></li>
+          <li><a href="village-al-halfaya.html">الحلفاية</a></li>
+          <li><a href="village-al-hamraya.html">الحمراية</a></li>
+          <li><a href="village-umm-bajaka.html">ام بجكة</a></li>
+          <li><a href="village-umm-harira.html">ام حريرة</a></li>
+          <li><a href="village-umm-dudley.html">ام دودلي</a></li>
+          <li><a href="village-umm-rumaila.html">ام رميلة</a></li>
+          <li><a href="village-umm-uwaisha.html">ام عويشة</a></li>
+          <li><a href="village-abu-musiqi.html">ابوموسيقي</a></li>
+          <li><a href="village-balila.html">بليلة</a></li>
+          <li><a href="village-jabara.html">جبارة</a></li>
+          <li><a href="village-jarraba.html">جرابة</a></li>
+          <li><a href="village-jammaa.html">جماع</a></li>
+          <li><a href="village-hillat-fadl.html">حلة فضل</a></li>
+          <li><a href="village-humair-al-wali.html">حمير الوالي</a></li>
+          <li><a href="village-khashum.html">خشوم</a></li>
+          <li><a href="village-serambe.html">سرنمبي</a></li>
+          <li><a href="village-sabi.html">صبي</a></li>
+          <li><a href="village-atroun.html">عطرون</a></li>
+          <li><a href="village-ukkaz-al-mudir.html">عكاز المدير</a></li>
+          <li><a href="village-iyal-naim.html">عيال نعيم</a></li>
+          <li><a href="village-falando.html">فلندو</a></li>
+          <li><a href="village-qassari.html">قصاري</a></li>
+          <li><a href="village-karja.html">كرجة</a></li>
+          <li><a href="village-kokada.html">كوكدة</a></li>
+          <li><a href="village-murabaat.html">مربعات</a></li>
+          <li><a href="village-wad-joudat.html">ود جودات</a></li>
+          <li><a href="village-wad-fadl.html">ود فضل</a></li>
+          <li><a href="village-wad-liyouna.html">ود ليونة</a></li>
+          <li><a href="village-abu-ray-town.html">أبوراي</a> <small>مركز الإدارية</small></li>
+      </ul>
     </main>
-
-    <footer><span>أبوراي .. تجمعنا</span><span>شباب إدارية أبوراي · غرب كردفان، السودان</span><span class="visitor-stat">عدد الزوار: <strong data-visitor-count aria-live="polite">…</strong></span></footer>
   </div>
-
-  <div id="lb" hidden role="dialog" aria-label="عرض الصورة">
-    <button type="button" id="lbClose" aria-label="إغلاق">✕</button>
-    <button type="button" id="lbPrev" aria-label="الصورة السابقة">›</button>
-    <button type="button" id="lbNext" aria-label="الصورة التالية">‹</button>
-    <img id="lbImg" alt="" />
-    <p id="lbCap"></p>
-  </div>
-
-  <script src="vdata.js"></script>
   <script>
-    /* صفحة القرية: تقرأ ?v=اسم-القرية من data/villages.json وتعرض بياناتها.
-       المصدر الوحيد للبيانات هو الملف نفسه. تنبيه: fetch لا يعمل من file:// مباشرة. */
-    const norm = value => String(value ?? "")
-      .replace(/[ً-ٰٟـ]/g, "")
-      .replace(/[أإآ]/g, "ا")
-      .replace(/ى/g, "ي")
-      .replace(/ة/g, "ه")
-      .replace(/\s+/g, "")
-      .toLowerCase();
-
-    /* خريطة الصور لكل قرية. تُضاف قرى جديدة هنا كلما توفّرت صورها.
-       كل صورة: { src, cap }. القرى بلا صور تعرض أماكن "بانتظار الصور". */
-    const PHOTOS = {
-      "مربعات": [
-        { src: "images/marabaat-1-mosque.webp", cap: "مسجد مربعات" },
-        { src: "images/marabaat-2-rainy-season.webp", cap: "موسم الخريف في مربعات" }
-      ]
-    };
-    const PLACEHOLDERS = ["الدونكي", "السوق", "المدرسة", "الطريق"];
-
-    const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
-    const param = new URLSearchParams(location.search).get("v") || "";
-
-    const statusOf = text => {
-      const t = String(text || "");
-      if (!t || /^غير (معروف|مذكور)/.test(t)) return { k: "mid", l: "غير مذكور" };
-      if (/لا يوجد|غير متوفر|لا توجد|انعدام|متوقف/.test(t)) return { k: "no", l: "غير متوفر" };
-      if (/تحتاج|شحيح|جزئي|سيئ|تقدير|متقطع/.test(t)) return { k: "mid", l: "يحتاج متابعة" };
-      return { k: "ok", l: "متوفر" };
-    };
-
-    const reliabilityClass = text => {
-      const t = String(text || "");
-      if (/عالية/.test(t)) return "ok";
-      if (/ضعيفة/.test(t)) return "no";
-      return "mid";
-    };
-
-    fetch("data/villages.json", { cache: "no-cache" })
-      .then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
-      .then(db => {
-        const main = document.getElementById("vpMain");
-        main.textContent = "";
-
-        const villages = (db.villages || []).filter(v => v && v.name);
-        const centers = (db.centers || []).filter(c => c && c.name);
-        const all = [...villages, ...centers];
-        const target = norm(param);
-        const entry = target ? all.find(v => norm(v.name) === target) : null;
-
-        if (!entry) {
-          const box = el("div", "vp-missing");
-          box.append(el("p", null, param ? `لم نجد قرية باسم «${param}».` : "لم يُحدَّد اسم القرية."));
-          const back = el("a", null, "العودة إلى دليل القرى ←"); back.href = "index.html#villages";
-          box.append(back);
-          main.append(box);
-          return;
-        }
-
-        const name = entry.name;
-        const guide = entry.guide || null;
-        const record = entry.record || null;
-        document.title = `${name} | شباب إدارية أبوراي`;
-
-        /* مسار التنقل */
-        const crumbs = el("nav", "crumbs"); crumbs.setAttribute("aria-label", "مسار التنقل");
-        const c1 = el("a", null, "الرئيسية"); c1.href = "index.html";
-        const c2 = el("a", null, "القرى"); c2.href = "index.html#villages";
-        crumbs.append(c1, document.createTextNode(" › "), c2, document.createTextNode(" › "), el("b", null, name));
-        main.append(crumbs);
-
-        /* رأس القرية */
-        const head = el("div", "vp-head");
-        const left = el("div");
-        left.append(el("p", "section-kicker", "غرب كردفان · إدارية أبوراي"), el("h1", null, name));
-        head.append(left);
-        if (record?.reliability) {
-          head.append(el("span", "badge " + reliabilityClass(record.reliability), "موثوقية: " + record.reliability));
-        }
-        main.append(head);
-
-        /* شريط الحقائق */
-        /* إن غاب عدد السكان من الدليل (مثلاً استُبعد رقمه) وبقي عدد الأسر، نعرض السكان من السجل أو «غير مذكور» حتى لا يُقرأ رقم الأسر على أنه سكان */
-        const popOf = guide?.population || (record?.population && !/^غير/.test(record.population) ? record.population : "غير مذكور");
-        const pop = (guide && (guide.population || guide.families))
-          ? [popOf, guide.families].filter(Boolean).join(" — ")
-          : (record?.population || "غير مذكور");
-        const numType = record?.numbersType ? ` (${record.numbersType})` : "";
-        const facts = el("div", "vp-facts");
-        [
-          ["السكان" + numType, pop],
-          ["يوم السوق", (record?.market || guide?.market || "غير مذكور")],
-          ["الشيخ / المسؤول", (guide?.sheikh || record?.sheikh || "غير مذكور")],
-          ["آخر تحديث", (record?.updated || "—")]
-        ].forEach(([l, v]) => { const d = el("div"); d.append(el("span", null, l), el("b", null, v)); facts.append(d); });
-        main.append(facts);
-
-        /* معرض الصور */
-        const photos = PHOTOS[name] || [];
-        const galSec = el("section", "vp-sec");
-        const galHead = el("h2"); galHead.append(document.createTextNode("معرض "), el("span", null, "القرية."));
-        galSec.append(galHead);
-        const gal = el("div", "gal");
-        photos.forEach((p, i) => {
-          const btn = el("button", "g-item"); btn.type = "button"; btn.setAttribute("aria-label", "تكبير: " + p.cap);
-          const img = document.createElement("img"); img.src = p.src; img.alt = p.cap; img.loading = "lazy";
-          const cap = el("figcaption", null, p.cap);
-          btn.append(img, cap);
-          btn.addEventListener("click", () => openLightbox(i));
-          gal.append(btn);
-        });
-        const need = Math.max(0, 4 - photos.length);
-        for (let i = 0; i < need; i++) {
-          const ph = el("div", "g-ph", "بانتظار الصورة");
-          ph.append(el("span", null, PLACEHOLDERS[i] || "صورة"));
-          gal.append(ph);
-        }
-        galSec.append(gal);
-        const note = photos.length
-          ? `${photos.length} صور حتى الآن، وبقية الأماكن بانتظار صور أهل القرية. اضغط على أي صورة لتكبيرها.`
-          : "لا توجد صور بعد. أرسل صور قريتك عبر واتساب أو الاستمارة لتُضاف هنا بعد المراجعة.";
-        galSec.append(el("p", "gal-note", note));
-        main.append(galSec);
-
-        /* الخدمات والمرافق: السطر الأول هو السجل المختصر (record)، وتحته تفاصيل الاستمارات (guide) إن وُجدت.
-           شارة الحالة تُحسب من السجل بمنطق vdata.js نفسه الذي تستخدمه لوحة المؤشرات. */
-        const asBadge = st => ({ k: st.k === "good" ? "ok" : st.k === "bad" ? "no" : "mid", l: st.label });
-        const svcSec = el("section", "vp-sec");
-        svcSec.append(el("h2", null, "الخدمات والمرافق"));
-        const grid = el("div", "svc-grid");
-        const popNarrative = (guide && (guide.population || guide.families))
-          ? [guide.population, guide.families].filter(Boolean).join(" — ") : "";
-        const famLine = (record?.families && !/^غير/.test(record.families) && !(guide && guide.families)) ? "عدد الأسر: " + record.families : "";
-        [
-          { title: "المياه والطرق", rec: record?.water, gd: guide?.water, kind: "water" },
-          { title: "التعليم", rec: record?.education, gd: guide?.education, kind: "education" },
-          { title: "الصحة", rec: record?.health, gd: guide?.health, kind: "health" },
-          { title: "الشرطة والأمن", rec: record?.police, gd: "", kind: "" },
-          { title: "السوق", rec: record?.market, gd: guide?.market, kind: "market" },
-          { title: "السكان", rec: record?.population, gd: [popNarrative, famLine].filter(Boolean).join(" — "), kind: "population" }
-        ].forEach(({ title, rec, gd, kind }) => {
-          let st;
-          if (kind === "population") st = { k: reliabilityClass(record?.reliability), l: record?.numbersType || "تقديري" };
-          else if (kind && rec) st = asBadge(AbuRay.classify[kind](rec));
-          else if (kind === "market" && gd) st = asBadge(AbuRay.classify.market(gd));
-          else st = statusOf(rec || gd);
-          const card = el("div", "svc");
-          const top = el("div", "svc-top");
-          top.append(el("h3", null, title), el("span", "badge " + st.k, st.l));
-          card.append(top);
-          if (rec) card.append(el("p", "rec", rec));
-          if (gd) card.append(el("p", "gd", gd));
-          if (!rec && !gd) card.append(el("p", null, "لم ترد معلومات كافية في الاستمارات"));
-          grid.append(card);
-        });
-        svcSec.append(grid);
-        main.append(svcSec);
-
-        /* احتياجات القرية كما ذكرها من عبّأوا الاستمارات: للقرى المسجلة فقط (لها دليل أو سجل) */
-        if (guide || record) {
-          const needs = AbuRay.needsOf(entry);
-          const needSec = el("section", "vp-sec");
-          needSec.append(el("h2", null, "احتياجات القرية"));
-          if (needs) {
-            const needGrid = el("div", "svc-grid");
-            AbuRay.NEED_DOMAINS.forEach(d => {
-              if (!needs[d.id]) return;
-              const card = el("div", "svc");
-              const top = el("div", "svc-top"); top.append(el("h3", null, d.name));
-              card.append(top, el("p", null, needs[d.id].text));
-              needGrid.append(card);
-            });
-            needSec.append(needGrid);
-            if (needs.other) needSec.append(el("p", "gal-note", needs.other));
-            needSec.append(el("p", "gal-note", "كما ذكرها من عبّأوا الاستمارات، وهي غير معتمدة رسمياً."));
-            const giveP = el("p", "gal-note"); const giveA = el("a", "text-link", "لسدّ احتياجات القرى: التبرعات والمبادرات ←"); giveA.href = "donations.html#needs";
-            giveP.append(giveA); needSec.append(giveP);
-          } else {
-            needSec.append(el("p", "gal-note", "لم تذكر الاستمارات احتياجات محددة لهذه القرية بعد."));
-          }
-          main.append(needSec);
-        }
-
-        /* كيف نقرأ البيانات + دعوة المساهمة */
-        const two = el("div", "vp-two");
-        const noteBox = el("div", "vp-note");
-        noteBox.append(el("h2", null, "كيف نقرأ هذه البيانات"));
-        const explain = [
-          record?.reviewStatus ? ("حالة المراجعة: " + record.reviewStatus + ".") : "",
-          guide?.review ? guide.review.replace(/[.؟!]+$/, "") + "." : "",
-          record?.reviewNotes ? ("ملاحظة السجل: " + record.reviewNotes.replace(/[.؟!]+$/, "") + ".") : "",
-          record ? "السطر الأول في كل بطاقة أعلاه من السجل المختصر، وتحته تفاصيل الاستمارات." : "",
-          "الأرقام المتعارضة محفوظة كما وردت، ولا يُعد أي رقم مرجعاً رسمياً قبل اعتماده."
-        ].filter(Boolean).join(" ");
-        noteBox.append(el("p", null, explain));
-        const dashLink = el("a", "text-link", "قارن مع بقية القرى في لوحة المؤشرات ←"); dashLink.href = "dashboard.html#table";
-        const dashP = el("p"); dashP.style.marginTop = "12px"; dashP.append(dashLink); noteBox.append(dashP);
-        const cta = el("div", "vp-cta");
-        cta.append(el("h2", null, `من أهل ${name}؟`), el("p", null, "صحّح معلومة أو أضف صورة، فمعلومتك تبني ذاكرة القرية."));
-        const row = el("div", "row");
-        const a1 = el("a", "gold", "صحّح معلومة ↗"); a1.href = "form.html";
-        const a2 = el("a", "line", "أرسل صورة عبر واتساب ↗"); a2.href = "https://wa.me/249912469556"; a2.target = "_blank"; a2.rel = "noopener";
-        row.append(a1, a2); cta.append(row);
-        two.append(noteBox, cta);
-        main.append(two);
-
-        /* التنقل بين القرى (ضمن القائمة فقط، لا المراكز) */
-        const idx = villages.findIndex(v => norm(v.name) === target);
-        if (idx !== -1) {
-          const nav = el("div", "vp-nav");
-          const prev = villages[idx - 1], next = villages[idx + 1];
-          if (prev) { const a = el("a", null, "→ " + prev.name); a.href = "village.html?v=" + encodeURIComponent(prev.name); nav.append(a); }
-          else nav.append(el("span", null, "→ أول القائمة"));
-          if (next) { const a = el("a", null, next.name + " ←"); a.href = "village.html?v=" + encodeURIComponent(next.name); nav.append(a); }
-          else nav.append(el("span", null, "آخر القائمة ←"));
-          main.append(nav);
-        }
-
-        /* صندوق التكبير */
-        const lb = document.getElementById("lb");
-        const lbImg = document.getElementById("lbImg");
-        const lbCap = document.getElementById("lbCap");
-        let cur = 0;
-        function show(i) { cur = (i + photos.length) % photos.length; lbImg.src = photos[cur].src; lbImg.alt = photos[cur].cap; lbCap.textContent = photos[cur].cap; }
-        function openLightbox(i) { if (!photos.length) return; show(i); lb.hidden = false; document.body.style.overflow = "hidden"; }
-        function closeLightbox() { lb.hidden = true; document.body.style.overflow = ""; }
-        document.getElementById("lbClose").addEventListener("click", closeLightbox);
-        document.getElementById("lbPrev").addEventListener("click", () => show(cur - 1));
-        document.getElementById("lbNext").addEventListener("click", () => show(cur + 1));
-        lb.addEventListener("click", e => { if (e.target === lb) closeLightbox(); });
-        addEventListener("keydown", e => {
-          if (lb.hidden) return;
-          if (e.key === "Escape") closeLightbox();
-          if (e.key === "ArrowLeft") show(cur + 1);
-          if (e.key === "ArrowRight") show(cur - 1);
-        });
-      })
-      .catch(error => {
-        console.error("تعذّر تحميل بيانات القرية", error);
-        const main = document.getElementById("vpMain");
-        main.textContent = "";
-        const box = el("div", "vp-missing");
-        box.append(el("p", null, "تعذّر تحميل بيانات القرية. أعد المحاولة لاحقاً."));
-        const back = el("a", null, "العودة إلى الدليل ←"); back.href = "index.html#villages";
-        box.append(back);
-        main.append(box);
-      });
+    (function () {
+      var v = document.documentElement.getAttribute("data-unknown-village");
+      if (v) document.getElementById("legacyMsg").textContent = "لم نجد قرية باسم «" + v + "».";
+    })();
   </script>
-  <script src="visitor-counter.js" defer></script>
-<script src="abu-ray-figures.js?v=20261216-1"></script>
-<script src="abu-ray-assistant-content.js?v=20261216-1"></script>
-<script src="abu-ray-assistant.js?v=20261216-1" defer></script>
 </body>
 </html>
