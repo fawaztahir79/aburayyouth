@@ -1,0 +1,85 @@
+// فحوص صفحات القرى المولّدة. قراءة فقط. node scripts/test-villages.mjs
+import { readFileSync, readdirSync, existsSync } from "node:fs";
+import { fileURLToPath } from "node:url";
+import { dirname, join } from "node:path";
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
+const SITE = "https://abu-ray.com";
+const db = JSON.parse(readFileSync(join(ROOT, "data/villages.json"), "utf8"));
+const all = [...db.villages, ...db.centers];
+const fails = [];
+const fail = (f, m) => fails.push(`${f}: ${m}`);
+const decode = s => s.replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+const norm = s => decode(s).replace(/\s+/g, " ").trim();
+
+// الحقول الداخلية التي يجب ألا تظهر أبداً
+const PRIVATE = [];
+all.forEach(v => {
+  ["fieldNotes", "reviewNotes", "reviewStatus"].forEach(k => { const t = v.record?.[k]; if (t && String(t).trim().length > 8) PRIVATE.push([k, String(t).trim()]); });
+  const t = v.guide?.review; if (t && t.trim().length > 8) PRIVATE.push(["guide.review", t.trim()]);
+});
+const SITE_PHONE = "249912469556";
+
+const files = readdirSync(ROOT).filter(f => /^village-.+\.html$/.test(f));
+if (files.length !== all.length) fail("*", `عدد الصفحات ${files.length} لا يساوي عدد السجلات ${all.length}`);
+const titles = new Map(), descs = new Map();
+const sitemap = readFileSync(join(ROOT, "sitemap.xml"), "utf8");
+const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
+
+for (const v of all) {
+  const f = `village-${v.slug}.html`;
+  if (!existsSync(join(ROOT, f))) { fail(f, "غير موجودة"); continue; }
+  const s = readFileSync(join(ROOT, f), "utf8");
+  const one = (re, what) => { const m = [...s.matchAll(re)]; if (m.length !== 1) fail(f, `${what}: ${m.length} بدل 1`); return m[0]?.[1]; };
+  const title = one(/<title>([^<]*)<\/title>/g, "title");
+  const desc = one(/<meta name="description" content="([^"]*)"/g, "description");
+  const canon = one(/<link rel="canonical" href="([^"]*)"/g, "canonical");
+  const ogurl = one(/<meta property="og:url" content="([^"]*)"/g, "og:url");
+  const ogimg = one(/<meta property="og:image" content="([^"]*)"/g, "og:image");
+  const url = `${SITE}/${f}`;
+  if (canon !== url) fail(f, `canonical ${canon}`);
+  if (ogurl !== url) fail(f, `og:url ${ogurl}`);
+  if (!/^https:\/\/abu-ray\.com\/\S+\.(jpg|jpeg|png|webp)$/.test(ogimg || "")) fail(f, `og:image ليس رابطاً مطلقاً: ${ogimg}`);
+  else if (!existsSync(join(ROOT, ogimg.replace(SITE + "/", "")))) fail(f, `صورة og غير موجودة ${ogimg}`);
+  if (!desc || desc.length < 50 || desc.length > 300) fail(f, `طول الوصف ${desc?.length}`);
+  if (titles.has(title)) fail(f, `عنوان مكرر مع ${titles.get(title)}`); titles.set(title, f);
+  if (descs.has(desc)) fail(f, `وصف مكرر مع ${descs.get(desc)}`); descs.set(desc, f);
+  // البيانات المنظمة
+  const ld = one(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g, "JSON-LD");
+  try { const j = JSON.parse(ld); const types = j["@graph"].map(x => x["@type"]); ["WebPage", "Place", "BreadcrumbList"].forEach(t => { if (!types.includes(t)) fail(f, `JSON-LD بلا ${t}`); }); }
+  catch (e) { fail(f, "JSON-LD غير صالح"); }
+  // فهرسة
+  const g = v.guide || {}, r = v.record || {};
+  const svc = ["water", "education", "health", "market"].filter(k => g[k] || r[k]).length;
+  const documented = svc >= 2, noindex = /<meta name="robots" content="noindex"/.test(s);
+  if (documented === noindex) fail(f, documented ? "موثقة لكنها noindex" : "غير موثقة لكنها قابلة للفهرسة");
+  if (documented !== locs.includes(url)) fail(f, documented ? "غائبة عن خريطة الموقع" : "موجودة في خريطة الموقع وهي noindex");
+  // محتوى بلا جافاسكربت
+  const body = s.split("<body>")[1].replace(/<script[\s\S]*?<\/script>/g, "").replace(/<style[\s\S]*?<\/style>/g, "");
+  const text = norm(body.replace(/<[^>]+>/g, " "));
+  const h1 = one(/<h1>([^<]*)<\/h1>/g, "h1"); if (decode(h1 || "") !== v.name) fail(f, `h1 ${h1}`);
+  if (documented) {
+    const expect = [g.history, r.water || g.water, r.education || g.education, r.health || g.health].filter(Boolean);
+    expect.forEach(t => { if (!text.includes(norm(String(t)))) fail(f, `نص غير موجود في HTML: ${String(t).slice(0, 40)}`); });
+    ["water", "education", "health"].forEach(k => { const t = v.needs?.[k]?.text; if (t && !text.includes(norm(t))) fail(f, `احتياج غير موجود: ${k}`); });
+  } else if (!text.includes("لا توجد بيانات موثقة بعد") || !/href="form\.html"/.test(body)) fail(f, "صفحة بلا بيانات بلا النص الصريح أو رابط الاستمارة");
+  // خصوصية
+  PRIVATE.forEach(([k, t]) => { if (s.includes(t) || text.includes(norm(t))) fail(f, `حقل داخلي منشور: ${k}`); });
+  if (/fieldNotes|reviewNotes|reviewStatus/.test(s)) fail(f, "اسم حقل داخلي في الصفحة");
+  ((text + " " + [...s.matchAll(/content="([^"]*)"/g)].map(m => m[1]).join(" ")).match(/\+?\d[\d\s-]{8,}\d/g) || []).filter(n => n.replace(/\D/g, "") !== SITE_PHONE && !/^\d{4}-\d{2}-\d{2}/.test(n)).forEach(n => fail(f, `رقم يشبه الهاتف: ${n}`));
+  if (/[\w.+-]+@[\w-]+\.[\w.]+/.test(body)) fail(f, "بريد إلكتروني في الصفحة");
+  if (/\bundefined\b|\bnull\b|\{\{/.test(s)) fail(f, "نص undefined/null/قالب");
+  // الروابط الداخلية
+  for (const m of s.matchAll(/(?:href|src)="([^"]+)"/g)) {
+    const u = m[1];
+    if (/^(https?:|mailto:|tel:|#)/.test(u)) continue;
+    const p = u.split(/[?#]/)[0];
+    if (p && !existsSync(join(ROOT, p))) fail(f, `رابط مكسور: ${u}`);
+  }
+}
+// خريطة الموقع
+if (!/^<\?xml[\s\S]*<urlset[\s\S]*<\/urlset>\s*$/.test(sitemap)) fail("sitemap.xml", "بنية غير صالحة");
+if (new Set(locs).size !== locs.length) fail("sitemap.xml", "روابط مكررة");
+locs.forEach(u => { const p = u.replace(SITE + "/", "") || "index.html"; if (!existsSync(join(ROOT, p))) fail("sitemap.xml", `رابط لملف غير موجود: ${u}`); });
+
+if (fails.length) { console.error(fails.join("\n")); console.error(`\n${fails.length} خطأ`); process.exit(1); }
+console.log(`نجحت كل الفحوص: ${files.length} صفحة، ${locs.length} رابطاً في خريطة الموقع.`);

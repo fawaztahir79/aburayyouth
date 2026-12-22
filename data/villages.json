@@ -7,6 +7,7 @@
   "villages": [
     {
       "name": "ابوتامة",
+      "slug": "abu-tama",
       "guide": {
         "sheikh": "ورد اسمان في الاستمارات: أبو دكة، وسالم محمد علي أبودكة/محمدين",
         "population": "3,000 نسمة (رقم محدد للنسخة التجريبية بناءً على توجيه إدارة السجل؛ غير معتمد نهائياً)",
@@ -95,11 +96,13 @@
     },
     {
       "name": "ابوقيد",
+      "slug": "abu-gaid",
       "guide": null,
       "record": null
     },
     {
       "name": "ابومليسي",
+      "slug": "abu-mulaisi",
       "guide": {
         "water": "ذُكرت الدونكي ومياه الشرب المتوفرة دائماً",
         "education": "مدرسة حكومية بالمرحلة الابتدائية؛ حالة المباني وُصفت بأنها سيئة، مع إفادة بالحاجة إلى الصيانة ووجود مدرسة متوقفة",
@@ -151,16 +154,19 @@
     },
     {
       "name": "اخيضر",
+      "slug": "akhaidir",
       "guide": null,
       "record": null
     },
     {
       "name": "البور",
+      "slug": "al-bour",
       "guide": null,
       "record": null
     },
     {
       "name": "الجقومي",
+      "slug": "al-jaqoumi",
       "guide": {
         "review": "استمارة واحدة؛ لم يُذكر عدد السكان ولا اسم الشيخ، ويلزم استكمال البيانات",
         "water": "الدونكي مصدر المياه (عددها 1 وهي عاملة)؛ مياه الشرب متوفرة دائماً",
@@ -215,26 +221,31 @@
     },
     {
       "name": "الحلفاية",
+      "slug": "al-halfaya",
       "guide": null,
       "record": null
     },
     {
       "name": "الحمراية",
+      "slug": "al-hamraya",
       "guide": null,
       "record": null
     },
     {
       "name": "ام بجكة",
+      "slug": "umm-bajaka",
       "guide": null,
       "record": null
     },
     {
       "name": "ام حريرة",
+      "slug": "umm-harira",
       "guide": null,
       "record": null
     },
     {
       "name": "ام دودلي",
+      "slug": "umm-dudley",
       "guide": {
         "sheikh": "الهادي عبداللطيف محمد عيسى",
         "population": "نحو 1,500 نسمة (تقديري)",
@@ -322,6 +333,7 @@
     },
     {
       "name": "ام رميلة",
+      "slug": "umm-rumaila",
       "guide": {
         "sheikh": "حمد حماد الله جاد حمد",
         "population": "نحو 750 نسمة (تقديري)",
@@ -404,11 +416,13 @@
     },
     {
       "name": "ام عويشة",
+      "slug": "umm-uwaisha",
       "guide": null,
       "record": null
     },
     {
       "name": "ابوموسيقي",
+      "slug": "abu-musiqi",
       "guide": {
         "sheikh": "ادم الطاهر حمد",
         "population": "نحو 200 نسمة (تقديري)",
@@ -484,11 +498,13 @@
     },
     {
       "name": "بليلة",
+      "slug": "balila",
       "guide": null,
       "record": null
     },
     {
       "name": "جبارة",
+      "slug": "jabara",
       "guide": {
         "sheikh": "عليان صديق يوسف",
         "population": "نحو 2,000 نسمة (تقديري)",
@@ -577,6 +593,7 @@
     },
     {
       "name": "جرابة",
+      "slug": "jarraba",
       "guide": {
         "sheikh": "محمد سليمان بشارة (أبو حوه)",
         "population": "وردت تقديرات متباينة: نحو 5,000 و4,000 نسمة (تقديرية)",
@@ -649,16 +666,19 @@
     },
     {
       "name": "جماع",
+      "slug": "jammaa",
       "guide": null,
       "record": null
     },
     {
       "name": "حلة فضل",
+      "slug": "hillat-fadl",
       "guide": null,
       "record": null
     },
     {
       "name": "حمير الوالي",
+      "slug": "humair-al-wali",
       "guide": {
         "sheikh": "حامد محمد حامد سليمان",
         "population": "نحو 5,000 نسمة (تقديري)",
@@ -745,6 +765,7 @@
     },
     {
       "name": "خشوم",
+      "slug": "khashum",
       "guide": {
         "sheikh": "سليمان احمد محمد مستور / مستور حماد",
         "population": "نحو 3,000 نسمة (تقديري)",
@@ -839,6 +860,7 @@
     },
     {
       "name": "سرنمبي",
+      "slug": "serambe",
       "guide": {
         "sheikh": "أسامة سليمان",
         "population": "نحو 37 نسمة (تقديري)",
@@ -897,6 +919,7 @@
     },
     {
       "name": "صبي",
+      "slug": "sabi",
       "guide": {
         "sheikh": "حامد أحمد الطاهر",
         "water": "دونكي؛ مياه الشرب شحيحة، وذُكر وجود دونكي واحدة",
@@ -954,41 +977,49 @@
     },
     {
       "name": "عطرون",
+      "slug": "atroun",
       "guide": null,
       "record": null
     },
     {
       "name": "عكاز المدير",
+      "slug": "ukkaz-al-mudir",
       "guide": null,
       "record": null
     },
     {
       "name": "عيال نعيم",
+      "slug": "iyal-naim",
       "guide": null,
       "record": null
     },
     {
       "name": "فلندو",
+      "slug": "falando",
       "guide": null,
       "record": null
     },
     {
       "name": "قصاري",
+      "slug": "qassari",
       "guide": null,
       "record": null
     },
     {
       "name": "كرجة",
+      "slug": "karja",
       "guide": null,
       "record": null
     },
     {
       "name": "كوكدة",
+      "slug": "kokada",
       "guide": null,
       "record": null
     },
     {
       "name": "مربعات",
+      "slug": "murabaat",
       "guide": {
         "sheikh": "وردت أسماء متعددة للمسؤول: تور جاموس، فيصل محمد حامد كرجة، ومحمد حامد كرجة تورجاموس؛ يلزم تأكيد الاسم الحالي",
         "population": "5,000 نسمة (رقم محدد للنسخة التجريبية بناءً على توجيه إدارة السجل؛ غير معتمد نهائياً)",
@@ -1081,11 +1112,13 @@
     },
     {
       "name": "ود جودات",
+      "slug": "wad-joudat",
       "guide": null,
       "record": null
     },
     {
       "name": "ود فضل",
+      "slug": "wad-fadl",
       "guide": null,
       "record": {
         "sheikh": "فضل الله آدم",
@@ -1140,6 +1173,7 @@
     },
     {
       "name": "ود ليونة",
+      "slug": "wad-liyouna",
       "guide": {
         "sheikh": "حمد حامد مقدم أحمد",
         "population": "نحو 3,000 نسمة (تقديري)",
@@ -1232,6 +1266,7 @@
   "centers": [
     {
       "name": "أبوراي",
+      "slug": "abu-ray-town",
       "record": {
         "sheikh": "محمد علي أحمد جابك الله",
         "population": "5,000–9,000",

@@ -1,0 +1,7 @@
+{
+  "_note": "صور صفحات القرى. المفتاح هو اسم القرية كما في villages.json. src صورة WebP للعرض، وog صورة JPG للمشاركة. يقرأ هذا الملف scripts/build-villages.mjs.",
+  "مربعات": [
+    { "src": "images/marabaat-1-mosque.webp", "og": "images/marabaat-1-mosque.jpg", "cap": "مسجد مربعات", "width": 1200, "height": 670 },
+    { "src": "images/marabaat-2-rainy-season.webp", "og": "images/marabaat-2-rainy-season.jpg", "cap": "موسم الخريف في مربعات", "width": 960, "height": 540 }
+  ]
+}

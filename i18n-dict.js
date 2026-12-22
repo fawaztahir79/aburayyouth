@@ -1,6 +1,12 @@
 /* Arabic display text -> English. Used only in English mode (see i18n.js).
    EXACT: whole-text matches. PATTERNS: [regex source, English template]. Generated from /tmp/dict; edit there. */
 window.ABURAY_DICT = {
+ "لا توجد بيانات موثقة بعد": "No documented data yet",
+ "هذه القرية من قرى إدارية أبوراي الـ34 بمحلية غبيش في ولاية غرب كردفان. لم تصل بعدُ بيانات موثقة عن خدماتها وسكانها، ولذلك لا نعرض عنها أي أرقام أو أوصاف.": "This village is one of the 34 villages of the Abu-Ray Administrative Unit in Ghubaish locality, West Kordofan State. No documented data on its services and population has arrived yet, so we show no figures or descriptions for it.",
+ "ساعد في توثيق القرية": "Help document the village",
+ "إن كنت من أهل القرية أو تعرف عنها، عبّئ استمارة التوثيق. تُراجع المعلومات قبل نشرها هنا.": "If you are from the village or know it, fill in the documentation form. Information is reviewed before it is published here.",
+ "مركز إدارية أبوراي": "Centre of the Abu-Ray Administrative Unit",
+ "2 صور حتى الآن، وبقية الأماكن بانتظار صور أهل القرية. اضغط على أي صورة لتكبيرها.": "2 photos so far; the other spots await photos from the village's people. Tap any photo to enlarge it.",
  "إدارية أبوراي، غرب كردفان": "Abu-Ray Administrative Unit, West Kordofan",
  "دليل القرى الـ34 ومبادرات أهلها": "A guide to its 34 villages and its people's initiatives",
  "موقع شباب إدارية أبوراي (أبو راي) بمحلية غبيش، ولاية غرب كردفان، السودان: دليل 34 قرية وخدماتها وأسواقها، ومبادرة الطاقة الشمسية لمحطة مياه أبوراي.": "Website of the Abu-Ray (Abu Rai) Administrative Unit Youth in Ghubaish locality, West Kordofan State, Sudan: a guide to 34 villages, their services and markets, and the solar power initiative for the Abu-Ray water station.",
@@ -490,6 +496,14 @@ window.ABURAY_DICT = {
  "محاسن الشيخ ومآثره، رحمه الله. توثيق: صلاح دامبا.": "The virtues and deeds of the Sheikh, may God have mercy on him. Documented by Salah Damba."
 };
 window.ABURAY_PATTERNS = [
+ [
+  "^قرية (.+)، إدارية أبوراي، غرب كردفان$",
+  "{T1} village, Abu-Ray Administrative Unit, West Kordofan"
+ ],
+ [
+  "^(.+)، مركز إدارية أبوراي بغرب كردفان$",
+  "{T1}, centre of the Abu-Ray Administrative Unit, West Kordofan"
+ ],
  [
   "^(.+) ←$",
   "{T1} ←"
