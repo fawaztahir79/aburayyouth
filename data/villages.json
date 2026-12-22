@@ -788,11 +788,11 @@
         "families_en": "About 750 families (estimate); the number of males is 100 and females is 1,900, which does not match the population figure",
         "review_en": "Estimates from one form; some of its figures are inconsistent and need confirmation",
         "water_en": "The donki is the water source (two, both working); drinking water is available seasonally",
-        "education_en": "Khashoum government primary school. The buildings need maintenance, and a school that has stopped operating was reported",
+        "education_en": "Khashum government primary school. The buildings need maintenance, and a school that has stopped operating was reported",
         "health_en": "No midwife, health facility, pharmacy, or ambulance was mentioned",
-        "market_en": "Khashoum weekly market on Sunday; main goods: gum arabic, fava beans, bread, and other agricultural and livestock products. There are permanent shops and places to sell agricultural and livestock products, and the commercial activity was described as very large",
+        "market_en": "Khashum weekly market on Sunday; main goods: gum arabic, fava beans, bread, and other agricultural and livestock products. There are permanent shops and places to sell agricultural and livestock products, and the commercial activity was described as very large",
         "note_en": "Form dated 20 October 2026; preliminary data under review, not finally approved",
-        "history_en": "A village in the Abu-Ray administrative unit, about 95 kilometres from Ghubaish, reached by an unpaved road. The route to it was described as: Ghubaish, Demtagal Al-Tayeb, Humair Al-Wali, Khashoum.",
+        "history_en": "A village in the Abu-Ray administrative unit, about 95 kilometres from Ghubaish, reached by an unpaved road. The route to it was described as: Ghubaish, Demtagal Al-Tayeb, Humair Al-Wali, Khashum.",
         "services_en": [
           "Donki (2, both working)",
           "Primary school",
@@ -856,7 +856,7 @@
           "text_en": "Integrated health center, laboratory, and pharmacy"
         }
       },
-      "name_en": "Khashoum"
+      "name_en": "Khashum"
     },
     {
       "name": "سرنمبي",
@@ -915,7 +915,7 @@
         "reliability_en": "High for a single record",
         "reviewNotes_en": "Only one record available"
       },
-      "name_en": "Sarnambi"
+      "name_en": "Serambe"
     },
     {
       "name": "صبي",
@@ -1002,6 +1002,7 @@
     {
       "name": "قصاري",
       "slug": "qassari",
+      "name_en": "Qassari",
       "guide": null,
       "record": null
     },
