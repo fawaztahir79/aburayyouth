@@ -995,6 +995,11 @@
             "donor": "لروح الزبير عبود م حامد",
             "amount": 100000000,
             "label": "100 مليون"
+          },
+          {
+            "donor": "عبدالرؤوف عبدالله تارس",
+            "amount": 50000000,
+            "label": "50 مليون"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
