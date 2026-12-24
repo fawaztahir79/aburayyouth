@@ -1005,6 +1005,11 @@
             "donor": "عبدالمجيد محمد آدم (بوتيك الاسطورة)",
             "amount": 20000000,
             "label": "20 مليون"
+          },
+          {
+            "donor": "د الشامي الأمين",
+            "amount": 5000000000,
+            "label": "5 مليار"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
