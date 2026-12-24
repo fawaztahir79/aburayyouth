@@ -1015,6 +1015,11 @@
             "donor": "ناصر مركز النيل",
             "amount": 50000000,
             "label": "50 مليون"
+          },
+          {
+            "donor": "عبدالفتاح حامد حمد",
+            "amount": 500000000,
+            "label": "500 مليون"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
