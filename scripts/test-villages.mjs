@@ -125,10 +125,27 @@ all.forEach(v => { if (!home.includes(`href="village-${v.slug}.html"`) && !v.isC
   if (m.to || m.unknown) fail("village.html", "الرابط بلا اسم لم يعرض القائمة");
   if (!/لم نجد قرية باسم/.test(legacy) || !/class="legacy-list"/.test(legacy)) fail("village.html", "رسالة أو قائمة الاسم المجهول غير موجودة");
 }
+// لا رابط village- فارغ: كل رابط داخلي لصفحة قرية في كل صفحات الموقع يحمل slug معروفاً ويشير إلى ملف موجود،
+// ولا يحتوي أي ملف على عنوان مطلق ينتهي بـ village- دون slug، ولا يحتوي سكربت التحويل على "village-" نصاً
+const SLUG_SET = new Set(all.map(v => v.slug));
+const htmlFiles = [...readdirSync(ROOT).filter(f => f.endsWith(".html")), ...readdirSync(join(ROOT, "en")).filter(f => f.endsWith(".html")).map(f => "en/" + f)];
+let villageLinks = 0;
+for (const f of htmlFiles) {
+  const html = readFileSync(join(ROOT, f), "utf8");
+  for (const m of html.matchAll(/href="((?:\.\.\/)?village-[^"?#]*)/g)) {
+    villageLinks++;
+    const slug = m[1].replace(/^(\.\.\/)?village-/, "").replace(/\.html$/, "");
+    if (!slug || !m[1].endsWith(".html") || !SLUG_SET.has(slug)) fail(f, `رابط قرية غير صالح: ${m[1]}`);
+  }
+}
+for (const f of [...htmlFiles, ...readdirSync(ROOT).filter(f => f.endsWith(".js"))]) {
+  if (/abu-ray\.com\/village-(?![a-z0-9])/.test(readFileSync(join(ROOT, f), "utf8"))) fail(f, "عنوان مطلق ينتهي بـ village- دون slug");
+}
+if (/["'`]village-["'`]/.test(readFileSync(join(ROOT, "village.html"), "utf8"))) fail("village.html", "نص village- مكشوف في سكربت التحويل");
 // خريطة الموقع
 if (!/^<\?xml[\s\S]*<urlset[\s\S]*<\/urlset>\s*$/.test(sitemap)) fail("sitemap.xml", "بنية غير صالحة");
 if (new Set(locs).size !== locs.length) fail("sitemap.xml", "روابط مكررة");
 locs.forEach(u => { const p = u.replace(SITE + "/", "") || "index.html"; if (!existsSync(join(ROOT, p))) fail("sitemap.xml", `رابط لملف غير موجود: ${u}`); });
 
 if (fails.length) { console.error(fails.join("\n")); console.error(`\n${fails.length} خطأ`); process.exit(1); }
-console.log(`نجحت كل الفحوص: ${files.length} صفحة، ${locs.length} رابطاً في خريطة الموقع.`);
+console.log(`نجحت كل الفحوص: ${files.length} صفحة، ${locs.length} رابطاً في خريطة الموقع، ${villageLinks} رابط قرية داخلي في ${htmlFiles.length} ملفاً.`);
