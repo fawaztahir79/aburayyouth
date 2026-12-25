@@ -1138,6 +1138,12 @@
             "amount": 300000000,
             "label": "300 مليون",
             "donor_en": "In memory of Maulana Markah"
+          },
+          {
+            "donor": "فاعل خير",
+            "amount": 500000000,
+            "label": "500 مليون",
+            "donor_en": "A generous donor"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
