@@ -1126,6 +1126,18 @@
             "amount": 1000000000,
             "label": "1 مليار",
             "donor_en": "In memory of the father, Hamid Al-Hadi"
+          },
+          {
+            "donor": "لروح الفاتح احمد جادالله فاعوم",
+            "amount": 50000000,
+            "label": "50 مليون",
+            "donor_en": "In memory of Al-Fatih Ahmed Jadallah Faoum"
+          },
+          {
+            "donor": "لروح مولانا مركح",
+            "amount": 300000000,
+            "label": "300 مليون",
+            "donor_en": "In memory of Maulana Markah"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
