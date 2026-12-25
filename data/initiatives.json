@@ -1090,6 +1090,16 @@
             "amount": 120000000,
             "label": "120 مليون",
             "donor_en": "Ahmed Hassan Juma"
+          },
+          {
+            "donor": "لروح الوالد محمد احمد ابوصحين",
+            "amount": 200000000,
+            "label": "200 مليون"
+          },
+          {
+            "donor": "لروح الوالدة امنة ام كمون",
+            "amount": 100000000,
+            "label": "100 مليون"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
