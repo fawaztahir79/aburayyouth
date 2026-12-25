@@ -1120,6 +1120,12 @@
             "amount": 100000000,
             "label": "100 مليون",
             "donor_en": "A generous donor"
+          },
+          {
+            "donor": "لروح الوالد حامد الهادي",
+            "amount": 1000000000,
+            "label": "1 مليار",
+            "donor_en": "In memory of the father, Hamid Al-Hadi"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
