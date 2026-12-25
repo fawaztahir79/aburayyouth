@@ -1102,6 +1102,24 @@
             "amount": 100000000,
             "label": "100 مليون",
             "donor_en": "In memory of the mother, Amna Umm Kamoun"
+          },
+          {
+            "donor": "ناصر عطا ناصر",
+            "amount": 50000000,
+            "label": "50 مليون",
+            "donor_en": "Nasser Atta Nasser"
+          },
+          {
+            "donor": "لروح صديق أحمد الشاطر",
+            "amount": 100000000,
+            "label": "100 مليون",
+            "donor_en": "In memory of Siddig Ahmed Al-Shatir"
+          },
+          {
+            "donor": "فاعل خير",
+            "amount": 100000000,
+            "label": "100 مليون",
+            "donor_en": "A generous donor"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
