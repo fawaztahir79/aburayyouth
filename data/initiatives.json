@@ -1094,12 +1094,14 @@
           {
             "donor": "لروح الوالد محمد احمد ابوصحين",
             "amount": 200000000,
-            "label": "200 مليون"
+            "label": "200 مليون",
+            "donor_en": "In memory of the father, Mohamed Ahmed Abu Saheen"
           },
           {
             "donor": "لروح الوالدة امنة ام كمون",
             "amount": 100000000,
-            "label": "100 مليون"
+            "label": "100 مليون",
+            "donor_en": "In memory of the mother, Amna Umm Kamoun"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
