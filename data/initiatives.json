@@ -1045,6 +1045,11 @@
             "donor": "زملاء مهنة ل/ د سليمان آدم",
             "amount": 4000000000,
             "label": "4 مليار"
+          },
+          {
+            "donor": "احمد حسن جمعة",
+            "amount": 120000000,
+            "label": "120 مليون"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
