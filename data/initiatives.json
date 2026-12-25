@@ -1040,6 +1040,11 @@
             "donor": "حمدي محمد حبيب فضل",
             "amount": 200000000,
             "label": "200 مليون"
+          },
+          {
+            "donor": "زملاء مهنة ل/ د سليمان آدم",
+            "amount": 4000000000,
+            "label": "4 مليار"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
