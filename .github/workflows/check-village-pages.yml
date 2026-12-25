@@ -20,3 +20,5 @@ jobs:
         run: node scripts/build-villages.mjs --check
       - name: Page checks
         run: node scripts/test-villages.mjs
+      - name: Donor names in both languages
+        run: node scripts/check-donors.mjs
