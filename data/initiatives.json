@@ -1384,6 +1384,12 @@
             "amount": 50000000,
             "label": "50 مليون",
             "donor_en": "In memory of the late Al-Toum Hassan"
+          },
+          {
+            "donor": "ادم محمد احمد شرف الدين",
+            "amount": 500000000,
+            "label": "500 مليون",
+            "donor_en": "Adam Mohamed Ahmed Sharafeldin"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
