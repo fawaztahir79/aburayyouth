@@ -1210,6 +1210,12 @@
             "amount": 50000000,
             "label": "50 مليون",
             "donor_en": "In memory of the late Maha Nourhan"
+          },
+          {
+            "donor": "اولاد خليفة صالح عمر",
+            "amount": 500000000,
+            "label": "500 مليون",
+            "donor_en": "Sons of Khalifa Saleh Omar"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
