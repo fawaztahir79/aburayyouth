@@ -1234,6 +1234,12 @@
             "amount": 100000000,
             "label": "100 مليون",
             "donor_en": "A generous donor"
+          },
+          {
+            "donor": "احمد ضوالبيت لروح الوالدة",
+            "amount": 200000000,
+            "label": "200 مليون",
+            "donor_en": "Ahmed Daw Al-Bait, in memory of his mother"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
