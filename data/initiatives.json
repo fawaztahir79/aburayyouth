@@ -1144,6 +1144,12 @@
             "amount": 500000000,
             "label": "500 مليون",
             "donor_en": "A generous donor"
+          },
+          {
+            "donor": "صدام عوض حامد ميزان",
+            "amount": 50000000,
+            "label": "50 مليون",
+            "donor_en": "Saddam Awad Hamid Mizan"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
