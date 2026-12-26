@@ -1408,6 +1408,12 @@
             "amount": 100000000,
             "label": "100 مليون",
             "donor_en": "Mohamed Hammad Ali Umm Badda"
+          },
+          {
+            "donor": "هاجر ادم احمد هواري",
+            "amount": 500000000,
+            "label": "500 مليون",
+            "donor_en": "Hajar Adam Ahmed Hawari"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
