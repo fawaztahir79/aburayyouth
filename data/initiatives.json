@@ -1204,6 +1204,12 @@
             "amount": 2000000000,
             "label": "2 مليار",
             "donor_en": "Colleagues of Dr. Suleiman Adam, Ireland (2)"
+          },
+          {
+            "donor": "لروح المرحومة مها نورهن",
+            "amount": 50000000,
+            "label": "50 مليون",
+            "donor_en": "In memory of the late Maha Nourhan"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
