@@ -1246,6 +1246,18 @@
             "amount": 50000000,
             "label": "50 مليون",
             "donor_en": "Mohamed Ahmed Abdallah Al-Faki"
+          },
+          {
+            "donor": "سعد ادم الفكي",
+            "amount": 300000000,
+            "label": "300 مليون",
+            "donor_en": "Saad Adam Al-Faki"
+          },
+          {
+            "donor": "لروح الوالد ابراهيم عقيد (2)",
+            "amount": 100000000,
+            "label": "100 مليون",
+            "donor_en": "In memory of the father, Ibrahim Agid (2)"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
