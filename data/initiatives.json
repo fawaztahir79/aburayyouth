@@ -1390,6 +1390,18 @@
             "amount": 500000000,
             "label": "500 مليون",
             "donor_en": "Adam Mohamed Ahmed Sharafeldin"
+          },
+          {
+            "donor": "روح المرحوم ابراهيم جريقندي",
+            "amount": 500000000,
+            "label": "500 مليون",
+            "donor_en": "In memory of the late Ibrahim Jureigandi"
+          },
+          {
+            "donor": "ايمن عبدالله محمد بليلة",
+            "amount": 100000000,
+            "label": "100 مليون",
+            "donor_en": "Ayman Abdallah Mohamed Balila"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
