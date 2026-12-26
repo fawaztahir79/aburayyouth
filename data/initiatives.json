@@ -1402,6 +1402,12 @@
             "amount": 100000000,
             "label": "100 مليون",
             "donor_en": "Ayman Abdallah Mohamed Balila"
+          },
+          {
+            "donor": "محمد حماد على ام بده",
+            "amount": 100000000,
+            "label": "100 مليون",
+            "donor_en": "Mohamed Hammad Ali Umm Badda"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
