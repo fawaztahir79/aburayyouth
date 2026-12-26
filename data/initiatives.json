@@ -1150,6 +1150,60 @@
             "amount": 50000000,
             "label": "50 مليون",
             "donor_en": "Saddam Awad Hamid Mizan"
+          },
+          {
+            "donor": "لروح احمد نورين و ام خير حماد",
+            "amount": 200000000,
+            "label": "200 مليون",
+            "donor_en": "In memory of Ahmed Nourein and Umm Khair Hammad"
+          },
+          {
+            "donor": "لروح ادم عبدالرحمن وفاطمة محمد",
+            "amount": 200000000,
+            "label": "200 مليون",
+            "donor_en": "In memory of Adam Abdelrahman and Fatima Mohamed"
+          },
+          {
+            "donor": "لروح خليفة صالح محمد",
+            "amount": 100000000,
+            "label": "100 مليون",
+            "donor_en": "In memory of Khalifa Saleh Mohamed"
+          },
+          {
+            "donor": "صالح حميدة",
+            "amount": 500000000,
+            "label": "500 مليون",
+            "donor_en": "Saleh Hamida"
+          },
+          {
+            "donor": "لروح ابراهيم عقيد",
+            "amount": 100000000,
+            "label": "100 مليون",
+            "donor_en": "In memory of Ibrahim Agid"
+          },
+          {
+            "donor": "زملاء مهنة د سليمان آدم أيرلندا",
+            "amount": 5000000000,
+            "label": "5 مليار",
+            "donor_en": "Colleagues of Dr. Suleiman Adam, Ireland"
+          },
+          {
+            "donor": "لروح المرحوم الصادق فضل الله حمدان",
+            "amount": 100000000,
+            "label": "100 مليون",
+            "donor_en": "In memory of the late Al-Sadiq Fadlallah Hamdan"
+          },
+          {
+            "donor": "لروح المرحوم ضياء جاد المولى",
+            "amount": 100000000,
+            "label": "100 مليون",
+            "donor_en": "In memory of the late Diaa Jad Al-Mola"
+          },
+          {
+            "donor": "زملاء مهنة د سليمان آدم أيرلندا (2)",
+            "amount": 2000000000,
+            "label": "2 مليار",
+            "donor_en": "Colleagues of Dr. Suleiman Adam, Ireland (2)"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
