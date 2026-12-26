@@ -1164,16 +1164,16 @@
             "donor_en": "In memory of Adam Abdelrahman and Fatima Mohamed"
           },
           {
-            "donor": "لروح خليفة صالح محمد",
+            "donor": "لروح خليفة عمر منفل",
             "amount": 100000000,
             "label": "100 مليون",
-            "donor_en": "In memory of Khalifa Saleh Mohamed"
+            "donor_en": "In memory of Khalifa Omar Manfal"
           },
           {
-            "donor": "صالح حميدة",
+            "donor": "صالح حميميدة",
             "amount": 500000000,
             "label": "500 مليون",
-            "donor_en": "Saleh Hamida"
+            "donor_en": "Saleh Humaimida"
           },
           {
             "donor": "لروح ابراهيم عقيد",
@@ -1216,6 +1216,24 @@
             "amount": 500000000,
             "label": "500 مليون",
             "donor_en": "Sons of Khalifa Saleh Omar"
+          },
+          {
+            "donor": "اولاد محمود محمد احمد",
+            "amount": 500000000,
+            "label": "500 مليون",
+            "donor_en": "Sons of Mahmoud Mohamed Ahmed"
+          },
+          {
+            "donor": "اولاد أبوغنية سليمان لبن",
+            "amount": 1000000000,
+            "label": "1 مليار",
+            "donor_en": "Sons of Abu Ghunaya Suleiman Laban"
+          },
+          {
+            "donor": "فاعل خير",
+            "amount": 100000000,
+            "label": "100 مليون",
+            "donor_en": "A generous donor"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
