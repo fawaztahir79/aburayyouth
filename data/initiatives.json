@@ -1254,10 +1254,136 @@
             "donor_en": "Saad Adam Al-Faki"
           },
           {
-            "donor": "لروح الوالد ابراهيم عقيد (2)",
+            "donor": "استاذ ادم عقيد لروح الوالد ابراهيم عقيد",
             "amount": 100000000,
             "label": "100 مليون",
-            "donor_en": "In memory of the father, Ibrahim Agid (2)"
+            "donor_en": "Mr. Adam Agid, in memory of his father Ibrahim Agid"
+          },
+          {
+            "donor": "ادم محمداحمد افجر",
+            "amount": 100000000,
+            "label": "100 مليون",
+            "donor_en": "Adam Mohamed Ahmed Afjar"
+          },
+          {
+            "donor": "معاذ مهدي ادم",
+            "amount": 100000000,
+            "label": "100 مليون",
+            "donor_en": "Moaz Mahdi Adam"
+          },
+          {
+            "donor": "روح المرحوم حسين محمد جمعة",
+            "amount": 50000000,
+            "label": "50 مليون",
+            "donor_en": "In memory of the late Hussein Mohamed Juma"
+          },
+          {
+            "donor": "محمد عبدالقادر \"قدورة\"",
+            "amount": 500000000,
+            "label": "500 مليون",
+            "donor_en": "Mohamed Abdelgadir \"Gaddoura\""
+          },
+          {
+            "donor": "امير بابكر",
+            "amount": 60000000,
+            "label": "60 مليون",
+            "donor_en": "Amir Babiker"
+          },
+          {
+            "donor": "محمد عبدالرحمن لازم",
+            "amount": 200000000,
+            "label": "200 مليون",
+            "donor_en": "Mohamed Abdelrahman Lazim"
+          },
+          {
+            "donor": "روح المرحومة ام خير فرح الدور",
+            "amount": 100000000,
+            "label": "100 مليون",
+            "donor_en": "In memory of the late Umm Khair Farah Al-Dour"
+          },
+          {
+            "donor": "لروح الوالد حامد مستور والوالدة خادم الله",
+            "amount": 100000000,
+            "label": "100 مليون",
+            "donor_en": "In memory of the father, Hamid Mastour, and the mother, Khadim Allah"
+          },
+          {
+            "donor": "عثمان حامد مستور",
+            "amount": 100000000,
+            "label": "100 مليون",
+            "donor_en": "Osman Hamid Mastour"
+          },
+          {
+            "donor": "الامين محمداحمد افجر",
+            "amount": 200000000,
+            "label": "200 مليون",
+            "donor_en": "Al-Amin Mohamed Ahmed Afjar"
+          },
+          {
+            "donor": "عبدالغفار جمعة انقورة",
+            "amount": 500000000,
+            "label": "500 مليون",
+            "donor_en": "Abdelghaffar Juma Angoura"
+          },
+          {
+            "donor": "زميل دراسة دكتور سليمان ادم",
+            "amount": 250000000,
+            "label": "250 مليون",
+            "donor_en": "A classmate of Dr. Suleiman Adam"
+          },
+          {
+            "donor": "حسام عبدالله الفكي",
+            "amount": 100000000,
+            "label": "100 مليون",
+            "donor_en": "Hussam Abdallah Al-Faki"
+          },
+          {
+            "donor": "روح المرحومة فاطمة حامد مستور",
+            "amount": 50000000,
+            "label": "50 مليون",
+            "donor_en": "In memory of the late Fatima Hamid Mastour"
+          },
+          {
+            "donor": "محمد خليفة",
+            "amount": 50000000,
+            "label": "50 مليون",
+            "donor_en": "Mohamed Khalifa"
+          },
+          {
+            "donor": "النيل ود الرحمة",
+            "amount": 100000000,
+            "label": "100 مليون",
+            "donor_en": "Al-Nil Wad Al-Rahma"
+          },
+          {
+            "donor": "مهدي ادم احمد وعن والديه",
+            "amount": 150000000,
+            "label": "150 مليون",
+            "donor_en": "Mahdi Adam Ahmed, on behalf of himself and his parents"
+          },
+          {
+            "donor": "روح المرحومة ام سترة ابونيران",
+            "amount": 100000000,
+            "label": "100 مليون",
+            "donor_en": "In memory of the late Umm Sitra Abu Niran"
+          },
+          {
+            "donor": "نجم الدين ام بده",
+            "amount": 100000000,
+            "label": "100 مليون",
+            "donor_en": "Najm Al-Din Umm Badda"
+          },
+          {
+            "donor": "البدوي محمد ادم عجب",
+            "amount": 200000000,
+            "label": "200 مليون",
+            "donor_en": "Al-Badawi Mohamed Adam Ajab"
+          },
+          {
+            "donor": "روح المرحوم التوم حسن",
+            "amount": 50000000,
+            "label": "50 مليون",
+            "donor_en": "In memory of the late Al-Toum Hassan"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
