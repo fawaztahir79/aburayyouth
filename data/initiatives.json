@@ -1492,6 +1492,36 @@
             "amount": 200000000,
             "label": "200 مليون",
             "donor_en": "In memory of the late Saadia Ahmed and the late Fatima Al-Tayeb"
+          },
+          {
+            "donor": "اولاد جمع الله سليمان",
+            "amount": 200000000,
+            "label": "200 مليون",
+            "donor_en": "Sons of Jumallah Suleiman"
+          },
+          {
+            "donor": "روح المرحوم حسين ابورحيمة والمرحومة فاطنة بت بلك",
+            "amount": 100000000,
+            "label": "100 مليون",
+            "donor_en": "In memory of the late Hussein Abu Rahma and the late Fatna bint Bilik"
+          },
+          {
+            "donor": "روح المرحوم محمد عبدالمولى",
+            "amount": 100000000,
+            "label": "100 مليون",
+            "donor_en": "In memory of the late Mohamed Abdelmola"
+          },
+          {
+            "donor": "سليمان محمد عبدالمولى",
+            "amount": 100000000,
+            "label": "100 مليون",
+            "donor_en": "Suleiman Mohamed Abdelmola"
+          },
+          {
+            "donor": "فايز حسن عن النور عن والديه",
+            "amount": 200000000,
+            "label": "200 مليون",
+            "donor_en": "Fayez Hassan, on behalf of Al-Nour and of his parents"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
