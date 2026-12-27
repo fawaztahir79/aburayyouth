@@ -1414,6 +1414,84 @@
             "amount": 500000000,
             "label": "500 مليون",
             "donor_en": "Hajar Adam Ahmed Hawari"
+          },
+          {
+            "donor": "ابراهيم موسى هيما",
+            "amount": 20000000,
+            "label": "20 مليون",
+            "donor_en": "Ibrahim Musa Hayma"
+          },
+          {
+            "donor": "سليمان عبدالقادر",
+            "amount": 50000000,
+            "label": "50 مليون",
+            "donor_en": "Suleiman Abdelgadir"
+          },
+          {
+            "donor": "جبارة حبيب فضل",
+            "amount": 50000000,
+            "label": "50 مليون",
+            "donor_en": "Jabara Habib Fadl"
+          },
+          {
+            "donor": "روضة محمداحمد",
+            "amount": 50000000,
+            "label": "50 مليون",
+            "donor_en": "Rawda Mohamed Ahmed"
+          },
+          {
+            "donor": "روح المرحومة الرتينة ادم",
+            "amount": 50000000,
+            "label": "50 مليون",
+            "donor_en": "In memory of the late Al-Ratina Adam"
+          },
+          {
+            "donor": "الامين سليمان لازم",
+            "amount": 50000000,
+            "label": "50 مليون",
+            "donor_en": "Al-Amin Suleiman Lazim"
+          },
+          {
+            "donor": "لروح الموس المليح",
+            "amount": 50000000,
+            "label": "50 مليون",
+            "donor_en": "In memory of Al-Mous Al-Malih"
+          },
+          {
+            "donor": "فاعل خير",
+            "amount": 20000000,
+            "label": "20 مليون",
+            "donor_en": "A generous donor"
+          },
+          {
+            "donor": "روح المرحوم سالم الطاهر و ام مهل ابونيران",
+            "amount": 200000000,
+            "label": "200 مليون",
+            "donor_en": "In memory of the late Salim Al-Tahir and Umm Mahal Abu Niran"
+          },
+          {
+            "donor": "بدر ادم محمد ادم عجب",
+            "amount": 50000000,
+            "label": "50 مليون",
+            "donor_en": "Badr Adam Mohamed Adam Ajab"
+          },
+          {
+            "donor": "احمد ابونيران",
+            "amount": 300000000,
+            "label": "300 مليون",
+            "donor_en": "Ahmed Abu Niran"
+          },
+          {
+            "donor": "فاعل خير",
+            "amount": 20000000,
+            "label": "20 مليون",
+            "donor_en": "A generous donor"
+          },
+          {
+            "donor": "روح المرحومة سعدية احمد و المرحومة فاطمة الطيب",
+            "amount": 200000000,
+            "label": "200 مليون",
+            "donor_en": "In memory of the late Saadia Ahmed and the late Fatima Al-Tayeb"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
