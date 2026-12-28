@@ -1558,6 +1558,24 @@
             "amount": 50000000,
             "label": "50 مليون",
             "donor_en": "Dr. Omar, on behalf of his children"
+          },
+          {
+            "donor": "وعدي محمد رحمه",
+            "amount": 10000000,
+            "label": "10 مليون",
+            "donor_en": "Waadi Mohamed Rahma"
+          },
+          {
+            "donor": "سواكن محمد علي بلك",
+            "amount": 50000000,
+            "label": "50 مليون",
+            "donor_en": "Suakin Mohamed Ali Bilik"
+          },
+          {
+            "donor": "لروح المرحوم بشير الصادق",
+            "amount": 50000000,
+            "label": "50 مليون",
+            "donor_en": "In memory of the late Bashir Al-Sadiq"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
