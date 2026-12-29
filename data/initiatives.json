@@ -1594,6 +1594,12 @@
             "amount": 20000000,
             "label": "20 مليون",
             "donor_en": "Mr. Abdelrahman Mohamedain"
+          },
+          {
+            "donor": "لروح المرحوم صديق ابونيران",
+            "amount": 100000000,
+            "label": "100 مليون",
+            "donor_en": "In memory of the late Siddig Abu Niran"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
