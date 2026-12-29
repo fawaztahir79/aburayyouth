@@ -1588,6 +1588,12 @@
             "amount": 100000000,
             "label": "100 مليون",
             "donor_en": "J. Abdallah Abdelrahman"
+          },
+          {
+            "donor": "استاذ عبدالرحمن محمدين",
+            "amount": 20000000,
+            "label": "20 مليون",
+            "donor_en": "Mr. Abdelrahman Mohamedain"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
