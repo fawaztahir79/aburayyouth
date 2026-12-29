@@ -1600,6 +1600,12 @@
             "amount": 100000000,
             "label": "100 مليون",
             "donor_en": "In memory of the late Siddig Abu Niran"
+          },
+          {
+            "donor": "د زكريا لروح الحاجة منا هارون ادم",
+            "amount": 1000000000,
+            "label": "1 مليار",
+            "donor_en": "Dr. Zakaria, in memory of Al-Hajja Manna Haroun Adam"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
