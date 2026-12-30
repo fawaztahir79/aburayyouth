@@ -3,7 +3,8 @@
 // قراءة فقط: لا يكتب ولا ينشر شيئاً. شغّله قبل كل نشر:
 //   node scripts/check-assistant.mjs
 // إن فشل فلا تنشر، وراجع فواز. لا تعطّل الفحص ولا تتجاوزه.
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
+import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import vm from "node:vm";
@@ -133,10 +134,46 @@ for (const [path, s] of allStrings) {
 }
 for (const sec of secrets) if (assistantJs.includes(sec)) fail(`abu-ray-assistant.js: account number or group link from the data written into the code`);
 
+// 4) رقم النسخة: أي تغيير في ملفات المساعد يلزمه رفع رقم النسخة، وكل الصفحات تحمّل الرقم نفسه
+//    (رفع الرقم جزء من أي تعديل على ملفات المساعد حتى لا يرى الزوار نسخة قديمة من الذاكرة المؤقتة)
+const ASSISTANT_FILES = ["abu-ray-assistant.js", "abu-ray-assistant-content.js", "abu-ray-assistant.css", "abu-ray-figures.js"];
+const versionOf = (src) => { const m = /var VERSION = "([^"]+)"/.exec(src); return m && m[1]; };
+const VERSION = versionOf(assistantJs);
+if (!VERSION) fail("abu-ray-assistant.js: VERSION not found");
+const pageFiles = readdirSync(root).filter((f) => f.endsWith(".html")).concat(["templates/village.html"]);
+let loaders = 0;
+for (const f of pageFiles) {
+  const html = read(f);
+  for (const file of ASSISTANT_FILES) {
+    const re = new RegExp(file.replace(/[.-]/g, "\\$&") + "\\?v=([^\"'&\\s>]+)", "g");
+    for (const m of html.matchAll(re)) { loaders++; if (m[1] !== VERSION) fail(`${f}: loads ${file}?v=${m[1]} but the assistant version is ${VERSION}`); }
+    if (new RegExp("(?:src|href)=[\"']" + file.replace(/[.-]/g, "\\$&") + "[\"']").test(html)) fail(`${f}: loads ${file} without ?v=`);
+  }
+}
+if (!loaders) fail("no page loads the assistant files");
+// المقارنة مع آخر نسخة منشورة في git: إن تغيّر ملف من ملفات المساعد يجب أن يتغيّر VERSION
+const git = (args) => execFileSync("git", args, { cwd: root, encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] });
+let base = process.env.ASSISTANT_BASE || "";
+if (/^0+$/.test(base)) base = "";
+try {
+  if (!base) base = git(["diff", "--quiet", "HEAD", "--", ...ASSISTANT_FILES]) === "" ? "HEAD~1" : "HEAD";
+} catch { base = "HEAD"; } // git diff --quiet يخرج بخطأ عند وجود تغيير غير محفوظ: قارن بـ HEAD
+let baseOk = true;
+try { git(["rev-parse", "--verify", base + "^{commit}"]); } catch { baseOk = false; }
+if (!baseOk) fail(`version guard: cannot read git commit ${base} to compare the assistant files (fetch full history)`);
+else {
+  const changed = git(["diff", "--name-only", base, "--", ...ASSISTANT_FILES]).split("\n").filter(Boolean);
+  if (changed.length) {
+    let baseVersion = null;
+    try { baseVersion = versionOf(git(["show", base + ":abu-ray-assistant.js"])); } catch {}
+    if (baseVersion && baseVersion === VERSION) fail(`assistant files changed since ${base} (${changed.join(", ")}) but the version is still ${VERSION}: raise VERSION in abu-ray-assistant.js and ?v= in every page's load lines`);
+  }
+}
+
 if (problems.length) {
   console.error(`Assistant check failed: ${problems.length} problem(s)`);
   for (const p of problems) console.error(" - " + p);
   process.exit(1);
 }
-console.log(`Assistant check passed: ${initiatives.length} initiatives, each with its own topic and data-driven accounts.`);
+console.log(`Assistant check passed: ${initiatives.length} initiatives, each with its own topic and data-driven accounts; version ${VERSION} on ${loaders} load lines.`);
 for (const t of C.topics) console.log(` - ${t.key}: ${t.questions.length} questions${t.initiative ? ` (${t.initiative}, #${t.anchor})` : ""}`);
