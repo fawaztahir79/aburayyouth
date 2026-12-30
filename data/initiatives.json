@@ -1987,6 +1987,18 @@
             "amount": 30000,
             "label": "30 ألف",
             "donor_en": "Sheikh Atta Nasser"
+          },
+          {
+            "donor": "فاعل خير",
+            "amount": 10000,
+            "label": "10 ألف",
+            "donor_en": "A generous donor"
+          },
+          {
+            "donor": "باشمهندس عبده محمد محمود",
+            "amount": 1000000,
+            "label": "1000 ألف",
+            "donor_en": "Eng. Abdu Mohamed Mahmoud"
           }
         ]
       },
