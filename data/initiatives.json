@@ -1975,6 +1975,18 @@
             "amount": 50000,
             "label": "50 ألف",
             "donor_en": "Saad Adam Al-Faki"
+          },
+          {
+            "donor": "غسان النور سليمان",
+            "amount": 50000,
+            "label": "50 ألف",
+            "donor_en": "Ghassan Al-Nour Suleiman"
+          },
+          {
+            "donor": "الشيخ عطا ناصر",
+            "amount": 30000,
+            "label": "30 ألف",
+            "donor_en": "Sheikh Atta Nasser"
           }
         ]
       },
