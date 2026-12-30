@@ -61,6 +61,7 @@
     .init-qr span{font-size:12px;color:var(--muted);text-align:center;line-height:1.7}
     .init-poster{display:block;width:100%;border:0;padding:0;cursor:zoom-in;border-radius:12px;overflow:hidden;border-bottom:4px solid var(--gold);background:var(--surface);box-shadow:var(--shadow)}
     .init-poster img{width:100%;height:auto;display:block}
+    .init-poster.photo{max-width:420px;margin-inline:auto}
     .init-cost{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:var(--btn);color:var(--tx-faf6ee);border-radius:10px;padding:14px 18px}
     .init-cost .cost-label{font:700 14px Cairo}
     .init-cost .cost-value{font:800 20px Cairo;color:#efc879}
@@ -276,7 +277,8 @@
     /* تكبير البوستر */
     const posterLb = document.getElementById("poster-lb");
     const posterImg = document.getElementById("poster-img");
-    function openPoster(src) { posterImg.src = src; posterLb.hidden = false; document.body.style.overflow = "hidden"; }
+    const posterDefaultAlt = posterImg.alt;
+    function openPoster(src, alt) { posterImg.src = src; posterImg.alt = alt || posterDefaultAlt; posterLb.hidden = false; document.body.style.overflow = "hidden"; }
     function closePoster() { posterLb.hidden = true; document.body.style.overflow = ""; }
     document.getElementById("poster-close").addEventListener("click", closePoster);
     posterLb.addEventListener("click", e => { if (e.target === posterLb) closePoster(); });
@@ -302,7 +304,7 @@
     const localized = item => {
       if (window.ABURAY_LANG !== "en") return item;
       const o = Object.assign({}, item);
-      ["title", "summary", "type", "estimatedCost", "details", "committee", "bankAccounts"].forEach(k => { if (item[k + "_en"] != null) o[k] = item[k + "_en"]; });
+      ["title", "summary", "type", "estimatedCost", "details", "committee", "bankAccounts", "posterAlt"].forEach(k => { if (item[k + "_en"] != null) o[k] = item[k + "_en"]; });
       return o;
     };
 
@@ -327,13 +329,14 @@
       if (item.poster) {
         const pb = el("button", "init-poster");
         pb.type = "button";
-        pb.setAttribute("aria-label", t("تكبير بوستر المبادرة", "Enlarge initiative poster"));
+        pb.setAttribute("aria-label", item.posterAlt ? t("تكبير الصورة: ", "Enlarge photo: ") + item.posterAlt : t("تكبير بوستر المبادرة", "Enlarge initiative poster"));
         const pimg = document.createElement("img");
         pimg.src = item.poster;
-        pimg.alt = t("بوستر ", "Poster: ") + (item.title || t("المبادرة", "Initiative"));
+        pimg.alt = item.posterAlt || (t("بوستر ", "Poster: ") + (item.title || t("المبادرة", "Initiative")));
         pimg.loading = "lazy";
         pb.append(pimg);
-        pb.addEventListener("click", () => openPoster(item.poster));
+        if (item.posterAlt) pb.classList.add("photo"); /* صورة شخصية لا بوستر: عرض أصغر في الوسط */
+        pb.addEventListener("click", () => openPoster(item.poster, item.posterAlt));
         card.append(pb);
       }
 
@@ -357,16 +360,21 @@
           const pct = F.pctOf(raised, goal);
           const fmt = n => Number(n).toLocaleString("en-US");
           const pctText = F.pctText(pct);
+          /* مبادرة بلا هدف مالي (goal غير موجود): لا شريط ولا نسبة ولا متبقٍّ */
+          const hasGoal = goal > 0;
+          const unitText = t(d.currency || "جنيه سوداني", "SDG");
+          /* showExactTotal: الإجمالي كاملًا مع الصيغة المختصرة، مثل 2,580,000 جنيه سوداني (2.58 مليون) */
+          const totalText = d.showExactTotal ? fmt(raised) + " " + unitText + " (" + human(raised) + ")" : human(raised) + " " + unitText;
 
           const box = el("div", "init-donations");
           box.append(el("strong", "don-title", t("التبرعات حتى الآن", "Donations so far")));
 
           const amounts = el("div", "don-amounts");
           const raisedWrap = el("div", "don-raised");
-          const num = el("span", "don-num", human(raised));
+          const num = el("span", "don-num", d.showExactTotal ? fmt(raised) : human(raised));
           num.title = fmt(raised);
           raisedWrap.append(num);
-          raisedWrap.append(el("span", "don-unit", t(d.currency || "جنيه سوداني", "SDG")));
+          raisedWrap.append(el("span", "don-unit", d.showExactTotal ? unitText + " (" + human(raised) + ")" : unitText));
           amounts.append(raisedWrap);
           if ((window.ABURAY_LANG === "en" && d.goalLabel_en ? d.goalLabel_en : d.goalLabel)) {
             const goalWrap = el("div", "don-goal");
@@ -376,21 +384,25 @@
           }
           box.append(amounts);
 
-          const bar = el("div", "don-bar");
-          const fill = el("div", "don-fill");
-          fill.style.width = pct.toFixed(2) + "%";
-          bar.append(fill);
-          box.append(bar);
-
-          box.append(el("div", "don-pct", t("نسبة الإنجاز: ", "Progress: ") + pctText + t(" · عدد المساهمين: ", " · Donors: ") + log.length));
-          if (goal > raised) {
+          if (hasGoal) {
+            const bar = el("div", "don-bar");
+            const fill = el("div", "don-fill");
+            fill.style.width = pct.toFixed(2) + "%";
+            bar.append(fill);
+            box.append(bar);
+            box.append(el("div", "don-pct", t("نسبة الإنجاز: ", "Progress: ") + pctText + t(" · عدد المساهمين: ", " · Donors: ") + log.length));
+          } else {
+            box.append(el("div", "don-pct", t("عدد المساهمين: ", "Donors: ") + log.length));
+          }
+          if (hasGoal && goal > raised) {
             const rem = el("div", "don-remain");
             rem.append(el("span", null, t("المتبقي للوصول إلى الهدف", "Remaining to reach the goal")));
             rem.append(el("b", null, human(goal - raised) + " " + (t(d.currency || "جنيه سوداني", "SDG"))));
             box.append(rem);
           }
           if (d.updated) box.append(el("div", "don-updated", t("آخر تحديث للكشف: ", "Last updated: ") + d.updated));
-          shareText += t("\n\nجُمع حتى الآن ", "\n\nRaised so far: ") + human(raised) + " " + (t(d.currency || "جنيه سوداني", "SDG")) + " (" + pctText + ")" + ((window.ABURAY_LANG === "en" && d.goalLabel_en ? d.goalLabel_en : d.goalLabel) ? t(" من هدف ", " out of a goal of ") + (window.ABURAY_LANG === "en" && d.goalLabel_en ? d.goalLabel_en : d.goalLabel) : "") + t(".\nساهم ولو بالقليل، وشارك الرابط:", ".\nEvery contribution counts. Please share:");
+          if (!hasGoal) shareText += t("\n\nجُمع حتى الآن ", "\n\nRaised so far: ") + totalText + t(" من ", " from ") + log.length + t(" مساهمة.\nساهم ولو بالقليل، وشارك الرابط:", " contributions.\nEvery contribution counts. Please share:");
+          else shareText += t("\n\nجُمع حتى الآن ", "\n\nRaised so far: ") + human(raised) + " " + (t(d.currency || "جنيه سوداني", "SDG")) + " (" + pctText + ")" + ((window.ABURAY_LANG === "en" && d.goalLabel_en ? d.goalLabel_en : d.goalLabel) ? t(" من هدف ", " out of a goal of ") + (window.ABURAY_LANG === "en" && d.goalLabel_en ? d.goalLabel_en : d.goalLabel) : "") + t(".\nساهم ولو بالقليل، وشارك الرابط:", ".\nEvery contribution counts. Please share:");
 
           const table = el("table", "don-table");
           const thead = el("thead");
@@ -411,7 +423,7 @@
           const ftr = el("tr", "don-foot");
           ftr.append(el("td", null, ""));
           ftr.append(el("td", null, t("الإجمالي", "Total")));
-          ftr.append(el("td", "don-amt", human(raised)));
+          ftr.append(el("td", "don-amt", d.showExactTotal ? totalText : human(raised)));
           tfoot.append(ftr);
           table.append(tfoot);
           box.append(table);
@@ -511,10 +523,13 @@
       }
 
       const actions = el("div", "init-actions");
-      const wa = el("a", "wa", t("تواصل عبر واتساب ↗", "Contact on WhatsApp ↗"));
-      wa.href = waLink(item.contactPhone);
-      wa.target = "_blank"; wa.rel = "noopener";
-      actions.append(wa);
+      /* hideGeneralContact: لا زر تواصل برقم الموقع العام؛ التواصل عبر قروب المبادرة وحسابها فقط */
+      if (!item.hideGeneralContact) {
+        const wa = el("a", "wa", t("تواصل عبر واتساب ↗", "Contact on WhatsApp ↗"));
+        wa.href = waLink(item.contactPhone);
+        wa.target = "_blank"; wa.rel = "noopener";
+        actions.append(wa);
+      }
       if (item.whatsappGroup) {
         const g = el("a", "group", t("قروب المبادرة ↗", "Initiative group ↗"));
         g.href = item.whatsappGroup; g.target = "_blank"; g.rel = "noopener";
@@ -539,7 +554,8 @@
         const firstPay = grid.querySelector(".init-account");
         const sticky = document.getElementById("stickyGive");
         if (firstPay) {
-          sticky.href = "#" + firstPay.id;
+          /* مع أكثر من مبادرة لها حساب: الزر يقود لقائمة المبادرات ليختار المتبرع، لا لحساب مبادرة بعينها */
+          sticky.href = grid.querySelectorAll(".init-account").length > 1 ? "#init-title" : "#" + firstPay.id;
           sticky.hidden = false;
           const pays = grid.querySelectorAll(".init-account");
           const seen = new Set();

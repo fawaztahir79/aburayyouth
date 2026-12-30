@@ -31,3 +31,9 @@ if (problems.length) {
   process.exit(1);
 }
 console.log(`Donor check passed: ${count} donors, each with an English name.`);
+// ملخص لكل مبادرة على حدة (من قائمتها وحدها، لا جمع بين المبادرات)
+for (const [k, item] of (data.initiatives || []).entries()) {
+  const log = (item.donations && item.donations.log) || [];
+  const total = log.reduce((s, x) => s + (Number.isFinite(x.amount) ? x.amount : 0), 0);
+  console.log(` - ${item.id || "initiatives[" + k + "]"}: ${log.length} donors, total ${total.toLocaleString("en-US")}`);
+}

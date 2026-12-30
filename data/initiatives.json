@@ -1670,6 +1670,313 @@
         }
       ],
       "type_en": "Public benefit"
+    },
+    {
+      "id": "medical-two-cases",
+      "title": "مبادرة علاجية لحالتين إنسانيتين",
+      "type": "حالة إنسانية",
+      "poster": "images/afraa-medical-case.webp",
+      "posterAlt": "الطفلة عفراء محمد حامد محمد أحمد لازم",
+      "status": "جارية",
+      "details": [
+        "وصلتنا مناشدتان لحالتين إنسانيتين، وكلنا عشم في وقفتكم المعهودة:",
+        "🌿 الوالدة زهرة علوان تحتاج إلى عملية مياه بيضاء في العين، حالت ظروفها المادية دون إجرائها، وأملها بعد الله في أبنائها وأهلها بأبوراي.",
+        "🌿 الطفلة عفراء محمد حامد محمد أحمد لازم تعاني من تيبّس في يدها، وهي الآن في أبوتامة وتحتاج إلى مقابلة طبيب مختص، وضيق حال أسرتها يقف بينها وبين العلاج.",
+        "لذلك طرحنا لهما مبادرة واحدة، يُقسَّم مبلغها بين الحالتين.",
+        "نسأل الله أن يكتب لهما الشفاء العاجل، وأن يجعل عطاءكم في ميزان حسناتكم. 🤲"
+      ],
+      "whatsappGroup": "https://chat.whatsapp.com/GJZgiV0cQtc0AizzlVy6EY?s=cl&p=a&iam=2",
+      "hideGeneralContact": true,
+      "bankAccounts": [
+        {
+          "bank": "بنكك",
+          "label": "رقم الحساب",
+          "value": "2483528",
+          "holder": "د/ سكينة سليمان حامد نورين"
+        }
+      ],
+      "donations": {
+        "currency": "جنيه سوداني",
+        "showExactTotal": true,
+        "log": [
+          {
+            "donor": "فواز الطاهر",
+            "amount": 100000,
+            "label": "100 ألف",
+            "donor_en": "Fawaz Al-Tahir"
+          },
+          {
+            "donor": "فاعل خير",
+            "amount": 150000,
+            "label": "150 ألف",
+            "donor_en": "A generous donor"
+          },
+          {
+            "donor": "مجاهد عبدالله الفكي",
+            "amount": 50000,
+            "label": "50 ألف",
+            "donor_en": "Mujahid Abdallah Al-Faki"
+          },
+          {
+            "donor": "مصري الريح",
+            "amount": 200000,
+            "label": "200 ألف",
+            "donor_en": "Masri Al-Reih"
+          },
+          {
+            "donor": "محمد حسين محمد جمعة",
+            "amount": 20000,
+            "label": "20 ألف",
+            "donor_en": "Mohamed Hussein Mohamed Juma"
+          },
+          {
+            "donor": "محمد دفع الله الدقيل",
+            "amount": 50000,
+            "label": "50 ألف",
+            "donor_en": "Mohamed Difallah Al-Digail"
+          },
+          {
+            "donor": "النيل ود الرحمة",
+            "amount": 20000,
+            "label": "20 ألف",
+            "donor_en": "Al-Nil Wad Al-Rahma"
+          },
+          {
+            "donor": "محمد ع حسين ابورحيمة",
+            "amount": 10000,
+            "label": "10 ألف",
+            "donor_en": "Mohamed A. Hussein Abu Rahima"
+          },
+          {
+            "donor": "حبيب م ا حسين",
+            "amount": 40000,
+            "label": "40 ألف",
+            "donor_en": "Habib M. A. Hussein"
+          },
+          {
+            "donor": "ادم عبدالله الفكي",
+            "amount": 20000,
+            "label": "20 ألف",
+            "donor_en": "Adam Abdallah Al-Faki"
+          },
+          {
+            "donor": "نافع مركز النيل",
+            "amount": 20000,
+            "label": "20 ألف",
+            "donor_en": "Nafi Markaz Al-Nil"
+          },
+          {
+            "donor": "صالح حميميدة",
+            "amount": 50000,
+            "label": "50 ألف",
+            "donor_en": "Saleh Humaimeeda"
+          },
+          {
+            "donor": "معز عبدالشافع الأمين",
+            "amount": 20000,
+            "label": "20 ألف",
+            "donor_en": "Moaz Abdelshafi Al-Amin"
+          },
+          {
+            "donor": "محمد عبدالله فضل السيد",
+            "amount": 30000,
+            "label": "30 ألف",
+            "donor_en": "Mohamed Abdallah Fadl Al-Sayed"
+          },
+          {
+            "donor": "عبدالله حسين ابورحيمة",
+            "amount": 50000,
+            "label": "50 ألف",
+            "donor_en": "Abdallah Hussein Abu Rahima"
+          },
+          {
+            "donor": "محمد الضي",
+            "amount": 20000,
+            "label": "20 ألف",
+            "donor_en": "Mohamed Al-Dhai"
+          },
+          {
+            "donor": "صالح حسن",
+            "amount": 100000,
+            "label": "100 ألف",
+            "donor_en": "Saleh Hassan"
+          },
+          {
+            "donor": "فاعل خير",
+            "amount": 50000,
+            "label": "50 ألف",
+            "donor_en": "A generous donor"
+          },
+          {
+            "donor": "اباذر صلاح عن روح الوالد",
+            "amount": 50000,
+            "label": "50 ألف",
+            "donor_en": "Abazar Salah, in memory of his father"
+          },
+          {
+            "donor": "حامد النور سليمان",
+            "amount": 30000,
+            "label": "30 ألف",
+            "donor_en": "Hamid Al-Nour Suleiman"
+          },
+          {
+            "donor": "فاعل خير",
+            "amount": 250000,
+            "label": "250 ألف",
+            "donor_en": "A generous donor"
+          },
+          {
+            "donor": "كرار النور ح نورين",
+            "amount": 20000,
+            "label": "20 ألف",
+            "donor_en": "Karrar Al-Nour H. Nourain"
+          },
+          {
+            "donor": "عادل الفكي",
+            "amount": 20000,
+            "label": "20 ألف",
+            "donor_en": "Adel Al-Faki"
+          },
+          {
+            "donor": "فاعل خير",
+            "amount": 50000,
+            "label": "50 ألف",
+            "donor_en": "A generous donor"
+          },
+          {
+            "donor": "ام الفرزدق منال ازهري",
+            "amount": 100000,
+            "label": "100 ألف",
+            "donor_en": "Umm Al-Farazdaq Manal Azhari"
+          },
+          {
+            "donor": "عبدالله دريقة",
+            "amount": 10000,
+            "label": "10 ألف",
+            "donor_en": "Abdallah Dureiga"
+          },
+          {
+            "donor": "لروح محمد عبدالكريم نايف",
+            "amount": 20000,
+            "label": "20 ألف",
+            "donor_en": "In memory of Mohamed Abdelkarim Nayef"
+          },
+          {
+            "donor": "صبري حسين الشرو",
+            "amount": 30000,
+            "label": "30 ألف",
+            "donor_en": "Sabri Hussein Al-Sharo"
+          },
+          {
+            "donor": "فاعل خير",
+            "amount": 100000,
+            "label": "100 ألف",
+            "donor_en": "A generous donor"
+          },
+          {
+            "donor": "محمود فضل السيد",
+            "amount": 50000,
+            "label": "50 ألف",
+            "donor_en": "Mahmoud Fadl Al-Sayed"
+          },
+          {
+            "donor": "مهند محمد ابوالقاسم حمد",
+            "amount": 20000,
+            "label": "20 ألف",
+            "donor_en": "Mohannad Mohamed Abu Al-Qasim Hamad"
+          },
+          {
+            "donor": "مهند محمد احمد حسين",
+            "amount": 30000,
+            "label": "30 ألف",
+            "donor_en": "Mohannad Mohamed Ahmed Hussein"
+          },
+          {
+            "donor": "لروح حسين محمد جمعه",
+            "amount": 20000,
+            "label": "20 ألف",
+            "donor_en": "In memory of Hussein Mohamed Juma"
+          },
+          {
+            "donor": "ج عبدالله عبدالرحمن",
+            "amount": 100000,
+            "label": "100 ألف",
+            "donor_en": "J. Abdallah Abdelrahman"
+          },
+          {
+            "donor": "الاستاذ صلاح حسن جمعة (دامبا)",
+            "amount": 300000,
+            "label": "300 ألف",
+            "donor_en": "Mr. Salah Hassan Juma (Damba)"
+          },
+          {
+            "donor": "سليمان محمد سبيل",
+            "amount": 50000,
+            "label": "50 ألف",
+            "donor_en": "Suleiman Mohamed Sabeel"
+          },
+          {
+            "donor": "صدام عوض حامد ميزان",
+            "amount": 50000,
+            "label": "50 ألف",
+            "donor_en": "Saddam Awad Hamid Mizan"
+          },
+          {
+            "donor": "احمد ابونيران",
+            "amount": 50000,
+            "label": "50 ألف",
+            "donor_en": "Ahmed Abu Niran"
+          },
+          {
+            "donor": "ابراهيم حسين",
+            "amount": 30000,
+            "label": "30 ألف",
+            "donor_en": "Ibrahim Hussein"
+          },
+          {
+            "donor": "ابراهيم محمد حامد نورين",
+            "amount": 20000,
+            "label": "20 ألف",
+            "donor_en": "Ibrahim Mohamed Hamid Nourain"
+          },
+          {
+            "donor": "اسامه ياسر محمد احمد",
+            "amount": 30000,
+            "label": "30 ألف",
+            "donor_en": "Osama Yasser Mohamed Ahmed"
+          },
+          {
+            "donor": "احمد عزالدين محمد ود حولي",
+            "amount": 100000,
+            "label": "100 ألف",
+            "donor_en": "Ahmed Ezzeldin Mohamed Wad Hawli"
+          },
+          {
+            "donor": "محمد الضي الرضى",
+            "amount": 50000,
+            "label": "50 ألف",
+            "donor_en": "Mohamed Al-Dhai Al-Rida"
+          }
+        ]
+      },
+      "title_en": "Medical Initiative for Two Humanitarian Cases",
+      "type_en": "Humanitarian case",
+      "details_en": [
+        "We have received two appeals for two humanitarian cases, and we trust in your usual generosity:",
+        "🌿 Mother Zahra Alwan needs cataract surgery on her eye. Her financial circumstances have kept her from having it, and after God her hope lies in her children and her people in Abu-Ray.",
+        "🌿 The child Afraa Mohamed Hamid Mohamed Ahmed Lazim suffers from stiffness in her hand. She is now in Abu Tama and needs to see a specialist doctor, and her family's hardship stands between her and treatment.",
+        "So we launched one initiative for both of them, and its funds will be divided between the two cases.",
+        "We ask God to grant them both a swift recovery and to count your giving among your good deeds. 🤲"
+      ],
+      "bankAccounts_en": [
+        {
+          "bank": "Mbok",
+          "label": "Account number",
+          "value": "2483528",
+          "holder": "Dr. Sakina Suleiman Hamid Nourain"
+        }
+      ],
+      "posterAlt_en": "The child Afraa Mohamed Hamid Mohamed Ahmed Lazim"
     }
   ]
 }
