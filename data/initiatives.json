@@ -1999,6 +1999,18 @@
             "amount": 1000000,
             "label": "1000 ألف",
             "donor_en": "Eng. Abdu Mohamed Mahmoud"
+          },
+          {
+            "donor": "نور الدين ابودور حمد",
+            "amount": 50000,
+            "label": "50 ألف",
+            "donor_en": "Nour Al-Din Abu Dor Hamad"
+          },
+          {
+            "donor": "لروح الوالد سالم سليمان",
+            "amount": 100000,
+            "label": "100 ألف",
+            "donor_en": "In memory of the father, Salem Suleiman"
           }
         ]
       },
