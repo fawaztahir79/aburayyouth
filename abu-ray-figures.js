@@ -22,6 +22,8 @@
   function raisedOf(log) { return log.reduce(function (s, x) { return s + x.amount; }, 0); }
   function goalOf(d) { return Number(d && d.goal) || 0; }
   function pctOf(raised, goal) { return goal > 0 ? Math.min(100, (raised / goal) * 100) : 0; }
+  // الإجمالي كاملًا بفواصل الآلاف، كما في صفحة التبرعات: 2580000 ← "2,580,000"
+  function exact(n) { return Number(n).toLocaleString("en-US"); }
   function pctText(pct) { return pct >= 10 ? Math.round(pct) + "%" : (Math.round(pct * 10) / 10) + "%"; }
-  window.ABURAY_FIGURES = { human: human, donationLog: donationLog, raisedOf: raisedOf, goalOf: goalOf, pctOf: pctOf, pctText: pctText, billions: billions };
+  window.ABURAY_FIGURES = { human: human, donationLog: donationLog, raisedOf: raisedOf, goalOf: goalOf, pctOf: pctOf, pctText: pctText, billions: billions, exact: exact };
 })();

@@ -22,3 +22,5 @@ jobs:
         run: node scripts/test-villages.mjs
       - name: Donor names in both languages
         run: node scripts/check-donors.mjs
+      - name: Assistant covers every initiative
+        run: node scripts/check-assistant.mjs

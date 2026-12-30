@@ -1,30 +1,89 @@
-/* abu-ray-assistant.js — مساعد الإجابات الجاهزة لموقع أبو رأي.
-   إجابات ثابتة معتمدة فقط؛ لا ذكاء اصطناعي، لا تخزين، لا إرسال بيانات، لا طلبات خارجية.
-   الطلب الوحيد: data/initiatives.json من نفس النطاق، عند فتح Q2 أو Q5 فقط. */
+/* abu-ray-assistant.js — مساعد «اسأل أبوراي» والشريط العائم الموحّد.
+   إجابات جاهزة معتمدة فقط؛ لا ذكاء اصطناعي، لا خادم، لا تخزين، لا إرسال بيانات.
+   الطلب الوحيد: data/initiatives.json من نفس النطاق، عند فتح سؤال في موضوع مبادرة.
+   كل رقم وحساب واسم صاحب حساب ورابط قروب وعدد مساهمين يُقرأ وقت العرض من البيانات
+   بمعرّف المبادرة الثابت (id)، لا بترتيبها. النصوص في abu-ray-assistant-content.js.
+   يفحص المواكبة: node scripts/check-assistant.mjs */
 (function () {
   "use strict";
-  var VERSION = "20261216-1";
+  var VERSION = "20261230-1";
   var ROOT_ID = "abu-ray-assistant-root";
-  // مفتاح ثابت مقترح، لم يُضف بعد إلى data/initiatives.json (بانتظار اعتماد فواز)
-  var INITIATIVE_KEY = "abu-ray-solar";
-  var DONATE_URL = "https://abu-ray.com/donations.html#init-1";
-  var WA_URL = "https://wa.me/249912469556"; // الرقم الرسمي لاستقبال الإيصالات، كما هو في الموقع
   var IMG_URL = "images/abu-ray-assistant-robot.webp";
   var DATA_URL = "data/initiatives.json";
-  var QN = ["1", "2", "3", "4", "5", "6", "7", "8"];
+  // روابط داخلية ثابتة وروابط التواصل الرسمية الحالية في الموقع (الاستثناء المسموح في القاعدة 1)
+  var LINKS = {
+    donations: "donations.html",
+    initList: "donations.html#init-title",
+    villages: "index.html#villages",
+    form: "form.html",
+    abutama: "abutama.html",
+    wa: "https://wa.me/249912469556",              // واتساب الموقع العام كما هو في الموقع
+    fb: "https://www.facebook.com/share/g/1E6NHGtmCt/" // قروب فيسبوك المعروض في الصفحة الرئيسية
+  };
 
   if (document.getElementById(ROOT_ID)) return; // منع الحقن المكرر
   var C = window.ABURAY_ASSISTANT_CONTENT, F = window.ABURAY_FIGURES;
-  if (!C || !F) return;
+  if (!C || !F || !C.topics) return;
   var lang = window.ABURAY_LANG === "en" ? "en" : "ar";
   var isRTL = lang === "ar";
-  var S = C[lang];
+  var S = C[lang], U = S.ui;
+  var topicByKey = {};
+  C.topics.forEach(function (t) { topicByKey[t.key] = t; });
 
   function el(tag, cls, text) {
     var e = document.createElement(tag);
     if (cls) e.className = cls;
     if (text != null) e.textContent = text;
     return e;
+  }
+  function link(cls, text, href, external) {
+    var a = el("a", "abu-ray-assistant-btn " + cls, text);
+    a.href = href;
+    if (external) {
+      a.target = "_blank";
+      a.rel = "noopener";
+      a.append(el("span", "abu-ray-assistant-sr", " " + U.newTab));
+    }
+    return a;
+  }
+
+  // ---- البيانات: قراءة وقت العرض بالمعرّف ----
+  function loadData() {
+    return fetch(DATA_URL, { cache: "no-cache", credentials: "same-origin" })
+      .then(function (r) { if (!r.ok) throw new Error("http " + r.status); return r.json(); });
+  }
+  function initiativeView(json, id) {
+    var items = json && Array.isArray(json.initiatives) ? json.initiatives : [];
+    var idx = -1;
+    items.some(function (it, i) { if (it && it.id === id) { idx = i; return true; } return false; });
+    if (idx < 0) return null;
+    var it = items[idx], d = it.donations || {};
+    if (!Array.isArray(d.log)) return null;
+    var log = F.donationLog(d), raised = F.raisedOf(log), goal = F.goalOf(d);
+    var unit = lang === "en" ? "SDG" : (d.currency || "جنيه سوداني");
+    var units = lang === "en" ? { billion: " billion", million: " million" } : { billion: " مليار", million: " مليون" };
+    var human = function (n) { return F.human(n, units); };
+    var accts = lang === "en" && Array.isArray(it.bankAccounts_en) ? it.bankAccounts_en : it.bankAccounts;
+    accts = (Array.isArray(accts) ? accts : []).filter(function (a) { return a && a.value; });
+    return {
+      anchor: "init-" + (idx + 1), // رابط القسم كما تبنيه صفحة التبرعات (موضع المعرّف)
+      raised: d.showExactTotal ? F.exact(raised) + " " + unit + " (" + human(raised) + ")" : human(raised) + " " + unit,
+      goal: goal > 0 ? human(goal) + " " + unit : null,
+      pct: goal > 0 ? F.pctText(F.pctOf(raised, goal)) : null,
+      count: String(log.length),
+      accounts: accts,
+      group: typeof it.whatsappGroup === "string" && /^https:\/\/chat\.whatsapp\.com\//.test(it.whatsappGroup) ? it.whatsappGroup : null
+    };
+  }
+  function fill(text, v) {
+    var a = v.accounts[0] || {};
+    var vals = { raised: v.raised, goal: v.goal, pct: v.pct, count: v.count, bank: a.bank, account: a.value, holder: a.holder };
+    var missing = false;
+    var out = text.replace(/\{(raised|goal|pct|count|bank|account|holder)\}/g, function (_, k) {
+      if (vals[k] == null || vals[k] === "") { missing = true; return ""; }
+      return vals[k];
+    });
+    return missing ? null : out;
   }
 
   // ---- بناء الواجهة ----
@@ -34,6 +93,8 @@
   root.setAttribute("lang", lang);
   root.setAttribute("dir", isRTL ? "rtl" : "ltr");
 
+  // الشريط العائم الموحّد: اسأل أبوراي، تبرّع الآن، واتساب (بهذا الترتيب في اللغتين)
+  var dock = el("div", "abu-ray-assistant-dock");
   var launch = el("button", "abu-ray-assistant-launch");
   launch.type = "button";
   launch.setAttribute("aria-expanded", "false");
@@ -45,7 +106,20 @@
   icon.height = 41;
   icon.className = "abu-ray-assistant-icon";
   icon.decoding = "async";
-  launch.append(icon, el("span", "abu-ray-assistant-label", S.ui.launch));
+  launch.append(icon, el("span", "abu-ray-assistant-label", U.launch));
+  var dockDonate = el("a", "abu-ray-assistant-dock-btn abu-ray-assistant-dock-donate", U.dockDonate);
+  dockDonate.href = LINKS.initList;
+  dock.append(launch, dockDonate);
+  // زر واتساب في الشريط فقط حيث يظهر زر واتساب العائم اليوم، وبنفس رابطه
+  var origWa = document.querySelector(".floating-wa a[href]");
+  if (origWa) {
+    var dockWa = el("a", "abu-ray-assistant-dock-btn abu-ray-assistant-dock-wa", U.dockWa);
+    dockWa.href = origWa.getAttribute("href");
+    dockWa.target = "_blank";
+    dockWa.rel = "noopener";
+    dockWa.setAttribute("aria-label", U.dockWaAria + " " + U.newTab);
+    dock.append(dockWa);
+  }
 
   var panel = el("div", "abu-ray-assistant-panel");
   panel.id = "abu-ray-assistant-panel";
@@ -55,196 +129,305 @@
   panel.hidden = true;
 
   var head = el("div", "abu-ray-assistant-head");
-  var heading = el("h2", "abu-ray-assistant-title", S.ui.heading);
+  var heading = el("h2", "abu-ray-assistant-title", U.heading);
   heading.id = "abu-ray-assistant-heading";
   heading.tabIndex = -1;
   var closeBtn = el("button", "abu-ray-assistant-close", "×");
   closeBtn.type = "button";
-  closeBtn.setAttribute("aria-label", S.ui.close);
+  closeBtn.setAttribute("aria-label", U.close);
   head.append(heading, closeBtn);
 
-  var listView = el("div", "abu-ray-assistant-list-view");
-  var list = el("ul", "abu-ray-assistant-list");
-  var qButtons = {};
-  QN.forEach(function (q) {
-    var li = el("li");
-    var b = el("button", "abu-ray-assistant-q", S.q[q].label);
-    b.type = "button";
-    b.setAttribute("data-q", q);
-    b.addEventListener("click", function () { showAnswer(q, b); });
-    qButtons[q] = b;
-    li.append(b);
-    list.append(li);
-  });
-  listView.append(list);
+  var back = el("button", "abu-ray-assistant-back", (isRTL ? "→ " : "← ") + U.back);
+  back.type = "button";
+  back.hidden = true;
 
+  // قائمة المواضيع
+  var topicsView = el("div", "abu-ray-assistant-topics-view");
+  var topicList = el("ul", "abu-ray-assistant-list");
+  var topicButtons = {};
+  C.topics.forEach(function (t) {
+    var li = el("li");
+    var b = el("button", "abu-ray-assistant-q abu-ray-assistant-topic", S.topics[t.key].label);
+    b.type = "button";
+    b.setAttribute("data-topic", t.key);
+    b.addEventListener("click", function () { showTopic(t.key); });
+    topicButtons[t.key] = b;
+    li.append(b);
+    topicList.append(li);
+  });
+  topicsView.append(topicList);
+
+  // أسئلة موضوع
+  var questionsView = el("div", "abu-ray-assistant-questions-view");
+  questionsView.hidden = true;
+  var topicTitle = el("h3", "abu-ray-assistant-qtitle");
+  topicTitle.tabIndex = -1;
+  var qList = el("ul", "abu-ray-assistant-list");
+  questionsView.append(topicTitle, qList);
+
+  // إجابة
   var answerView = el("div", "abu-ray-assistant-answer-view");
   answerView.hidden = true;
-  var back = el("button", "abu-ray-assistant-back", (isRTL ? "→ " : "← ") + S.ui.back);
-  back.type = "button";
   var qTitle = el("h3", "abu-ray-assistant-qtitle");
   qTitle.tabIndex = -1;
   var answer = el("div", "abu-ray-assistant-answer");
   answer.setAttribute("aria-live", "polite");
   var actions = el("div", "abu-ray-assistant-actions");
-  answerView.append(back, qTitle, answer, actions);
+  var status = el("p", "abu-ray-assistant-sr");
+  status.setAttribute("role", "status");
+  answerView.append(qTitle, answer, actions, status);
 
   var body = el("div", "abu-ray-assistant-body");
-  body.append(listView, answerView);
+  body.append(back, topicsView, questionsView, answerView);
   panel.append(head, body);
-  root.append(panel, launch);
+  root.append(panel, dock);
 
-  // ---- الأرقام: قراءة عند فتح Q2 أو Q5 فقط ----
-  function loadFigures() {
-    return fetch(DATA_URL, { cache: "no-cache", credentials: "same-origin" })
-      .then(function (r) { if (!r.ok) throw new Error("http " + r.status); return r.json(); })
-      .then(function (json) {
-        var items = json && Array.isArray(json.initiatives) ? json.initiatives : [];
-        var item = items.find(function (i) { return i && i.id === INITIATIVE_KEY; });
-        if (!item || !item.donations) return null;            // مفتاح غير موجود: غير متاح
-        var d = item.donations;
-        var goal = F.goalOf(d);
-        if (!(goal > 0) || !Array.isArray(d.log)) return null; // هدف أو سجل غير صالح: غير متاح
-        var log = F.donationLog(d);                            // صفر تبرعات = قيمة صحيحة
-        var raised = F.raisedOf(log);
-        return {
-          collected: F.billions(raised),
-          percentage: F.pctText(F.pctOf(raised, goal)).replace("%", ""),
-          target: F.billions(goal),
-          remaining: F.billions(Math.max(0, goal - raised)),
-          contributors: String(log.length)
-        };
-      });
+  // ---- التنقل ----
+  var view = "topics", curTopic = null, curQ = null, token = 0;
+  var qButtons = {};
+  function setView(v) {
+    view = v;
+    topicsView.hidden = v !== "topics";
+    questionsView.hidden = v !== "questions";
+    answerView.hidden = v !== "answer";
+    back.hidden = v === "topics";
   }
-  function fill(text, vals) {
-    return text.replace(/\[(collected|percentage|target|remaining|contributors)\]/g,
-      function (_, k) { return vals[k]; });
+  function showTopics(focusKey) {
+    token++;
+    curTopic = null; curQ = null;
+    setView("topics");
+    if (focusKey && topicButtons[focusKey]) topicButtons[focusKey].focus();
+  }
+  function showTopic(key, focusQ) {
+    token++;
+    var t = topicByKey[key], T = S.topics[key];
+    curTopic = key; curQ = null;
+    topicTitle.textContent = T.label;
+    qList.textContent = "";
+    qButtons = {};
+    t.questions.forEach(function (q) {
+      var li = el("li");
+      var b = el("button", "abu-ray-assistant-q", T.q[q.id].label);
+      b.type = "button";
+      b.setAttribute("data-q", q.id);
+      b.addEventListener("click", function () {
+        if (q.goto) showTopic(q.goto); else showAnswer(key, q.id);
+      });
+      qButtons[q.id] = b;
+      li.append(b);
+      qList.append(li);
+    });
+    setView("questions");
+    if (focusQ && qButtons[focusQ]) qButtons[focusQ].focus(); else topicTitle.focus();
+  }
+  function questionOf(key, id) {
+    var found = null;
+    topicByKey[key].questions.some(function (q) { if (q.id === id) { found = q; return true; } return false; });
+    return found;
+  }
+  function showAnswer(key, id) {
+    var my = ++token;
+    var t = topicByKey[key];
+    curTopic = key; curQ = id;
+    qTitle.textContent = S.topics[key].q[id].label;
+    answer.textContent = "";
+    actions.textContent = "";
+    status.textContent = "";
+    setView("answer");
+    qTitle.focus();
+    if (!t.initiative) { renderAnswer(key, id, undefined); return; }
+    answer.setAttribute("aria-busy", "true");
+    answer.append(el("p", "abu-ray-assistant-loading", U.loading));
+    loadData()
+      .then(function (json) { if (my === token) renderAnswer(key, id, initiativeView(json, t.initiative)); })
+      .catch(function () { if (my === token) renderAnswer(key, id, null); });
   }
 
   // ---- العرض ----
-  function renderAnswer(q, vals) {
-    var item = S.q[q];
-    var paras = [];
-    if (q === "2") {
-      paras.push(vals ? fill(item.fig, vals) : S.ui.fallbackFigures);
-      paras.push(item.rest);
-    } else if (q === "5") {
-      paras.push(item.fig);
-      paras.push(vals ? fill(item.rest, vals) : S.ui.fallbackTarget);
-    } else {
-      paras.push(item.body);
-    }
+  // data: undefined = موضوع لا يقرأ البيانات، null = تعذّرت القراءة، كائن = بيانات المبادرة
+  function renderAnswer(key, id, data) {
+    var t = topicByKey[key], q = questionOf(key, id), item = S.topics[key].q[id];
+    var failed = data === null;
     answer.textContent = "";
     answer.setAttribute("aria-busy", "false");
-    paras.forEach(function (t) { answer.append(el("p", null, t)); });
-    answer.append(el("p", "abu-ray-assistant-closing", item.closing));
     actions.textContent = "";
-    if (item.donate) {
-      var d = el("a", "abu-ray-assistant-btn abu-ray-assistant-btn-donate", S.ui.donate);
-      d.href = DONATE_URL;
-      actions.append(d);
+    var fallbackShown = false;
+    function showFallback() {
+      if (fallbackShown) return;
+      fallbackShown = true;
+      failed = true;
+      answer.append(el("p", "abu-ray-assistant-fallback", U.fallback));
     }
-    if (item.wa) {
-      var w = el("a", "abu-ray-assistant-btn abu-ray-assistant-btn-wa", S.ui.wa);
-      w.href = WA_URL;
-      w.target = "_blank";
-      w.rel = "noopener";
-      actions.append(w);
+    item.paras.forEach(function (p) {
+      if (typeof p === "string") { answer.append(el("p", null, p)); return; }
+      if (p.note) { answer.append(el("p", "abu-ray-assistant-note", p.note)); return; }
+      if (p.fig) {
+        var txt = data ? fill(p.fig, data) : null;
+        if (txt) answer.append(el("p", null, txt)); else showFallback();
+      }
+    });
+    // الحسابات: مصفوفة bankAccounts كاملة للمبادرة نفسها، بزر نسخ لكل حساب
+    if (q.accounts && data && !failed && data.accounts.length) {
+      var ul = el("ul", "abu-ray-assistant-accounts");
+      data.accounts.forEach(function (a) {
+        var li = el("li", "abu-ray-assistant-account");
+        li.append(el("strong", null, a.bank || ""));
+        var row = el("div", "abu-ray-assistant-account-row");
+        var label = el("span", "abu-ray-assistant-account-label", (a.label ? a.label + ": " : ""));
+        var num = el("bdi", "abu-ray-assistant-account-num", a.value);
+        label.append(num);
+        var copy = el("button", "abu-ray-assistant-btn abu-ray-assistant-btn-copy", U.copy);
+        copy.type = "button";
+        copy.setAttribute("aria-label", U.copy + " " + a.value);
+        copy.addEventListener("click", function () {
+          copyText(a.value).then(function () {
+            copy.textContent = U.copied;
+            status.textContent = U.copied;
+            setTimeout(function () { copy.textContent = U.copy; }, 2000);
+          });
+        });
+        row.append(label, copy);
+        li.append(row);
+        if (a.holder) li.append(el("span", "abu-ray-assistant-account-holder", U.holder + a.holder));
+        ul.append(li);
+      });
+      answer.append(ul);
+    }
+    if (t.closing && !failed) answer.append(el("p", "abu-ray-assistant-closing", U.closing));
+    var hasDonations = false;
+    (q.actions || []).forEach(function (act) {
+      var kind = act.split(":")[0], labelKey = act.split(":")[1];
+      if (kind === "page") {
+        if (data && !failed) actions.append(link("abu-ray-assistant-btn-donate", U.page, LINKS.donations + "#" + data.anchor));
+      } else if (kind === "group") {
+        if (data && !failed && data.group) actions.append(link("abu-ray-assistant-btn-wa", U[labelKey], data.group, true));
+      } else if (kind === "share") {
+        if (data && !failed) {
+          var sb = el("button", "abu-ray-assistant-btn abu-ray-assistant-btn-share", U.share);
+          sb.type = "button";
+          var url = new URL(LINKS.donations + "#" + data.anchor, location.href).href;
+          sb.addEventListener("click", function () {
+            if (navigator.share) {
+              navigator.share({ title: S.topics[key].label, url: url }).catch(function () {});
+            } else {
+              copyText(url).then(function () { status.textContent = U.shared; sb.textContent = U.shared; setTimeout(function () { sb.textContent = U.share; }, 2000); });
+            }
+          });
+          actions.append(sb);
+        }
+      } else if (kind === "wa") {
+        actions.append(link("abu-ray-assistant-btn-wa", U.wa, LINKS.wa, true));
+      } else if (kind === "fb") {
+        actions.append(link("abu-ray-assistant-btn-sec", U.fb, LINKS.fb, true));
+      } else if (kind === "donations") {
+        hasDonations = true;
+        actions.append(link("abu-ray-assistant-btn-donate", U.donations, LINKS.donations));
+      } else if (kind === "villages" || kind === "form" || kind === "abutama") {
+        actions.append(link("abu-ray-assistant-btn-donate", U[kind], LINKS[kind]));
+      }
+    });
+    // عند تعذّر البيانات يبقى زر صفحة التبرعات وحده بدل أزرار المبادرة
+    if (t.initiative && failed && !hasDonations) {
+      actions.append(link("abu-ray-assistant-btn-donate", U.donations, LINKS.donations));
     }
   }
-
-  var lastQ = null;
-  function showAnswer(q, fromBtn) {
-    lastQ = q;
-    listView.hidden = true;
-    answerView.hidden = false;
-    qTitle.textContent = S.q[q].label;
-    answer.textContent = "";
-    if (q === "2" || q === "5") {
-      answer.setAttribute("aria-busy", "true");
-      loadFigures()
-        .then(function (vals) { if (lastQ === q) renderAnswer(q, vals); })
-        .catch(function () { if (lastQ === q) renderAnswer(q, null); });
-    } else {
-      renderAnswer(q, null);
+  function copyText(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(text).catch(function () { return legacyCopy(text); });
     }
-    qTitle.focus();
+    return legacyCopy(text);
   }
-  function showList() {
-    answerView.hidden = true;
-    listView.hidden = false;
-    lastQ = null;
+  function legacyCopy(text) {
+    return new Promise(function (resolve, reject) {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      panel.append(ta);
+      ta.select();
+      var ok = false;
+      try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+      ta.remove();
+      ok ? resolve() : reject(new Error("copy"));
+    });
   }
 
   // ---- فتح وإغلاق ----
   function isOpen() { return !panel.hidden; }
-  // اللوحة تبدأ أسفل الترويسة حتى لا تغطي زر الوضع الليلي وروابط الرأس
+  function dockHeight() { return dock.getBoundingClientRect().height || 0; }
+  // اللوحة بين الترويسة والشريط، حتى لا تغطي زر الوضع الليلي وروابط الرأس
   function layoutPanel() {
     var hdr = document.querySelector("header") || document.querySelector("nav");
-    var top = hdr ? Math.max(0, hdr.getBoundingClientRect().bottom) + 8 : 16;
+    var top = hdr ? Math.max(0, hdr.getBoundingClientRect().bottom) + 8 : 12;
+    var bottom = dockHeight() + 8;
     root.style.setProperty("--abu-ray-assistant-top", top + "px");
-    var lr = launch.getBoundingClientRect();
-    panel.style.maxHeight = Math.max(140, lr.top - top - 10) + "px";
+    root.style.setProperty("--abu-ray-assistant-bottom", bottom + "px");
+    panel.style.maxHeight = Math.max(160, window.innerHeight - top - bottom) + "px";
   }
-  // زر ثابت موجود (مثل زر "تبرّع الآن" المتحرك): يرفع المساعد فوقه بدل تغطيته
-  function avoidFixedControls() {
-    root.style.bottom = "";
-    var ctrl = [document.getElementById("stickyGive"), document.querySelector(".floating-wa")];
-    var lr = launch.getBoundingClientRect();
-    ctrl.forEach(function (c) {
-      if (!c || c.getClientRects().length === 0) return;
-      var r = c.getBoundingClientRect();
-      var overlaps = !(r.right <= lr.left || lr.right <= r.left || r.bottom <= lr.top || lr.bottom <= r.top);
-      if (overlaps) root.style.bottom = (window.innerHeight - r.top + 10) + "px";
-    });
-  }
-  function relayout() { avoidFixedControls(); if (isOpen()) layoutPanel(); }
-  window.addEventListener("resize", relayout);
-  window.addEventListener("scroll", relayout, { passive: true });
   function open() {
-    showList();
+    showTopics();
+    root.classList.add("is-open");
+    root.classList.remove("is-tucked");
     panel.hidden = false;
     launch.setAttribute("aria-expanded", "true");
     layoutPanel();
     heading.focus();
   }
-  function close(restoreFocus) {
+  function close() {
     if (!isOpen()) return;
+    token++;
     panel.hidden = true;
+    root.classList.remove("is-open");
     launch.setAttribute("aria-expanded", "false");
-    if (restoreFocus !== false) launch.focus();
+    launch.focus();
   }
 
   launch.addEventListener("click", function () { isOpen() ? close() : open(); });
   closeBtn.addEventListener("click", function () { close(); });
   back.addEventListener("click", function () {
-    var q = lastQ;
-    showList();
-    if (q && qButtons[q]) qButtons[q].focus();
+    if (view === "answer" && curTopic) showTopic(curTopic, curQ);
+    else showTopics(curTopic);
   });
   document.addEventListener("keydown", function (e) {
     if (isOpen() && e.key === "Escape") { e.preventDefault(); close(); }
   });
-  // الضغط خارج اللوحة يغلقها ويعيد التركيز إلى الزر
-  // (click بدلًا من pointerdown: تغيير التركيز بالنقر يحدث بعد pointerdown فيُفقد التركيز)
+  // الضغط خارج اللوحة يغلقها ويعيد التركيز إلى زر «اسأل أبوراي»
   document.addEventListener("click", function (e) {
     if (isOpen() && !root.contains(e.target)) close();
   }, true);
-  // حبس Tab داخل اللوحة أثناء فتحها
-  panel.addEventListener("keydown", function (e) {
-    if (e.key !== "Tab") return;
+  // حبس Tab داخل اللوحة وزر الفتح أثناء الفتح
+  root.addEventListener("keydown", function (e) {
+    if (e.key !== "Tab" || !isOpen()) return;
     var items = Array.prototype.filter.call(
-      panel.querySelectorAll("button, a[href]"),
+      root.querySelectorAll(".abu-ray-assistant-panel button, .abu-ray-assistant-panel a[href], .abu-ray-assistant-launch"),
       function (n) { return n.getClientRects().length > 0; });
     if (!items.length) return;
     var first = items[0], last = items[items.length - 1];
-    if (e.shiftKey && (document.activeElement === first || document.activeElement === panel)) {
+    if (e.shiftKey && (document.activeElement === first || !root.contains(document.activeElement))) {
       e.preventDefault(); last.focus();
     } else if (!e.shiftKey && document.activeElement === last) {
       e.preventDefault(); first.focus();
     }
   });
 
+  // ---- الشريط: ينكمش عند التمرير لأسفل ويعود عند التوقف أو التمرير لأعلى ----
+  var lastY = window.scrollY || 0, idle = null;
+  function untuck() { root.classList.remove("is-tucked"); }
+  window.addEventListener("scroll", function () {
+    var y = window.scrollY || 0;
+    if (!isOpen() && !dock.contains(document.activeElement)) {
+      if (y > lastY + 4 && y > 80) root.classList.add("is-tucked");
+      else if (y < lastY - 4) untuck();
+    }
+    lastY = y;
+    clearTimeout(idle);
+    idle = setTimeout(untuck, 700);
+  }, { passive: true });
+  dock.addEventListener("focusin", untuck);
+  window.addEventListener("resize", function () { if (isOpen()) layoutPanel(); });
+
   document.body.append(root);
-  relayout();
+  // الأزرار العائمة القديمة تُخفى لأن الشريط يحل محلها (لا تُحذف من الصفحة)
+  document.documentElement.classList.add("abu-ray-dock-on");
 })();

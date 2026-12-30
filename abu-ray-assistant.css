@@ -1,26 +1,58 @@
-/* abu-ray-assistant.css — كل الأصناف مسبوقة بـ abu-ray-assistant- */
-.abu-ray-assistant { position: fixed; right: max(14px, env(safe-area-inset-right)); bottom: max(14px, env(safe-area-inset-bottom)); z-index: 15; font-family: inherit; }
+/* abu-ray-assistant.css — كل الأصناف مسبوقة بـ abu-ray-assistant- ؛ الألوان من متغيرات الموقع فتتبع الوضعين فورًا */
+.abu-ray-assistant { font-family: inherit; }
 .abu-ray-assistant [hidden] { display: none !important; }
-.abu-ray-assistant-launch { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 4px 14px 4px 6px; border: 1px solid var(--line-strong, #c7bda9); border-radius: 999px; background: var(--card, #fff); color: var(--green, #1f4d2b); font: inherit; font-weight: 700; font-size: 14px; box-shadow: var(--shadow, 0 16px 45px rgba(58,40,34,.12)); cursor: pointer; }
-.abu-ray-assistant-icon { width: 42px; height: auto; display: block; }
-.abu-ray-assistant-launch:focus-visible, .abu-ray-assistant-q:focus-visible, .abu-ray-assistant-btn:focus-visible, .abu-ray-assistant-close:focus-visible, .abu-ray-assistant-back:focus-visible { outline: 3px solid var(--gold, #c9a24d); outline-offset: 2px; }
-.abu-ray-assistant-panel { position: fixed; top: var(--abu-ray-assistant-top, 96px); right: max(14px, env(safe-area-inset-right)); width: min(340px, calc(100vw - 28px)); max-height: calc(100vh - 140px); overflow: auto; padding: 14px; border: 1px solid var(--line, #dccfb6); border-radius: 16px; background: var(--card, #fff); color: var(--ink, #3a2822); box-shadow: var(--shadow, 0 16px 45px rgba(58,40,34,.12)); }
-.abu-ray-assistant-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+
+/* الأزرار العائمة القديمة يحل محلها الشريط الموحّد */
+html.abu-ray-dock-on #stickyGive, html.abu-ray-dock-on .floating-wa { display: none !important; }
+/* مسافة ثابتة أسفل الصفحة حتى لا يغطي الشريط آخر المحتوى (ثابتة، فلا قفز عند الانكماش) */
+html.abu-ray-dock-on body { padding-bottom: calc(68px + env(safe-area-inset-bottom)); }
+
+/* ---- الشريط السفلي الموحّد ---- */
+.abu-ray-assistant-dock { position: fixed; z-index: 30; left: 0; right: 0; bottom: 0; display: flex; align-items: center; justify-content: center; gap: 8px; box-sizing: border-box; padding: 8px max(10px, env(safe-area-inset-right)) calc(8px + env(safe-area-inset-bottom)) max(10px, env(safe-area-inset-left)); background: var(--card, #fff); border-top: 1px solid var(--line, #dccfb6); box-shadow: 0 -6px 18px rgba(0,0,0,.08); transition: transform .25s ease; }
+.abu-ray-assistant.is-tucked .abu-ray-assistant-dock { transform: translateY(110%); }
+.abu-ray-assistant.is-open .abu-ray-assistant-dock-btn { display: none; }
+.abu-ray-assistant-launch, .abu-ray-assistant-dock-btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; min-width: 0; flex: 0 1 auto; box-sizing: border-box; padding: 4px 14px; border-radius: 999px; font: inherit; font-weight: 700; font-size: 14px; line-height: 1.25; text-align: center; text-decoration: none; cursor: pointer; overflow-wrap: anywhere; }
+.abu-ray-assistant-launch { padding-inline-start: 6px; border: 1px solid var(--line-strong, #c7bda9); background: var(--card, #fff); color: var(--green, #1f4d2b); }
+.abu-ray-assistant-icon { width: 32px; height: auto; display: block; flex: 0 0 auto; }
+.abu-ray-assistant-dock-donate { border: 0; background: var(--gold, #c9a24d); color: var(--on-gold, #173b2a); }
+/* #17834a: نص أبيض بتباين 4.79:1 */
+.abu-ray-assistant-dock-wa { border: 0; background: #17834a; color: #fff; }
+@media (max-width: 380px) {
+  .abu-ray-assistant-dock { gap: 5px; padding-left: max(6px, env(safe-area-inset-left)); padding-right: max(6px, env(safe-area-inset-right)); }
+  .abu-ray-assistant-launch, .abu-ray-assistant-dock-btn { font-size: 12.5px; padding: 4px 9px; gap: 4px; }
+  .abu-ray-assistant-launch { padding-inline-start: 4px; }
+  .abu-ray-assistant-icon { width: 26px; }
+}
+
+/* ---- اللوحة ---- */
+.abu-ray-assistant-panel { position: fixed; z-index: 31; top: var(--abu-ray-assistant-top, 96px); bottom: auto; inset-inline-end: max(12px, env(safe-area-inset-right)); width: min(360px, calc(100vw - 24px)); box-sizing: border-box; max-height: calc(100vh - 160px); overflow: auto; overscroll-behavior: contain; padding: 14px; border: 1px solid var(--line, #dccfb6); border-radius: 16px; background: var(--card, #fff); color: var(--ink, #3a2822); box-shadow: var(--shadow, 0 16px 45px rgba(58,40,34,.12)); }
+.abu-ray-assistant-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
 .abu-ray-assistant-title { margin: 0; font-size: 16px; line-height: 1.4; }
-.abu-ray-assistant-title:focus { outline: none; }
+.abu-ray-assistant-title:focus, .abu-ray-assistant-qtitle:focus { outline: none; }
 .abu-ray-assistant-close { width: 44px; height: 44px; border: 1px solid var(--line-strong, #c7bda9); border-radius: 50%; background: transparent; color: inherit; font: inherit; font-size: 20px; line-height: 1; cursor: pointer; flex: 0 0 auto; }
+.abu-ray-assistant-back { min-height: 44px; padding: 6px 10px; border: 0; background: transparent; color: var(--green, #1f4d2b); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
 .abu-ray-assistant-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 .abu-ray-assistant-q { width: 100%; min-height: 44px; padding: 10px 12px; border: 1px solid var(--line, #dccfb6); border-radius: 10px; background: transparent; color: inherit; font: inherit; font-size: 14px; text-align: start; cursor: pointer; }
+.abu-ray-assistant-topic { font-weight: 700; color: var(--green, #1f4d2b); }
 .abu-ray-assistant-q:hover { border-color: var(--gold, #c9a24d); }
-.abu-ray-assistant-back { min-height: 44px; padding: 6px 10px; border: 0; background: transparent; color: var(--green, #1f4d2b); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
 .abu-ray-assistant-qtitle { margin: 6px 0 8px; font-size: 15px; line-height: 1.5; }
-.abu-ray-assistant-qtitle:focus { outline: none; }
 .abu-ray-assistant-answer p { margin: 0 0 10px; font-size: 14.5px; line-height: 1.85; }
+.abu-ray-assistant-note { padding: 8px 10px; border-radius: 8px; background: var(--bg-fff1d4, #fff1d4); color: var(--tx-49371f, #49371f); font-weight: 700; }
+.abu-ray-assistant-fallback { font-weight: 700; }
+.abu-ray-assistant-loading { color: var(--muted, #6b5a50); }
 .abu-ray-assistant-closing { color: var(--muted, #6b5a50); font-style: normal; }
+.abu-ray-assistant-accounts { list-style: none; margin: 0 0 10px; padding: 0; display: grid; gap: 8px; }
+.abu-ray-assistant-account { padding: 10px 12px; border-radius: 8px; background: var(--surface, #f1e9d8); border-inline-start: 4px solid var(--gold, #c9a24d); font-size: 13.5px; line-height: 1.7; }
+.abu-ray-assistant-account strong { display: block; color: var(--green, #1f4d2b); }
+.abu-ray-assistant-account-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+.abu-ray-assistant-account-num { font-weight: 800; font-size: 16px; letter-spacing: .5px; overflow-wrap: anywhere; }
+.abu-ray-assistant-account-holder { display: block; color: var(--muted, #6b5a50); font-size: 12.5px; }
 .abu-ray-assistant-actions { display: flex; flex-wrap: wrap; gap: 8px; }
-.abu-ray-assistant-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 14px; border-radius: 999px; font-size: 14px; font-weight: 700; text-decoration: none; overflow-wrap: anywhere; }
+.abu-ray-assistant-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; box-sizing: border-box; padding: 8px 14px; border: 0; border-radius: 999px; font: inherit; font-size: 14px; font-weight: 700; text-decoration: none; cursor: pointer; overflow-wrap: anywhere; max-width: 100%; }
 .abu-ray-assistant-btn-donate { background: var(--btn, #1f4d2b); color: #fff; }
-/* #17834a: white text contrast 4.79:1 (WCAG AA for normal text); #1fa855 gives 3.09:1 */
 .abu-ray-assistant-btn-wa { background: #17834a; color: #fff; }
-.abu-ray-assistant-panel, .abu-ray-assistant-launch { max-width: calc(100vw - 28px); }
-@media (prefers-reduced-motion: reduce) { .abu-ray-assistant * { transition: none !important; animation: none !important; } }
+.abu-ray-assistant-btn-copy, .abu-ray-assistant-btn-share { background: var(--btn, #1f4d2b); color: #fff; }
+.abu-ray-assistant-btn-sec { background: transparent; color: var(--green, #1f4d2b); border: 1px solid var(--line-strong, #c7bda9); }
+.abu-ray-assistant-launch:focus-visible, .abu-ray-assistant-dock-btn:focus-visible, .abu-ray-assistant-q:focus-visible, .abu-ray-assistant-btn:focus-visible, .abu-ray-assistant-close:focus-visible, .abu-ray-assistant-back:focus-visible { outline: 3px solid var(--gold, #c9a24d); outline-offset: 2px; }
+.abu-ray-assistant-sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+@media (prefers-reduced-motion: reduce) { .abu-ray-assistant, .abu-ray-assistant * { transition: none !important; animation: none !important; } }
