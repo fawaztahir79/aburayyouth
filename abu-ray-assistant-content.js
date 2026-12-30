@@ -163,7 +163,7 @@ window.ABURAY_ASSISTANT_CONTENT = {
    "shared": "Link copied",
    "villages": "Villages section",
    "form": "Census form",
-   "abutama": "Initiative page (in Arabic)",
+   "abutama": "Initiative page",
    "fb": "Abu Ray Administrative Unit Youth group on Facebook",
    "copy": "Copy account",
    "copied": "Copied",

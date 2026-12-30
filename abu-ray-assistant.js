@@ -322,7 +322,10 @@
       } else if (kind === "donations") {
         hasDonations = true;
         actions.append(link("abu-ray-assistant-btn-donate", U.donations, LINKS.donations));
-      } else if (kind === "villages" || kind === "form" || kind === "abutama") {
+      } else if (kind === "abutama") {
+        // صفحة أبوتامة بلغة المساعد نفسها (النسخة الإنجليزية بمعامل اللغة)
+        actions.append(link("abu-ray-assistant-btn-donate", U[kind], LINKS[kind] + (lang === "en" ? "?lang=en" : "")));
+      } else if (kind === "villages" || kind === "form") {
         actions.append(link("abu-ray-assistant-btn-donate", U[kind], LINKS[kind]));
       }
     });
