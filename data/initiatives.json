@@ -1957,6 +1957,18 @@
             "amount": 50000,
             "label": "50 ألف",
             "donor_en": "Mohamed Al-Dhai Al-Rida"
+          },
+          {
+            "donor": "محمد علي زاكي",
+            "amount": 50000,
+            "label": "50 ألف",
+            "donor_en": "Mohamed Ali Zaki"
+          },
+          {
+            "donor": "سعد ادم الفكي",
+            "amount": 50000,
+            "label": "50 ألف",
+            "donor_en": "Saad Adam Al-Faki"
           }
         ]
       },
