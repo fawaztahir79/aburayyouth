@@ -1607,6 +1607,12 @@
             "amount": 1000000000,
             "label": "1 مليار",
             "donor_en": "Dr. Zakaria, in memory of Al-Hajja Manna Haroun Adam"
+          },
+          {
+            "donor": "باشمهندس غسان النور سليمان",
+            "amount": 100000000,
+            "label": "100 مليون",
+            "donor_en": "Eng. Ghassan Al-Nour Suleiman"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
