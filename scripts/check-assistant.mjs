@@ -102,6 +102,16 @@ for (const t of C.topics) {
   }
 }
 
+// 2ب) كل حساب في أي مبادرة له اسم صاحب حساب في اللغتين، حتى يتحقق المتبرع قبل التحويل
+initiatives.forEach((it, i) => {
+  for (const key of ["bankAccounts", "bankAccounts_en"]) {
+    (Array.isArray(it && it[key]) ? it[key] : []).forEach((a, j) => {
+      if (a && a.value && !(typeof a.holder === "string" && a.holder.trim())) fail(`initiative "${(it && it.id) || i}" ${key}[${j}] (${a.value}): missing account holder name`);
+    });
+  }
+  if (it && Array.isArray(it.bankAccounts) && Array.isArray(it.bankAccounts_en) && it.bankAccounts.length !== it.bankAccounts_en.length) fail(`initiative "${it.id}": bankAccounts and bankAccounts_en have different lengths`);
+});
+
 // 3) لا أرقام ولا حسابات ولا روابط ثابتة في النصوص
 const allStrings = [];
 const walk = (v, path) => {

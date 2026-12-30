@@ -202,7 +202,7 @@ window.ABURAY_ASSISTANT_CONTENT = {
     "q": {
      "about": { "label": "What is the Abu Tama initiative?", "paras": [
       { "note": "Notice: the Abu Tama initiative has not started yet." },
-      "Support for People in Need – Abu Tama village: the initiative has not started yet. It will support people in need in Abu Tama village, as an arm of solidarity and relief for anyone in the area who needs help. Genuine communities are like one body, each part supporting the other." ] }
+      "Support for People in Need – Abu Tama village: it will support people in need in Abu Tama village, as an arm of solidarity and relief for anyone in the area who needs help. Genuine communities are like one body, each part supporting the other." ] }
     }
    },
    "villages": {
