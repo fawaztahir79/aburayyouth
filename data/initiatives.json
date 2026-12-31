@@ -1631,6 +1631,12 @@
             "amount": 100000000,
             "label": "100 مليون",
             "donor_en": "In memory of the mother, Hamra Fadlallah, and the sister, Khalda Musa"
+          },
+          {
+            "donor": "محمد جادالله من (عريس)",
+            "amount": 50000000,
+            "label": "50 مليون",
+            "donor_en": "Mohamed Jadallah from (Arees)"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
