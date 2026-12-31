@@ -1613,6 +1613,12 @@
             "amount": 100000000,
             "label": "100 مليون",
             "donor_en": "Eng. Ghassan Al-Nour Suleiman"
+          },
+          {
+            "donor": "وليد شوتايم",
+            "amount": 100000000,
+            "label": "100 مليون",
+            "donor_en": "Walid Showtime"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
