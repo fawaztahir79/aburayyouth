@@ -2047,6 +2047,12 @@
             "amount": 300000,
             "label": "300 ألف",
             "donor_en": "Mohamed Zaki Hamdan"
+          },
+          {
+            "donor": "مزمل احمد",
+            "amount": 20000,
+            "label": "20 ألف",
+            "donor_en": "Muzamil Ahmed"
           }
         ]
       },
