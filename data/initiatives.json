@@ -1619,6 +1619,18 @@
             "amount": 100000000,
             "label": "100 مليون",
             "donor_en": "Walid Showtime"
+          },
+          {
+            "donor": "عبدالشكور يوسف",
+            "amount": 100000000,
+            "label": "100 مليون",
+            "donor_en": "Abdelshakour Yousif"
+          },
+          {
+            "donor": "لروح الوالدة حمرة فضل الله ولروح اختي خالدة موسى",
+            "amount": 100000000,
+            "label": "100 مليون",
+            "donor_en": "In memory of the mother, Hamra Fadlallah, and the sister, Khalda Musa"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
