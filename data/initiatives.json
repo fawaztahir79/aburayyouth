@@ -2029,6 +2029,12 @@
             "amount": 30000,
             "label": "30 ألف",
             "donor_en": "Adam Mahmoud"
+          },
+          {
+            "donor": "محمد زاكي حمدان",
+            "amount": 300000,
+            "label": "300 ألف",
+            "donor_en": "Mohamed Zaki Hamdan"
           }
         ]
       },
