@@ -2011,6 +2011,18 @@
             "amount": 100000,
             "label": "100 ألف",
             "donor_en": "In memory of the father, Salem Suleiman"
+          },
+          {
+            "donor": "على جمعة على جمعة",
+            "amount": 20000,
+            "label": "20 ألف",
+            "donor_en": "Ali Juma Ali Juma"
+          },
+          {
+            "donor": "ادم محمود",
+            "amount": 30000,
+            "label": "30 ألف",
+            "donor_en": "Adam Mahmoud"
           }
         ]
       },
