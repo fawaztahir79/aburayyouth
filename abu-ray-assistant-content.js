@@ -5,7 +5,7 @@
      topics[].initiative  معرّف المبادرة في البيانات (null لموضوع لا يقرأ البيانات)
      topics[].anchor      رابط قسمها في صفحة التبرعات كما هو منشور؛ يتحقق الفحص أنه يطابق موضعها في البيانات
      questions[].accounts يعرض حسابات المبادرة كلها (bankAccounts) بزر نسخ لكل حساب
-     questions[].actions  الأزرار: page | wa | group:<مفتاح نص الزر> | donations | share | villages | form | abutama | fb
+     questions[].actions  الأزرار: page | wa | group:<مفتاح نص الزر> | donations | share | villages | form | abutama | abutamaGroup | fb
      questions[].goto     ينقل إلى موضوع آخر بدل الإجابة
    في النصوص: نص عادي = ثابت، {fig: "..."} = فيه أرقام من البيانات، {note: "..."} = تنبيه بارز. */
 window.ABURAY_ASSISTANT_CONTENT = {
@@ -43,7 +43,8 @@ window.ABURAY_ASSISTANT_CONTENT = {
    "anchor": null,
    "closing": false,
    "questions": [
-    { "id": "about", "actions": ["abutama"] }
+    { "id": "about", "actions": ["abutama", "abutamaGroup"] },
+    { "id": "group", "actions": ["abutamaGroup"] }
    ]
   },
   {
@@ -87,6 +88,7 @@ window.ABURAY_ASSISTANT_CONTENT = {
    "villages": "قسم القرى",
    "form": "استمارة الحصر",
    "abutama": "صفحة المبادرة",
+   "abutamaGroup": "قروب مبادرة دعم المحتاجين لمنطقة أبوتامة على واتساب",
    "fb": "قروب شباب إدارية أبوراي على فيسبوك",
    "copy": "نسخ الحساب",
    "copied": "تم النسخ",
@@ -125,7 +127,8 @@ window.ABURAY_ASSISTANT_CONTENT = {
     "q": {
      "about": { "label": "ما مبادرة أبوتامة؟", "paras": [
       { "note": "تنبيه: مبادرة أبوتامة لم تبدأ بعد." },
-      "مبادرة دعم المحتاجين – قرية أبوتامة: المبادرة لم تبدأ بعد، وستكون لدعم المحتاجين بقرية أبوتامة ذراعاً للتكافل وإغاثة من يحتاج العون في المنطقة. فالمجتمعات الأصيلة كالجسد الواحد، يشد بعضها أزر بعض." ] }
+      "مبادرة دعم المحتاجين – قرية أبوتامة: المبادرة لم تبدأ بعد، وستكون لدعم المحتاجين بقرية أبوتامة ذراعاً للتكافل وإغاثة من يحتاج العون في المنطقة. فالمجتمعات الأصيلة كالجسد الواحد، يشد بعضها أزر بعض." ] },
+     "group": { "label": "كيف أنضم إلى قروب المبادرة؟", "paras": [ "قروب مبادرة دعم المحتاجين لمنطقة أبوتامة هو «المكتب التنفيذي لي دعم المحتاجين بي قرية ابوتامه» على واتساب." ] }
     }
    },
    "villages": {
@@ -164,6 +167,7 @@ window.ABURAY_ASSISTANT_CONTENT = {
    "villages": "Villages section",
    "form": "Census form",
    "abutama": "Initiative page",
+   "abutamaGroup": "Abu Tama area Support for People in Need initiative WhatsApp group",
    "fb": "Abu Ray Administrative Unit Youth group on Facebook",
    "copy": "Copy account",
    "copied": "Copied",
@@ -202,7 +206,8 @@ window.ABURAY_ASSISTANT_CONTENT = {
     "q": {
      "about": { "label": "What is the Abu Tama initiative?", "paras": [
       { "note": "Notice: the Abu Tama initiative has not started yet." },
-      "Support for People in Need – Abu Tama village: it will support people in need in Abu Tama village, as an arm of solidarity and relief for anyone in the area who needs help. Genuine communities are like one body, each part supporting the other." ] }
+      "Support for People in Need – Abu Tama village: it will support people in need in Abu Tama village, as an arm of solidarity and relief for anyone in the area who needs help. Genuine communities are like one body, each part supporting the other." ] },
+     "group": { "label": "How do I join the initiative's group?", "paras": [ "The Abu Tama area Support for People in Need initiative's WhatsApp group is the Abu Tama village executive office for supporting people in need." ] }
     }
    },
    "villages": {

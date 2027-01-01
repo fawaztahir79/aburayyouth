@@ -6,7 +6,7 @@
    يفحص المواكبة: node scripts/check-assistant.mjs */
 (function () {
   "use strict";
-  var VERSION = "20261230-2";
+  var VERSION = "20270101-1";
   var ROOT_ID = "abu-ray-assistant-root";
   var IMG_URL = "images/abu-ray-assistant-robot.webp";
   var DATA_URL = "data/initiatives.json";
@@ -17,6 +17,7 @@
     villages: "index.html#villages",
     form: "form.html",
     abutama: "abutama.html",
+    abutamaGroup: "https://chat.whatsapp.com/KOTJx06oorZGR2vm1HoqQ4?s=sh&p=a&iam=2", // قروب مبادرة أبوتامة كما في صفحتها
     wa: "https://wa.me/249912469556",              // واتساب الموقع العام كما هو في الموقع
     fb: "https://www.facebook.com/share/g/1E6NHGtmCt/" // قروب فيسبوك المعروض في الصفحة الرئيسية
   };
@@ -325,6 +326,8 @@
       } else if (kind === "abutama") {
         // صفحة أبوتامة بلغة المساعد نفسها (النسخة الإنجليزية بمعامل اللغة)
         actions.append(link("abu-ray-assistant-btn-donate", U[kind], LINKS[kind] + (lang === "en" ? "?lang=en" : "")));
+      } else if (kind === "abutamaGroup") {
+        actions.append(link("abu-ray-assistant-btn-wa", U[kind], LINKS[kind], true));
       } else if (kind === "villages" || kind === "form") {
         actions.append(link("abu-ray-assistant-btn-donate", U[kind], LINKS[kind]));
       }

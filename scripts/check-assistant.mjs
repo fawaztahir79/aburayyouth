@@ -20,7 +20,7 @@ const assistantJs = read("abu-ray-assistant.js");
 const arabic = /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]/;
 const PLACEHOLDERS = new Set(["raised", "goal", "pct", "count", "bank", "account", "holder"]);
 const ACCOUNT_PH = ["bank", "account", "holder"];
-const ACTIONS = new Set(["page", "wa", "group", "donations", "share", "villages", "form", "abutama", "fb"]);
+const ACTIONS = new Set(["page", "wa", "group", "donations", "share", "villages", "form", "abutama", "abutamaGroup", "fb"]);
 const problems = [];
 const fail = (m) => problems.push(m);
 
