@@ -280,6 +280,7 @@ window.ABURAY_DICT = {
  "التواصل والاستفسار": "Contact & enquiries",
  "للتنسيق والاستفسار، تواصل مع لجنة الإعلام عبر واتساب.": "For coordination and enquiries, contact the media committee via WhatsApp.",
  "واتساب لجنة الإعلام ↗": "Media committee WhatsApp ↗",
+ "قروب مبادرة دعم المحتاجين لمنطقة أبوتامة على واتساب ↗": "Abu Tama area Support for People in Need initiative WhatsApp group ↗",
  "← العودة إلى التبرعات والمبادرات": "← Back to donations & initiatives",
  "English": "English",
  "شفافية": "Transparency",
