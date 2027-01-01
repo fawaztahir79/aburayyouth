@@ -2065,6 +2065,18 @@
             "amount": 20000,
             "label": "20 ألف",
             "donor_en": "Muzamil Ahmed"
+          },
+          {
+            "donor": "سليمان آدم محمد (السعادة)",
+            "amount": 20000,
+            "label": "20 ألف",
+            "donor_en": "Suleiman Adam Mohamed (Al-Saada)"
+          },
+          {
+            "donor": "عبدالمطلب عمر منفل",
+            "amount": 50000,
+            "label": "50 ألف",
+            "donor_en": "Abdelmuttalib Omar Manfal"
           }
         ]
       },
