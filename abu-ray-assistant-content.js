@@ -126,8 +126,8 @@ window.ABURAY_ASSISTANT_CONTENT = {
     "label": "مبادرة أبوتامة",
     "q": {
      "about": { "label": "ما مبادرة أبوتامة؟", "paras": [
-      { "note": "تنبيه: مبادرة أبوتامة لم تبدأ بعد." },
-      "مبادرة دعم المحتاجين – قرية أبوتامة: المبادرة لم تبدأ بعد، وستكون لدعم المحتاجين بقرية أبوتامة ذراعاً للتكافل وإغاثة من يحتاج العون في المنطقة. فالمجتمعات الأصيلة كالجسد الواحد، يشد بعضها أزر بعض." ] },
+      { "note": "مبادرة أبوتامة جارية، ومساهمات الأعضاء الشهرية منشورة في صفحتها." },
+      "مبادرة دعم المحتاجين – قرية أبوتامة: المبادرة جارية، وهي لدعم المحتاجين بقرية أبوتامة ذراعاً للتكافل وإغاثة من يحتاج العون في المنطقة. فالمجتمعات الأصيلة كالجسد الواحد، يشد بعضها أزر بعض." ] },
      "group": { "label": "كيف أنضم إلى قروب المبادرة؟", "paras": [ "قروب مبادرة دعم المحتاجين لمنطقة أبوتامة هو «المكتب التنفيذي لي دعم المحتاجين بي قرية ابوتامه» على واتساب." ] }
     }
    },
@@ -205,8 +205,8 @@ window.ABURAY_ASSISTANT_CONTENT = {
     "label": "Abu Tama initiative",
     "q": {
      "about": { "label": "What is the Abu Tama initiative?", "paras": [
-      { "note": "Notice: the Abu Tama initiative has not started yet." },
-      "Support for People in Need – Abu Tama village: it will support people in need in Abu Tama village, as an arm of solidarity and relief for anyone in the area who needs help. Genuine communities are like one body, each part supporting the other." ] },
+      { "note": "The Abu Tama initiative is ongoing, and members' monthly contributions are listed on its page." },
+      "Support for People in Need – Abu Tama village: it supports people in need in Abu Tama village, as an arm of solidarity and relief for anyone in the area who needs help. Genuine communities are like one body, each part supporting the other." ] },
      "group": { "label": "How do I join the initiative's group?", "paras": [ "The Abu Tama area Support for People in Need initiative's WhatsApp group is the Abu Tama village executive office for supporting people in need." ] }
     }
    },

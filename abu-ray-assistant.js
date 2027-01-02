@@ -6,7 +6,7 @@
    يفحص المواكبة: node scripts/check-assistant.mjs */
 (function () {
   "use strict";
-  var VERSION = "20270101-1";
+  var VERSION = "20270102-1";
   var ROOT_ID = "abu-ray-assistant-root";
   var IMG_URL = "images/abu-ray-assistant-robot.webp";
   var DATA_URL = "data/initiatives.json";

@@ -35,6 +35,17 @@
     .ab-group{margin-inline-start:8px;background:transparent;color:var(--green);border:1px solid var(--green)}
     .ab-poster{display:block;width:100%;max-width:760px;margin:0 auto;border:0;padding:0;cursor:zoom-in;border-radius:12px;overflow:hidden;border-bottom:4px solid var(--gold);background:var(--surface);box-shadow:var(--shadow)}
     .ab-poster img{width:100%;height:auto;display:block}
+    .ab-contrib h2{margin-bottom:4px}
+    .ab-contrib .ab-sub{font-size:13px;color:var(--muted);margin:0 0 14px}
+    .ab-month{border-top:1px solid var(--line);padding-top:14px;margin-top:14px}
+    .ab-month:first-of-type{border-top:0;margin-top:0;padding-top:0}
+    .ab-month h3{font:700 17px Cairo;color:var(--brown);margin:0 0 10px}
+    .ab-table{width:100%;border-collapse:collapse;font-size:14px;color:var(--ink)}
+    .ab-table th{font:700 13px Cairo;color:var(--green);text-align:start;padding:8px 6px;border-bottom:2px solid var(--gold)}
+    .ab-table td{padding:8px 6px;border-bottom:1px solid var(--line);line-height:1.7;overflow-wrap:anywhere}
+    .ab-table .n{width:2.5em;color:var(--muted);font-family:'DM Mono',monospace}
+    .ab-table .amt{width:6.5em;text-align:end;font-family:'DM Mono',monospace;white-space:nowrap}
+    .ab-table tfoot td{font-weight:700;color:var(--green);border-bottom:0;border-top:2px solid var(--gold)}
     .ab-back{display:inline-block;margin:30px 0;color:var(--green);font:700 14px Cairo}
     @media (max-width:760px){.ab-grid{grid-template-columns:1fr}}
     #poster-lb{position:fixed;inset:0;z-index:60;background:rgba(15,25,18,.93);display:flex;align-items:center;justify-content:center;padding:40px 12px}
@@ -46,7 +57,7 @@
   <script src="i18n.js"></script>
   <script>(function(){try{var t=localStorage.getItem("aburay-theme");if(t!=="dark"&&t!=="light"){t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
   <script src="theme.js" defer></script>
-<link href="abu-ray-assistant.css?v=20270101-1" rel="stylesheet"/>
+<link href="abu-ray-assistant.css?v=20270102-1" rel="stylesheet"/>
 </head>
 <body>
   <div class="page-shell" id="top">
@@ -62,9 +73,9 @@
 
     <main>
       <section class="ab-hero">
-        <p style="font-weight:700;color:var(--brown);margin-bottom:8px">مبادرة منفعة عامة · الحالة: قادمة</p>
+        <p style="font-weight:700;color:var(--brown);margin-bottom:8px">مبادرة منفعة عامة · الحالة: جارية</p>
         <h1>مبادرة دعم المحتاجين – قرية أبوتامة</h1>
-        <p>المبادرة لم تبدأ بعد، وستكون لدعم المحتاجين بقرية أبوتامة ذراعاً للتكافل وإغاثة من يحتاج العون في المنطقة. فالمجتمعات الأصيلة كالجسد الواحد، يشد بعضها أزر بعض.</p>
+        <p>المبادرة جارية، وهي لدعم المحتاجين بقرية أبوتامة ذراعاً للتكافل وإغاثة من يحتاج العون في المنطقة. فالمجتمعات الأصيلة كالجسد الواحد، يشد بعضها أزر بعض.</p>
       </section>
 
       <button type="button" class="ab-poster" id="abPoster" aria-label="تكبير بوستر المبادرة"><img src="images/abutama-support-poster.webp" alt="بوستر مبادرة دعم المحتاجين بقرية أبوتامة" width="1679" height="937" /></button>
@@ -99,6 +110,39 @@
             <li>الإعلام: جمال محمد الأمين</li>
           </ul>
         </section>
+
+        <section class="ab-card ab-contrib" id="contributions" style="grid-column:1 / -1">
+          <h2 data-en="Members&#39; monthly contributions">مساهمات الأعضاء الشهرية</h2>
+          <p class="ab-sub" data-en="Members&#39; monthly contributions to the account of Ibrahim Adam Al-Sharif. Amounts in thousands of Sudanese pounds.">المساهمات الشهرية في حساب إبراهيم آدم الشارف. المبالغ بالألف جنيه سوداني.</p>
+          <div id="abMonths"></div>
+        </section>
+        <script>
+          /* Monthly contributions. To add a month, add an entry at the top of MONTHS.
+             Every donor needs both name (Arabic) and name_en (English). Amounts are in thousands of SDG. */
+          (function () {
+            var MONTHS = [
+              { ar: "يناير 2027", en: "January 2027", donors: [
+                { name: "ياسر عبد السلام آدم", name_en: "Yasser Abdel Salam Adam", amount: 100 },
+                { name: "محمدين ناصر حماد", name_en: "Mohamedein Nasser Hammad", amount: 100 },
+                { name: "مروان تحاميد", name_en: "Marwan Tahamid", amount: 100 },
+                { name: "حامد إسماعيل", name_en: "Hamid Ismail", amount: 50 }
+              ] }
+            ];
+            var en = window.ABURAY_LANG === "en";
+            var fmt = function (n) { return n.toLocaleString("en-US"); };
+            var esc = function (x) { return String(x).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+            var html = MONTHS.map(function (m) {
+              var total = m.donors.reduce(function (a, d) { return a + d.amount; }, 0);
+              var rows = m.donors.map(function (d, i) {
+                return "<tr><td class=\"n\">" + (i + 1) + "</td><td>" + esc(en ? d.name_en : d.name) + "</td><td class=\"amt\">" + fmt(d.amount) + "</td></tr>";
+              }).join("");
+              return "<div class=\"ab-month\"><h3>" + esc(en ? "Contributions for " + m.en : "مساهمات شهر " + m.ar) + "</h3>" +
+                "<table class=\"ab-table\"><thead><tr><th class=\"n\">#</th><th>" + (en ? "Contributor" : "المساهم") + "</th><th class=\"amt\">" + (en ? "Amount" : "المبلغ") + "</th></tr></thead>" +
+                "<tbody>" + rows + "</tbody><tfoot><tr><td></td><td>" + (en ? "Total (" + m.donors.length + " contributors)" : "الإجمالي (" + m.donors.length + " مساهمين)") + "</td><td class=\"amt\">" + fmt(total) + "</td></tr></tfoot></table></div>";
+            }).join("");
+            document.getElementById("abMonths").innerHTML = html;
+          })();
+        </script>
 
         <section class="ab-card">
           <h2>بيانات الحساب البنكي للتبرع</h2>
@@ -142,8 +186,8 @@
     })();
   </script>
   <script src="visitor-counter.js" defer></script>
-<script src="abu-ray-figures.js?v=20270101-1"></script>
-<script src="abu-ray-assistant-content.js?v=20270101-1"></script>
-<script src="abu-ray-assistant.js?v=20270101-1" defer></script>
+<script src="abu-ray-figures.js?v=20270102-1"></script>
+<script src="abu-ray-assistant-content.js?v=20270102-1"></script>
+<script src="abu-ray-assistant.js?v=20270102-1" defer></script>
 </body>
 </html>
