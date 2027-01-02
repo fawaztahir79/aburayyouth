@@ -6,7 +6,7 @@
    يفحص المواكبة: node scripts/check-assistant.mjs */
 (function () {
   "use strict";
-  var VERSION = "20270102-2";
+  var VERSION = "20270102-3";
   var ROOT_ID = "abu-ray-assistant-root";
   var IMG_URL = "images/abu-ray-assistant-robot.webp";
   var DATA_URL = "data/initiatives.json";
@@ -17,6 +17,7 @@
     villages: "index.html#villages",
     form: "form.html",
     abutama: "abutama.html",
+    abutamaMedia: "https://wa.me/218935264060", // واتساب لجنة الإعلام لأبوتامة كما في صفحتها
     abutamaGroup: "https://chat.whatsapp.com/KOTJx06oorZGR2vm1HoqQ4?s=sh&p=a&iam=2", // قروب مبادرة أبوتامة كما في صفحتها
     wa: "https://wa.me/249912469556",              // واتساب الموقع العام كما هو في الموقع
     fb: "https://www.facebook.com/share/g/1E6NHGtmCt/" // قروب فيسبوك المعروض في الصفحة الرئيسية
@@ -114,16 +115,22 @@
   icon.decoding = "async";
   launch.append(icon, el("span", "abu-ray-assistant-label", U.launch));
   var dockDonate = el("a", "abu-ray-assistant-dock-btn abu-ray-assistant-dock-donate", U.dockDonate);
-  dockDonate.href = LINKS.initList;
+  // صفحة يمكنها أن تحدد وجهة «تبرّع الآن» داخلها: <body data-dock-donate="#معرّف-القسم"> (مثل أبوتامة)
+  var pageDonate = document.body.getAttribute("data-dock-donate");
+  dockDonate.href = /^#[A-Za-z][\w-]*$/.test(pageDonate || "") ? pageDonate : LINKS.initList;
   dock.append(launch, dockDonate);
-  // زر واتساب في الشريط فقط حيث يظهر زر واتساب العائم اليوم، وبنفس رابطه
+  // زر واتساب في الشريط حيث يظهر زر واتساب العائم، وبنفس رابطه؛
+  // أو في صفحة تسمّي زر واتساب خاصًا بها: <body data-dock-wa-from="معرّف-الرابط"> (مثل لجنة الإعلام في أبوتامة)
   var origWa = document.querySelector(".floating-wa a[href]");
-  if (origWa) {
+  var pageWaId = document.body.getAttribute("data-dock-wa-from");
+  var pageWa = pageWaId ? document.getElementById(pageWaId) : null;
+  var waSrc = pageWa && /^https:\/\/wa\.me\//.test(pageWa.getAttribute("href") || "") ? pageWa : origWa;
+  if (waSrc) {
     var dockWa = el("a", "abu-ray-assistant-dock-btn abu-ray-assistant-dock-wa", U.dockWa);
-    dockWa.href = origWa.getAttribute("href");
+    dockWa.href = waSrc.getAttribute("href");
     dockWa.target = "_blank";
     dockWa.rel = "noopener";
-    dockWa.setAttribute("aria-label", U.dockWaAria + " " + U.newTab);
+    dockWa.setAttribute("aria-label", (waSrc === pageWa ? waSrc.textContent.replace(/\s*↗\s*$/, "") : U.dockWaAria) + " " + U.newTab);
     dock.append(dockWa);
   }
 
@@ -347,6 +354,8 @@
           }
         });
         actions.append(ab);
+      } else if (kind === "abutamaMedia") {
+        actions.append(link("abu-ray-assistant-btn-wa", U[kind], LINKS[kind], true));
       } else if (kind === "abutamaGroup") {
         actions.append(link("abu-ray-assistant-btn-wa", U[kind], LINKS[kind], true));
       } else if (kind === "villages" || kind === "form") {

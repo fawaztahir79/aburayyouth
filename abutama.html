@@ -31,8 +31,6 @@
     .ab-card li{font-size:14px;line-height:2;color:var(--ink)}
     .ab-account{background:var(--surface);border-right:4px solid var(--gold);border-radius:6px;padding:14px 16px;font-size:14px;line-height:2;color:var(--ink)}
     .ab-account strong{color:var(--green)}
-    .ab-wa{display:inline-block;margin-top:10px;background:var(--btn);color:#fff;padding:12px 20px;border-radius:8px;text-decoration:none;font:700 14px Cairo}
-    .ab-group{margin-inline-start:8px;background:transparent;color:var(--green);border:1px solid var(--green)}
     .ab-poster{display:block;width:100%;max-width:760px;margin:0 auto;border:0;padding:0;cursor:zoom-in;border-radius:12px;overflow:hidden;border-bottom:4px solid var(--gold);background:var(--surface);box-shadow:var(--shadow)}
     .ab-poster img{width:100%;height:auto;display:block}
     .ab-contrib h2{margin-bottom:4px}
@@ -46,17 +44,26 @@
     .ab-table .n{width:2.5em;color:var(--muted);font-family:'DM Mono',monospace}
     .ab-table .amt{width:6.5em;text-align:end;font-family:'DM Mono',monospace;white-space:nowrap}
     .ab-table tfoot td{font-weight:700;color:var(--green);border-bottom:0;border-top:2px solid var(--gold)}
-    .ab-share{margin:22px auto 0;max-width:760px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
-    .ab-share h2{font:700 16px Cairo;color:var(--green);margin:0 0 10px}
+    /* أزرار بشكل بطاقة مبادرة الطاقة في donations.html (don-cta / pay-row / init-actions) */
+    .ab-cta{margin:0 0 22px;display:flex;flex-direction:column;gap:12px}
+    .don-cta{display:flex;gap:10px;flex-wrap:wrap}
+    .don-cta a,.don-cta button{min-height:44px;flex:1 1 150px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:0 16px;border-radius:6px;font:700 14px Tajawal;cursor:pointer;border:0;text-decoration:none}
+    .don-cta .give-now{background:var(--gold);color:var(--on-gold)}
+    .don-cta .share-wa{background:var(--wa);color:#fff}
+    .don-cta .share-more{background:transparent;border:1px solid var(--green);color:var(--green);flex:0 1 auto}
+    .ab-share-sub{font:600 13px Tajawal;color:var(--muted);margin:0}
     .ab-share-row{display:flex;gap:8px;flex-wrap:wrap}
-    .ab-share-row a,.ab-share-row button{min-height:44px;flex:1 1 130px;display:inline-flex;align-items:center;justify-content:center;padding:0 14px;border-radius:6px;font:700 14px Tajawal;cursor:pointer;border:1px solid var(--green);background:transparent;color:var(--green);text-decoration:none}
-    .ab-share-row .ab-sh-native{background:var(--gold);border-color:var(--gold);color:var(--on-gold)}
-    .ab-share-row .ab-sh-wa{background:var(--wa);border-color:var(--wa);color:#fff}
-    .ab-acc-num{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:8px;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
-    .ab-acc-num span{font:700 23px/1.2 'DM Mono',monospace;color:var(--ink);letter-spacing:1px;direction:ltr;unicode-bidi:plaintext;user-select:all}
-    .ab-copy{min-height:42px;padding:0 18px;border-radius:6px;background:var(--btn);color:#fff;font:700 13px Tajawal;border:0;cursor:pointer;white-space:nowrap}
-    .ab-copy:hover{background:var(--deep)}
-    .ab-copy-msg{flex-basis:100%;font-size:12px;color:var(--muted);min-height:1em}
+    .ab-share-row a,.ab-share-row button{min-height:44px;flex:1 1 110px;display:inline-flex;align-items:center;justify-content:center;padding:0 12px;border-radius:6px;font:700 13px Tajawal;cursor:pointer;border:1px solid var(--green);background:transparent;color:var(--green);text-decoration:none}
+    #abutama-pay{scroll-margin-top:130px}
+    .pay-row{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--bg-fffdf8);border:1px solid var(--line);border-radius:8px;padding:12px 14px;flex-wrap:wrap;margin-top:6px}
+    .pay-num{font:700 23px/1.2 'DM Mono',monospace;color:var(--ink);letter-spacing:1px;direction:ltr;unicode-bidi:plaintext;word-break:break-all}
+    .pay-copy{min-height:42px;padding:0 18px;border-radius:6px;background:var(--btn);color:#fff;font:700 13px Tajawal;border:0;cursor:pointer;white-space:nowrap}
+    .pay-copy:hover{background:var(--deep)}
+    .init-actions{display:flex;gap:10px;flex-wrap:wrap;padding-top:6px}
+    .init-actions a{min-height:44px;display:inline-flex;align-items:center;gap:8px;padding:0 16px;border-radius:6px;font-weight:700;font-size:13px;text-decoration:none}
+    .init-actions a.wa{background:var(--wa);color:#fff}
+    .init-actions a.group{border:1px solid var(--green);color:var(--green)}
+    .ab-cta a:focus-visible,.ab-cta button:focus-visible,.pay-copy:focus-visible,.init-actions a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
     .ab-back{display:inline-block;margin:30px 0;color:var(--green);font:700 14px Cairo}
     @media (max-width:760px){.ab-grid{grid-template-columns:1fr}}
     #poster-lb{position:fixed;inset:0;z-index:60;background:rgba(15,25,18,.93);display:flex;align-items:center;justify-content:center;padding:40px 12px}
@@ -68,9 +75,9 @@
   <script src="i18n.js"></script>
   <script>(function(){try{var t=localStorage.getItem("aburay-theme");if(t!=="dark"&&t!=="light"){t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
   <script src="theme.js" defer></script>
-<link href="abu-ray-assistant.css?v=20270102-2" rel="stylesheet"/>
+<link href="abu-ray-assistant.css?v=20270102-3" rel="stylesheet"/>
 </head>
-<body>
+<body data-dock-donate="#abutama-pay" data-dock-wa-from="abMediaWa">
   <div class="page-shell" id="top">
     <header class="site-header">
       <div class="brand-bar">
@@ -89,13 +96,14 @@
         <p>المبادرة جارية، وهي لدعم المحتاجين بقرية أبوتامة ذراعاً للتكافل وإغاثة من يحتاج العون في المنطقة. فالمجتمعات الأصيلة كالجسد الواحد، يشد بعضها أزر بعض.</p>
       </section>
 
-      <button type="button" class="ab-poster" id="abPoster" aria-label="تكبير بوستر المبادرة"><img src="images/abutama-support-poster.webp" alt="بوستر مبادرة دعم المحتاجين بقرية أبوتامة" width="1679" height="937" /></button>
-
-      <section class="ab-share" aria-labelledby="abShareTitle">
-        <h2 id="abShareTitle" data-en="Share the initiative">شارك المبادرة</h2>
-        <div class="ab-share-row" id="abShareRow"></div>
-        <p class="ab-copy-msg" id="abShareMsg" role="status" aria-live="polite"></p>
+      <section class="ab-cta" aria-label="التبرع والمشاركة" data-en-attr='{"aria-label":"Donate and share"}'>
+        <div class="don-cta" id="abCta"></div>
+        <p class="ab-share-sub" id="abShareSub" data-en="Or share the page on other apps:">أو شارك الصفحة في تطبيقات أخرى:</p>
+        <div class="ab-share-row" id="abShareRow" role="group" aria-labelledby="abShareSub"></div>
+        <p class="sr-only" id="abShareMsg" role="status" aria-live="polite"></p>
       </section>
+
+      <button type="button" class="ab-poster" id="abPoster" aria-label="تكبير بوستر المبادرة"><img src="images/abutama-support-poster.webp" alt="بوستر مبادرة دعم المحتاجين بقرية أبوتامة" width="1679" height="937" /></button>
 
       <div class="ab-grid">
         <section class="ab-card">
@@ -161,25 +169,27 @@
           })();
         </script>
 
-        <section class="ab-card">
+        <section class="ab-card" id="abutama-pay">
           <h2>بيانات الحساب البنكي للتبرع</h2>
           <div class="ab-account">
             <strong>اسم الحساب:</strong> إبراهيم آدم الشارف<br />
             <strong>البنك:</strong> بنكك<br />
             <strong>رقم الحساب:</strong>
-            <div class="ab-acc-num">
-              <span id="abAccNum">9053327</span>
-              <button type="button" class="ab-copy" id="abCopyAcc"></button>
-              <p class="ab-copy-msg" id="abCopyMsg" role="status" aria-live="polite"></p>
+            <div class="pay-row">
+              <span class="pay-num" id="abAccNum">9053327</span>
+              <button type="button" class="pay-copy" id="abCopyAcc"></button>
             </div>
+            <p class="sr-only" id="abCopyMsg" role="status" aria-live="polite"></p>
           </div>
         </section>
 
         <section class="ab-card">
           <h2>التواصل والاستفسار</h2>
           <p>للتنسيق والاستفسار، تواصل مع لجنة الإعلام عبر واتساب.</p>
-          <a class="ab-wa" href="https://wa.me/218935264060" target="_blank" rel="noopener">واتساب لجنة الإعلام ↗</a>
-          <a class="ab-wa ab-group" href="https://chat.whatsapp.com/KOTJx06oorZGR2vm1HoqQ4?s=sh&amp;p=a&amp;iam=2" target="_blank" rel="noopener">قروب مبادرة دعم المحتاجين لمنطقة أبوتامة على واتساب ↗</a>
+          <div class="init-actions">
+          <a class="wa" id="abMediaWa" href="https://wa.me/218935264060" target="_blank" rel="noopener">واتساب لجنة الإعلام ↗</a>
+          <a class="group" href="https://chat.whatsapp.com/KOTJx06oorZGR2vm1HoqQ4?s=sh&amp;p=a&amp;iam=2" target="_blank" rel="noopener">قروب مبادرة دعم المحتاجين لمنطقة أبوتامة على واتساب ↗</a>
+          </div>
         </section>
       </div>
 
@@ -236,7 +246,24 @@
         setTimeout(function () { btn.textContent = label; msgEl.textContent = ""; }, 2000);
       }
 
-      /* Share row */
+      /* Top row, as in the solar card: Donate now ↓ (to this page's account section) + Share on WhatsApp ↗ (+ Share… on phones) */
+      var cta = document.getElementById("abCta");
+      var give = document.createElement("a");
+      give.className = "give-now"; give.href = "#abutama-pay"; give.textContent = L("تبرّع الآن ↓", "Donate now ↓");
+      cta.appendChild(give);
+      var shareWa = document.createElement("a");
+      shareWa.className = "share-wa"; shareWa.target = "_blank"; shareWa.rel = "noopener";
+      shareWa.textContent = L("شارك على واتساب ↗", "Share on WhatsApp ↗");
+      shareWa.href = "https://wa.me/?text=" + encodeURIComponent(text + "\n" + url);
+      cta.appendChild(shareWa);
+      if (navigator.share) {
+        var nb = document.createElement("button");
+        nb.type = "button"; nb.className = "share-more"; nb.textContent = L("مشاركة…", "Share…");
+        nb.addEventListener("click", function () { navigator.share({ title: title, text: text, url: url }).catch(function () {}); });
+        cta.appendChild(nb);
+      }
+
+      /* Secondary share row: Facebook, Telegram, X, Copy link */
       var row = document.getElementById("abShareRow");
       var shareMsg = document.getElementById("abShareMsg");
       function link(cls, label, href) {
@@ -244,14 +271,7 @@
         a.className = cls; a.textContent = label; a.href = href; a.target = "_blank"; a.rel = "noopener";
         row.appendChild(a);
       }
-      if (navigator.share) {
-        var nb = document.createElement("button");
-        nb.type = "button"; nb.className = "ab-sh-native"; nb.textContent = L("مشاركة…", "Share…");
-        nb.addEventListener("click", function () { navigator.share({ title: title, text: text, url: url }).catch(function () {}); });
-        row.appendChild(nb);
-      }
       var u = encodeURIComponent(url), tx = encodeURIComponent(text);
-      link("ab-sh-wa", L("واتساب ↗", "WhatsApp ↗"), "https://wa.me/?text=" + encodeURIComponent(text + "\n" + url));
       link("ab-sh-fb", L("فيسبوك ↗", "Facebook ↗"), "https://www.facebook.com/sharer/sharer.php?u=" + u);
       link("ab-sh-tg", L("تيليجرام ↗", "Telegram ↗"), "https://t.me/share/url?url=" + u + "&text=" + tx);
       link("ab-sh-x", L("إكس ↗", "X ↗"), "https://twitter.com/intent/tweet?url=" + u + "&text=" + tx);
@@ -268,7 +288,7 @@
       var accBtn = document.getElementById("abCopyAcc");
       var accMsg = document.getElementById("abCopyMsg");
       var num = document.getElementById("abAccNum").textContent.trim();
-      var accLabel = L("نسخ رقم الحساب", "Copy account number");
+      var accLabel = L("نسخ", "Copy");
       accBtn.textContent = accLabel;
       accBtn.setAttribute("aria-label", L("نسخ رقم الحساب ", "Copy account number ") + num);
       accBtn.addEventListener("click", function () {
@@ -277,8 +297,8 @@
     })();
   </script>
   <script src="visitor-counter.js" defer></script>
-<script src="abu-ray-figures.js?v=20270102-2"></script>
-<script src="abu-ray-assistant-content.js?v=20270102-2"></script>
-<script src="abu-ray-assistant.js?v=20270102-2" defer></script>
+<script src="abu-ray-figures.js?v=20270102-3"></script>
+<script src="abu-ray-assistant-content.js?v=20270102-3"></script>
+<script src="abu-ray-assistant.js?v=20270102-3" defer></script>
 </body>
 </html>

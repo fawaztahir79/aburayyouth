@@ -6,7 +6,7 @@
      topics[].anchor      رابط قسمها في صفحة التبرعات كما هو منشور؛ يتحقق الفحص أنه يطابق موضعها في البيانات
      questions[].accounts يعرض حسابات المبادرة كلها (bankAccounts) بزر نسخ لكل حساب
      questions[].abutamaAccount يعرض حساب أبوتامة (من ABUTAMA_ACCOUNT في abu-ray-assistant.js) بزر نسخ
-     questions[].actions  الأزرار: page | wa | group:<مفتاح نص الزر> | donations | share | villages | form | abutama | abutamaShare | abutamaGroup | fb
+     questions[].actions  الأزرار: page | wa | group:<مفتاح نص الزر> | donations | share | villages | form | abutama | abutamaShare | abutamaMedia | abutamaGroup | fb
      questions[].goto     ينقل إلى موضوع آخر بدل الإجابة
    في النصوص: نص عادي = ثابت، {fig: "..."} = فيه أرقام من البيانات، {note: "..."} = تنبيه بارز. */
 window.ABURAY_ASSISTANT_CONTENT = {
@@ -44,10 +44,10 @@ window.ABURAY_ASSISTANT_CONTENT = {
    "anchor": null,
    "closing": false,
    "questions": [
-    { "id": "about", "actions": ["abutama", "abutamaShare", "abutamaGroup"] },
+    { "id": "about", "actions": ["abutama", "abutamaShare", "abutamaMedia", "abutamaGroup"] },
     { "id": "donate", "abutamaAccount": true, "actions": ["abutama"] },
     { "id": "share", "actions": ["abutamaShare", "abutama"] },
-    { "id": "group", "actions": ["abutamaGroup"] }
+    { "id": "group", "actions": ["abutamaMedia", "abutamaGroup"] }
    ]
   },
   {
@@ -91,6 +91,7 @@ window.ABURAY_ASSISTANT_CONTENT = {
    "villages": "قسم القرى",
    "form": "استمارة الحصر",
    "abutama": "صفحة المبادرة",
+   "abutamaMedia": "واتساب اللجنة الإعلامية ↗",
    "abutamaGroup": "قروب مبادرة دعم المحتاجين لمنطقة أبوتامة على واتساب",
    "fb": "قروب شباب إدارية أبوراي على فيسبوك",
    "copy": "نسخ الحساب",
@@ -172,6 +173,7 @@ window.ABURAY_ASSISTANT_CONTENT = {
    "villages": "Villages section",
    "form": "Census form",
    "abutama": "Initiative page",
+   "abutamaMedia": "Media committee WhatsApp ↗",
    "abutamaGroup": "Abu Tama area Support for People in Need initiative WhatsApp group",
    "fb": "Abu Ray Administrative Unit Youth group on Facebook",
    "copy": "Copy account",
