@@ -1661,6 +1661,12 @@
             "amount": 50000000,
             "label": "50 مليون",
             "donor_en": "In memory of the father, Al-Sayed Fadl Abbas"
+          },
+          {
+            "donor": "لروح احمد حسين ابورحيمة",
+            "amount": 100000000,
+            "label": "100 مليون",
+            "donor_en": "In memory of Ahmed Hussein Abu Rahima"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
