@@ -6,7 +6,7 @@
    يفحص المواكبة: node scripts/check-assistant.mjs */
 (function () {
   "use strict";
-  var VERSION = "20270102-3";
+  var VERSION = "20270102-4";
   var ROOT_ID = "abu-ray-assistant-root";
   var IMG_URL = "images/abu-ray-assistant-robot.webp";
   var DATA_URL = "data/initiatives.json";
@@ -130,7 +130,9 @@
     dockWa.href = waSrc.getAttribute("href");
     dockWa.target = "_blank";
     dockWa.rel = "noopener";
-    dockWa.setAttribute("aria-label", (waSrc === pageWa ? waSrc.textContent.replace(/\s*↗\s*$/, "") : U.dockWaAria) + " " + U.newTab);
+    // وصف الزر لقارئ الشاشة بلغة الصفحة: من data-dock-label / data-dock-label-en على رابط الصفحة
+    var pageLabel = waSrc === pageWa ? waSrc.getAttribute(lang === "en" ? "data-dock-label-en" : "data-dock-label") : null;
+    dockWa.setAttribute("aria-label", (pageLabel || U.dockWaAria) + " " + U.newTab);
     dock.append(dockWa);
   }
 
