@@ -5,7 +5,8 @@
      topics[].initiative  معرّف المبادرة في البيانات (null لموضوع لا يقرأ البيانات)
      topics[].anchor      رابط قسمها في صفحة التبرعات كما هو منشور؛ يتحقق الفحص أنه يطابق موضعها في البيانات
      questions[].accounts يعرض حسابات المبادرة كلها (bankAccounts) بزر نسخ لكل حساب
-     questions[].actions  الأزرار: page | wa | group:<مفتاح نص الزر> | donations | share | villages | form | abutama | abutamaGroup | fb
+     questions[].abutamaAccount يعرض حساب أبوتامة (من ABUTAMA_ACCOUNT في abu-ray-assistant.js) بزر نسخ
+     questions[].actions  الأزرار: page | wa | group:<مفتاح نص الزر> | donations | share | villages | form | abutama | abutamaShare | abutamaGroup | fb
      questions[].goto     ينقل إلى موضوع آخر بدل الإجابة
    في النصوص: نص عادي = ثابت، {fig: "..."} = فيه أرقام من البيانات، {note: "..."} = تنبيه بارز. */
 window.ABURAY_ASSISTANT_CONTENT = {
@@ -43,7 +44,9 @@ window.ABURAY_ASSISTANT_CONTENT = {
    "anchor": null,
    "closing": false,
    "questions": [
-    { "id": "about", "actions": ["abutama", "abutamaGroup"] },
+    { "id": "about", "actions": ["abutama", "abutamaShare", "abutamaGroup"] },
+    { "id": "donate", "abutamaAccount": true, "actions": ["abutama"] },
+    { "id": "share", "actions": ["abutamaShare", "abutama"] },
     { "id": "group", "actions": ["abutamaGroup"] }
    ]
   },
@@ -128,6 +131,8 @@ window.ABURAY_ASSISTANT_CONTENT = {
      "about": { "label": "ما مبادرة أبوتامة؟", "paras": [
       { "note": "مبادرة أبوتامة جارية، ومساهمات الأعضاء الشهرية منشورة في صفحتها." },
       "مبادرة دعم المحتاجين – قرية أبوتامة: المبادرة جارية، وهي لدعم المحتاجين بقرية أبوتامة ذراعاً للتكافل وإغاثة من يحتاج العون في المنطقة. فالمجتمعات الأصيلة كالجسد الواحد، يشد بعضها أزر بعض." ] },
+     "donate": { "label": "كيف أتبرع لمبادرة أبوتامة؟", "paras": [ "التبرع عبر بنكك إلى حساب إبراهيم آدم الشارف، ورقم الحساب أدناه مع زر النسخ. تحقق من اسم صاحب الحساب قبل التحويل." ] },
+     "share": { "label": "كيف أشارك المبادرة؟", "paras": [ "جزاك الله خيرًا. مشاركتك للمبادرة مع أهلك وأصدقائك ومجموعاتك قد توصلها إلى من يستطيع المساهمة، والدال على الخير كفاعله بإذن الله." ] },
      "group": { "label": "كيف أنضم إلى قروب المبادرة؟", "paras": [ "قروب مبادرة دعم المحتاجين لمنطقة أبوتامة هو «المكتب التنفيذي لي دعم المحتاجين بي قرية ابوتامه» على واتساب." ] }
     }
    },
@@ -207,6 +212,8 @@ window.ABURAY_ASSISTANT_CONTENT = {
      "about": { "label": "What is the Abu Tama initiative?", "paras": [
       { "note": "The Abu Tama initiative is ongoing, and members' monthly contributions are listed on its page." },
       "Support for People in Need – Abu Tama village: it supports people in need in Abu Tama village, as an arm of solidarity and relief for anyone in the area who needs help. Genuine communities are like one body, each part supporting the other." ] },
+     "donate": { "label": "How can I donate to the Abu Tama initiative?", "paras": [ "Donate via Mbok to the account of Ibrahim Adam Al-Sharif. The account number is below with a copy button. Verify the account holder's name before transferring." ] },
+     "share": { "label": "How can I share the initiative?", "paras": [ "Thank you. Sharing the initiative with your family, friends and groups may help it reach someone who can contribute. Whoever guides others towards doing good will receive a similar reward, God willing." ] },
      "group": { "label": "How do I join the initiative's group?", "paras": [ "The Abu Tama area Support for People in Need initiative's WhatsApp group is the Abu Tama village executive office for supporting people in need." ] }
     }
    },

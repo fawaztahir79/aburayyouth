@@ -6,7 +6,7 @@
    يفحص المواكبة: node scripts/check-assistant.mjs */
 (function () {
   "use strict";
-  var VERSION = "20270102-1";
+  var VERSION = "20270102-2";
   var ROOT_ID = "abu-ray-assistant-root";
   var IMG_URL = "images/abu-ray-assistant-robot.webp";
   var DATA_URL = "data/initiatives.json";
@@ -20,6 +20,11 @@
     abutamaGroup: "https://chat.whatsapp.com/KOTJx06oorZGR2vm1HoqQ4?s=sh&p=a&iam=2", // قروب مبادرة أبوتامة كما في صفحتها
     wa: "https://wa.me/249912469556",              // واتساب الموقع العام كما هو في الموقع
     fb: "https://www.facebook.com/share/g/1E6NHGtmCt/" // قروب فيسبوك المعروض في الصفحة الرئيسية
+  };
+  // حساب مبادرة أبوتامة كما في صفحتها abutama.html (أبوتامة ليست في data/initiatives.json)
+  var ABUTAMA_ACCOUNT = {
+    ar: { bank: "بنكك", value: "9053327", holder: "إبراهيم آدم الشارف" },
+    en: { bank: "Mbok", value: "9053327", holder: "Ibrahim Adam Al-Sharif" }
   };
 
   if (document.getElementById(ROOT_ID)) return; // منع الحقن المكرر
@@ -268,9 +273,12 @@
       }
     });
     // الحسابات: مصفوفة bankAccounts كاملة للمبادرة نفسها، بزر نسخ لكل حساب
-    if (q.accounts && data && !failed && data.accounts.length) {
+    if (q.accounts && data && !failed && data.accounts.length) renderAccounts(data.accounts);
+    // حساب أبوتامة: من ABUTAMA_ACCOUNT أعلاه، بزر نسخ
+    if (q.abutamaAccount) renderAccounts([ABUTAMA_ACCOUNT[lang]]);
+    function renderAccounts(list) {
       var ul = el("ul", "abu-ray-assistant-accounts");
-      data.accounts.forEach(function (a) {
+      list.forEach(function (a) {
         var li = el("li", "abu-ray-assistant-account");
         li.append(el("strong", null, a.bank || ""));
         var row = el("div", "abu-ray-assistant-account-row");
@@ -326,6 +334,19 @@
       } else if (kind === "abutama") {
         // صفحة أبوتامة بلغة المساعد نفسها (النسخة الإنجليزية بمعامل اللغة)
         actions.append(link("abu-ray-assistant-btn-donate", U[kind], LINKS[kind] + (lang === "en" ? "?lang=en" : "")));
+      } else if (kind === "abutamaShare") {
+        // مشاركة رابط صفحة أبوتامة بلغة المساعد: قائمة المشاركة في الهاتف، وإلا نسخ الرابط
+        var ab = el("button", "abu-ray-assistant-btn abu-ray-assistant-btn-share", U.share);
+        ab.type = "button";
+        var abUrl = new URL(LINKS.abutama + (lang === "en" ? "?lang=en" : ""), location.href).href;
+        ab.addEventListener("click", function () {
+          if (navigator.share) {
+            navigator.share({ title: S.topics.abutama.label, url: abUrl }).catch(function () {});
+          } else {
+            copyText(abUrl).then(function () { status.textContent = U.shared; ab.textContent = U.shared; setTimeout(function () { ab.textContent = U.share; }, 2000); });
+          }
+        });
+        actions.append(ab);
       } else if (kind === "abutamaGroup") {
         actions.append(link("abu-ray-assistant-btn-wa", U[kind], LINKS[kind], true));
       } else if (kind === "villages" || kind === "form") {
