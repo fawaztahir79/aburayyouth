@@ -1667,6 +1667,12 @@
             "amount": 100000000,
             "label": "100 مليون",
             "donor_en": "In memory of Ahmed Hussein Abu Rahima"
+          },
+          {
+            "donor": "حامد عبدالله تارس",
+            "amount": 300000000,
+            "label": "300 مليون",
+            "donor_en": "Hamid Abdallah Taris"
           }
         ],
         "goalLabel_en": "85 billion Sudanese pounds"
