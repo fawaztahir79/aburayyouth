@@ -46,6 +46,17 @@
     .ab-table .n{width:2.5em;color:var(--muted);font-family:'DM Mono',monospace}
     .ab-table .amt{width:6.5em;text-align:end;font-family:'DM Mono',monospace;white-space:nowrap}
     .ab-table tfoot td{font-weight:700;color:var(--green);border-bottom:0;border-top:2px solid var(--gold)}
+    .ab-share{margin:22px auto 0;max-width:760px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+    .ab-share h2{font:700 16px Cairo;color:var(--green);margin:0 0 10px}
+    .ab-share-row{display:flex;gap:8px;flex-wrap:wrap}
+    .ab-share-row a,.ab-share-row button{min-height:44px;flex:1 1 130px;display:inline-flex;align-items:center;justify-content:center;padding:0 14px;border-radius:6px;font:700 14px Tajawal;cursor:pointer;border:1px solid var(--green);background:transparent;color:var(--green);text-decoration:none}
+    .ab-share-row .ab-sh-native{background:var(--gold);border-color:var(--gold);color:var(--on-gold)}
+    .ab-share-row .ab-sh-wa{background:var(--wa);border-color:var(--wa);color:#fff}
+    .ab-acc-num{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:8px;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+    .ab-acc-num span{font:700 23px/1.2 'DM Mono',monospace;color:var(--ink);letter-spacing:1px;direction:ltr;unicode-bidi:plaintext;user-select:all}
+    .ab-copy{min-height:42px;padding:0 18px;border-radius:6px;background:var(--btn);color:#fff;font:700 13px Tajawal;border:0;cursor:pointer;white-space:nowrap}
+    .ab-copy:hover{background:var(--deep)}
+    .ab-copy-msg{flex-basis:100%;font-size:12px;color:var(--muted);min-height:1em}
     .ab-back{display:inline-block;margin:30px 0;color:var(--green);font:700 14px Cairo}
     @media (max-width:760px){.ab-grid{grid-template-columns:1fr}}
     #poster-lb{position:fixed;inset:0;z-index:60;background:rgba(15,25,18,.93);display:flex;align-items:center;justify-content:center;padding:40px 12px}
@@ -79,6 +90,12 @@
       </section>
 
       <button type="button" class="ab-poster" id="abPoster" aria-label="تكبير بوستر المبادرة"><img src="images/abutama-support-poster.webp" alt="بوستر مبادرة دعم المحتاجين بقرية أبوتامة" width="1679" height="937" /></button>
+
+      <section class="ab-share" aria-labelledby="abShareTitle">
+        <h2 id="abShareTitle" data-en="Share the initiative">شارك المبادرة</h2>
+        <div class="ab-share-row" id="abShareRow"></div>
+        <p class="ab-copy-msg" id="abShareMsg" role="status" aria-live="polite"></p>
+      </section>
 
       <div class="ab-grid">
         <section class="ab-card">
@@ -149,7 +166,12 @@
           <div class="ab-account">
             <strong>اسم الحساب:</strong> إبراهيم آدم الشارف<br />
             <strong>البنك:</strong> بنكك<br />
-            <strong>رقم الحساب:</strong> 9053327
+            <strong>رقم الحساب:</strong>
+            <div class="ab-acc-num">
+              <span id="abAccNum">9053327</span>
+              <button type="button" class="ab-copy" id="abCopyAcc"></button>
+              <p class="ab-copy-msg" id="abCopyMsg" role="status" aria-live="polite"></p>
+            </div>
           </div>
         </section>
 
@@ -183,6 +205,75 @@
       document.getElementById("poster-close").addEventListener("click", close);
       lb.addEventListener("click", e => { if (e.target === lb) close(); });
       addEventListener("keydown", e => { if (e.key === "Escape" && !lb.hidden) close(); });
+    })();
+  </script>
+  <script>
+    /* Share the page and copy the account number. Labels in both languages via window.t. */
+    (function () {
+      var en = window.ABURAY_LANG === "en";
+      var L = function (ar, e) { return en ? e : ar; };
+      var url = "https://abu-ray.com/abutama.html" + (en ? "?lang=en" : "");
+      var title = L("مبادرة دعم المحتاجين – قرية أبوتامة", "Support for People in Need initiative – Abu Tama village");
+      var text = L("مبادرة دعم المحتاجين بقرية أبوتامة جارية. ساهم أو شارك الصفحة:", "The Support for People in Need initiative in Abu Tama village is ongoing. Give or share the page:");
+
+      function copyText(value) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          return navigator.clipboard.writeText(value).catch(function () { return legacy(value); });
+        }
+        return legacy(value);
+      }
+      function legacy(value) {
+        return new Promise(function (ok, fail) {
+          var ta = document.createElement("textarea");
+          ta.value = value; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.opacity = "0";
+          document.body.appendChild(ta); ta.select();
+          try { document.execCommand("copy") ? ok() : fail(); } catch (e) { fail(e); }
+          ta.remove();
+        });
+      }
+      function flash(btn, msgEl, label, doneLabel, msg) {
+        btn.textContent = doneLabel; msgEl.textContent = msg;
+        setTimeout(function () { btn.textContent = label; msgEl.textContent = ""; }, 2000);
+      }
+
+      /* Share row */
+      var row = document.getElementById("abShareRow");
+      var shareMsg = document.getElementById("abShareMsg");
+      function link(cls, label, href) {
+        var a = document.createElement("a");
+        a.className = cls; a.textContent = label; a.href = href; a.target = "_blank"; a.rel = "noopener";
+        row.appendChild(a);
+      }
+      if (navigator.share) {
+        var nb = document.createElement("button");
+        nb.type = "button"; nb.className = "ab-sh-native"; nb.textContent = L("مشاركة…", "Share…");
+        nb.addEventListener("click", function () { navigator.share({ title: title, text: text, url: url }).catch(function () {}); });
+        row.appendChild(nb);
+      }
+      var u = encodeURIComponent(url), tx = encodeURIComponent(text);
+      link("ab-sh-wa", L("واتساب ↗", "WhatsApp ↗"), "https://wa.me/?text=" + encodeURIComponent(text + "\n" + url));
+      link("ab-sh-fb", L("فيسبوك ↗", "Facebook ↗"), "https://www.facebook.com/sharer/sharer.php?u=" + u);
+      link("ab-sh-tg", L("تيليجرام ↗", "Telegram ↗"), "https://t.me/share/url?url=" + u + "&text=" + tx);
+      link("ab-sh-x", L("إكس ↗", "X ↗"), "https://twitter.com/intent/tweet?url=" + u + "&text=" + tx);
+      var cb = document.createElement("button");
+      cb.type = "button"; cb.className = "ab-sh-copy";
+      var cbLabel = L("نسخ الرابط", "Copy link");
+      cb.textContent = cbLabel;
+      cb.addEventListener("click", function () {
+        copyText(url).then(function () { flash(cb, shareMsg, cbLabel, L("تم النسخ ✓", "Copied ✓"), L("تم نسخ رابط الصفحة.", "Page link copied.")); }).catch(function () {});
+      });
+      row.appendChild(cb);
+
+      /* Copy account number */
+      var accBtn = document.getElementById("abCopyAcc");
+      var accMsg = document.getElementById("abCopyMsg");
+      var num = document.getElementById("abAccNum").textContent.trim();
+      var accLabel = L("نسخ رقم الحساب", "Copy account number");
+      accBtn.textContent = accLabel;
+      accBtn.setAttribute("aria-label", L("نسخ رقم الحساب ", "Copy account number ") + num);
+      accBtn.addEventListener("click", function () {
+        copyText(num).then(function () { flash(accBtn, accMsg, accLabel, L("تم النسخ ✓", "Copied ✓"), L("تم نسخ رقم الحساب " + num + ".", "Account number " + num + " copied.")); }).catch(function () {});
+      });
     })();
   </script>
   <script src="visitor-counter.js" defer></script>
